@@ -65,7 +65,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[18]",
+      "path": "$.mTransactions2.transactions[19]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -85,7 +85,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[18].items[0]",
+      "path": "$.mTransactions2.transactions[19].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -98,7 +98,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[18].items[1]",
+      "path": "$.mTransactions2.transactions[19].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -111,7 +111,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31]",
+      "path": "$.mTransactions2.transactions[32]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -130,7 +130,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31].items[0]",
+      "path": "$.mTransactions2.transactions[32].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -143,7 +143,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31].items[1]",
+      "path": "$.mTransactions2.transactions[32].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -432,7 +432,7 @@
         "primaryOwner": "{AAC3053F-739A-47B3-BDE7-76E008C53EB4}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 8
+        "waiverRank": 7
       }
     },
     {
@@ -510,15 +510,15 @@
         "primaryOwner": "{B3C294EA-3898-4B1F-B641-0336C1ED9F9F}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 4
+        "waiverRank": 10
       }
     },
     {
       "path": "$.mTeam.teams[3].transactionCounter",
       "values": {
-        "acquisitionBudgetSpent": 111,
-        "acquisitions": 23,
-        "drops": 23,
+        "acquisitionBudgetSpent": 126,
+        "acquisitions": 24,
+        "drops": 24,
         "misc": 0,
         "moveToActive": 83,
         "moveToIR": 4,
@@ -549,7 +549,7 @@
         "primaryOwner": "{113D06BF-E687-4014-BD06-BFE687C014C5}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 6
+        "waiverRank": 5
       }
     },
     {
@@ -588,7 +588,7 @@
         "primaryOwner": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 10
+        "waiverRank": 9
       }
     },
     {
@@ -627,7 +627,7 @@
         "primaryOwner": "{6DFCEF0A-EDE4-4244-BCEF-0AEDE4924420}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 5
+        "waiverRank": 4
       }
     },
     {
@@ -705,7 +705,7 @@
         "primaryOwner": "{B9D0D9CD-0373-43B0-B535-9F31B41A51F8}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 9
+        "waiverRank": 8
       }
     },
     {
@@ -744,7 +744,7 @@
         "primaryOwner": "{DA8908AB-98F1-494C-8908-AB98F1494C2A}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 7
+        "waiverRank": 6
       }
     },
     {
@@ -2220,56 +2220,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 9.4,
-        "id": 4685247,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 5,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry.player",
-      "values": {
-        "active": true,
-        "defaultPositionId": 2,
-        "droppable": true,
-        "firstName": "Braelon",
-        "fullName": "Braelon Allen",
-        "id": 4685247,
-        "injured": false,
-        "injuryStatus": "ACTIVE",
-        "lastName": "Allen",
-        "lastNewsDate": 1795395968000,
-        "lastVideoDate": 1794180793000,
-        "proTeamId": 20,
-        "seasonOutlook": "Hopes were high for Allen entering 2025, but a slow start was followed by a season-ending knee injury in Week 4. During Weeks 1-3, Allen played 28% of the Jets' snaps and totaled 67 yards and one touchdown on 16 touches. The 2024 fourth-round pick has shown he can contribute as both a rusher (110 career carries) and receiver (32 targets), but he's simply not going to see the field much as long as feature back Breece Hall is healthy. Allen, 22, has some late-round insurance stash appeal, as he'd likely start over Isaiah Davis in the event of a Hall injury and would thus find himself on the flex radar.",
-        "universeId": 1
-      }
-    },
-    {
-      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Braelon Allen has reverted to a secondary option for the Jets with Breece Hall healthy ahead of a Week 10 matchup with the Bills. Allen recorded just 10 touches in Hall's return in Week 9 after 19 or more opportunities over the last five weeks. With Hall a preferred option in the passing game and facing a defense that allows just 3.8 yards per carry, Allen is unlikely to collect enough usage to be in the Week 10 fantasy mix.",
-        "11": "Braelon Allen remains second fiddle to Breece Hall ahead of the Jets' Week 11 matchup with the Chargers. In two games since Hall's return, Allen has 16 carries compared to Hall's 26. Hall has also caught seven passes to Allen's three. Despite being more efficient than Hall, Allen's role appears clear in a matchup against a defense that's allowing a modest 4.0 yards per carry, likely rendering Allen to flex territory.",
-        "12": "Braelon Allen may garner enough work in the Jets' Week 12 matchup with the Dolphins to be viable. Despite Breece Hall's return to health, Allen has at least eight carries in three straight games, with the Jets being run-centric. He found ample holes in the Dolphins' front as a lead back in Week 7 and can repeat that per-touch success, worthy of flex consideration.",
-        "2": "Braelon Allen will look to build on a solid opener when the Jets face the Packers in Week 2. Allen had 10 carries in Week 1 under new OC Frank Reich, after totaling 18 carries in four games before injury in 2025. The volume resulted from the Jets playing with a lead, a game script that's unlikely to repeat in Week 2. Allen remains a secondary option to Breece Hall, so patience is warranted, particularly against a defense that allowed only 3.7 yards per carry in Week 1 and is more vulnerable through the air.",
-        "3": "Braelon Allen's usage remains questionable as the Jets prepare to face the Lions in Week 3. After a run-heavy Week 1 where Allen had 10 attempts, that number was cut in half in Week 2. He has also only seen two targets through two games. Breece Hall remains the workhorse, and the Lions' vulnerability to chunk plays in the passing game could further phase Allen out of meaningful touches, despite Detroit allowing 5.2 yards per carry.",
-        "4": "Braelon Allen is poised for an expanded role in Week 4 when the Jets face the Bears due to Breece Hall's thigh injury. The rushing game has struggled over the last two weeks, averaging a mere 2.7 yards per carry, but the Jets have remained committed to running while also involving their backs in the passing game. With volume seemingly secure, Allen could shine against a defense that's allowing 4.9 yards per carry.",
-        "5": "Braelon Allen could be slated for bulk carries in Week 5 when the Jets face the Browns with Breece Hall's (quad) uncertain availability. Filling in for Hall in Week 4, Allen was the only Jet to receive a carry, putting him in line to potentially exploit a Cleveland defense that's allowed at least 82 yards to opposing lead backs in three straight weeks and an appealing 4.8 yards per carry. If Hall returns, he can't be guaranteed a full workload, lending flex appeal to Allen.",
-        "6": "Braelon Allen's role for the Jets in Week 6 against the Patriots is in flux due to uncertainty surrounding Breece Hall (quad). Allen has dominated carries in two games with Hall out, breaking out in Week 5 with a 24-carry, 116-yard performance. New England hasn't allowed an opposing back to gain over 75 yards, and Allen hasn't been a factor in the Jets' passing game. If Hall does not return, volume will be Allen's best asset.",
-        "7": "Braelon Allen will hope to again receive the bulk of the opportunities out of the Jets' backfield in Week 7 against the Dolphins. Allen has been a workhorse over the last three weeks with Breece Hall (quad) sidelined, averaging 18.3 carries. Allen's lack of involvement in the passing game could cap his upside against a defense that's allowed five touchdown receptions to opposing running backs but only three rushing scores. Volume remains paramount to a running back's success, and Allen should have that even if Hall is back, as a full workload after three weeks wouldn't seem likely.",
-        "8": "Braelon Allen's workload is unclear heading into the Jets' Week 8 matchup with the Raiders. He has shined over the last four games with Breece Hall (quad) sidelined, topping 100 total yards three times, but would likely be in a timeshare if Hall can return in Week 8. Both backs can still offer sound production as the matchup is one of the most favorable available. Las Vegas is surrendering 5.2 yards per carry and the second-most fantasy points per game, last week allowing two 90-plus yard rushers to the Rams.",
-        "9": "Braelon Allen's successful five-week run as the Jets' lead back appears set to end in Week 9 against the Chiefs with the pending return of Breece Hall (quad). Allen had at least 16 touches in every outing with Hall sidelined, capping it off with a career-high 147 yards in Week 8. While he's earned a role in the team's backfield, his workload share is unclear. Facing a defense that's allowing just 3.3 yards per carry further limits Allen's potential production."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[3].roster.entries[9]",
+      "path": "$.mRoster.teams[3].roster.entries[8]",
       "values": {
         "acquisitionDate": 1791030385012,
         "acquisitionType": "TRADE",
@@ -2281,7 +2232,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[9].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry",
       "values": {
         "appliedStatTotal": 6.7,
         "id": 4242335,
@@ -2295,7 +2246,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[9].playerPoolEntry.player",
+      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 2,
@@ -2314,7 +2265,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Jonathan Taylor was not traded prior to Tuesday's deadline. He has rushed for 656 yards and eight TDs through nine games with the Colts, putting the star RB on pace for a fifth campaign with at least 1,169 rushing yards and 11 TDs. Taylor has a juicy Week 10 matchup against the 1-7 Dolphins. Despite staying with the Colts, he remains a set-and-forget fantasy RB1.",
         "11": "Jonathan Taylor exceeded 100 scrimmage yards for the fifth time in 10 tries during the Colts' Week 10 win over the Dolphins, but he was held without a touchdown for a third consecutive game. Seth McGowan has two rushing TDs during Taylor's three-game drought, both of which came from inside the 5-yard line. The rookie seventh-round pick could remain a thorn in Taylor's side if the Colts continue to give McGowan goal-line opportunities. McGowan's emergence, coupled with the Colts' offensive struggles as a team, knocks Taylor down to the fantasy RB1/RB2 borderline moving forward, and expectations should be tempered in Week 11 against a stout Texans front that limited Taylor to just 72 yards on 25 touches for a season-low 2.9 yards per touch in their first meeting this season. You're still starting Taylor if you have him in virtually every fantasy format, but he's likely to perform closer to his floor than his superstar ceiling in Week 11.",
@@ -2330,7 +2281,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[10]",
+      "path": "$.mRoster.teams[3].roster.entries[9]",
       "values": {
         "acquisitionDate": 1791030385012,
         "acquisitionType": "TRADE",
@@ -2342,7 +2293,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[10].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 16.4,
         "id": 4429615,
@@ -2356,7 +2307,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4426385,
@@ -2370,7 +2321,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Zach Charbonnet seems to be emerging as Seattle's No. 1 running back heading into a Week 10 tilt against the Raiders. In his second game back from ACL surgery, Charbonnet led the Seahawks with 16 carries and 77 receiving yards against Arizona this past Sunday while adding one catch for nine yards. Rookie Jadarian Price still managed 13 touches, so Charbonnet doesn't seem likely to have the backfield all to himself. Both tailbacks could thrive against a Las Vegas defense that has allowed a league-worst 5.21 yards per carry to running backs.",
         "12": "Zach Charbonnet appears to have seized the lead-RB role for Seattle heading into a Week 12 matchup against the 49ers. Charbonnet didn't debut until Week 8 against Chicago and had just nine touches in that game, but in his most recent appearance -- Week 10 versus Las Vegas -- he carried 20 times for 94 yards while logging a season-high 72% offensive snap share. Jadarian Price should continue to factor into the backfield mix as well, but there's a good chance that Charbonnet will be the leader of the team's backfield moving forward. He'll face a tough test against the 49ers, who have given up the fourth-fewest fantasy points per game (14.0) to running backs this season.",
@@ -2381,7 +2332,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4360438,
@@ -2395,7 +2346,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 15.700000000000001,
         "id": 4575131,
@@ -2409,7 +2360,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "12": "Jacory Croskey-Merritt found the end zone in his return from injury for the Commanders.  Bill rushed 13 times for 54 yards and the score in the surprising 22-20 win over the Bengals. He nearly doubled up backup Austin Ekeler in terms of carries. Croskey-Merritt also caught two passes for 23 yards out of the backfield. Bill looks to be the featured back heading into a juicy matchup with the Cardinals. Arizona is allowing 128.8 rushing yards per tilt, which is 27th in the league. Likewise, Arizona has yielded 12 rushing touchdowns on the season, which is tied for 22nd in the NFL.",
         "2": "Jacory Croskey-Merritt found the end zone in Week 1 for Washington.  Bill served as the primary ballcarrier, toting the pigskin 16 times for 63 yards and the score. Meanwhile, fellow running back Rachaad White had seven carries for only 22 years. In Week 2, Croskey-Merritt will have a favorable matchup versus the Cowboys. Dallas allowed 165 yards rushing and one score on the ground to the Giants in the season opener.",
@@ -2420,7 +2371,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 15.0,
         "id": 5082424,
@@ -2434,7 +2385,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Dominic Zvada rebounded last game for the Giants with four field goals. Zvada did not miss a boot, connecting from at least 48 yards on three of his four field goal tries. He also added an extra points in the 19-11 win over the Eagles. He should have plenty more opportunities to score in Week 10 versus a lackluster Washington squad. The Commanders are allowing 25.3 points per game, which is 24th in the NFL.",
         "11": "Dominic Zvada somehow still has a job following yet another missed field goal for the Giants. Zvada missed a 33-yarder in the 24-21 loss to the Commanders. He has missed six field goals to date, including three from under 50 yards out. In Week 11, points will likely be difficult to come by versus the Jags. Jacksonville is allowing just 16 points per tilt, which is second in the NFL.",
@@ -2445,6 +2396,54 @@
         "5": "Dominic Zvada continues to shine for the Giants as a rookie. Zvada made all three of his field goals, as well as an extra point, in the 36-24 win over the Cardinals. Two of Zvada's field goals were from 50-plus yards out. He is perfect to begin his NFL career, with five field goals already from 50-plus yards away. He could be primed for a big output in Week 5 versus a Commanders squad allowing 30.5 points per tilt, which is 31st in the NFL.",
         "6": "Dominic Zvada had an afternoon to forget last game for the Giants. The rookie missed three kicks in the 27-27 tie with the Commanders. Coming into the game, Zvada had not missed a single boot. However, he subsequently missed three field goals from 40-plus yards out. While the conditions were rather poor and the missed attempts were long, Zvada did also hit two other  tries from 50-plus yards away, as well as all three of his extra points. Despite the rough outing, Zvada should remain the kicker in Week 6 versus the Saints. New Orleans is allowing 30.2 points per tilt, which is 31st in the league, so Zvada should get plenty of chances for redemption.",
         "7": "Dominic Zvada rebounded from a poor performance with two field goals and an extra point last game for the Giants. Zvada connected on two field goals from inside 50 yards, as well as one PAT, in the 34-27 loss to the Saints. With essentially one bad game to his name, Zvada should continue as the primary placekicker for the G-Men. In Week 7, New York will face a Texans squad allowing 23.8 points per tilt, which is 20th in the league."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 5.1000000000000005,
+        "id": 4362619,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 5,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 2,
+        "droppable": true,
+        "firstName": "Chris",
+        "fullName": "Chris Rodriguez Jr.",
+        "id": 4362619,
+        "injured": false,
+        "injuryStatus": "ACTIVE",
+        "lastName": "Rodriguez Jr.",
+        "lastNewsDate": 1795817479000,
+        "lastVideoDate": 1793565285000,
+        "proTeamId": 30,
+        "seasonOutlook": "Rodriguez, a 2023 sixth-round NFL draft pick, spent his first three seasons with Washington and has primarily played a depth role, but he did hit career-high marks in touches (115), yardage (530) and touchdowns (six) in 2025. Rodriguez has handled more than 10 touches in nine career games and averaged 13.1 touches, 65.9 yards and 11.7 fantasy points with a total of seven touchdowns in those outings. Though he's an effective rusher, Rodriguez is not an option in the passing game (seven career targets). The 26-year-old's contract included a healthy $6.2 million in guarantees, so he's likely to have a legitimate offensive role as a counterpart to second-year backs Bhayshul Tuten and LeQuint Allen Jr. Rodriguez might score the occasional touchdown, but his role won't allow consistent fantasy output. He's best stashed on benches.",
+        "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Chris Rodriguez has scored in four of Jacksonville's last six games, but he hasn't topped 58 scrimmage yards in a game all season and is averaging 33 yards per game as Bhayshul Tuten's backup heading into a Week 10 road game against the Titans. Rodriguez will remain a touchdown-dependent Week 10 flex option against a Tennessee defense that has allowed plenty of yards to RBs but limited the position to six TDs in eight games. Tuten was hampered by ankle and foot injuries in Jacksonville's previous game but has since had 10 days to recover, suggesting that Rodriguez's path to a larger role remains blocked.",
+        "11": "Chris Rodriguez remains a touchdown dependent deep league flex option for Week 11, though his chances of cashing in aren't great against a Giants defense that has allowed just four rushing TDs to RBs all season. Rodriguez had a season low five yards in Jacksonville's Week 10 win over the Titans. He has scored on the ground in four of Jacksonville's nine games while rushing for at least 55 yards twice, but Rodriguez remains a non-factor as a receiver, with just four catches for 36 yards all season. Bhayshul Tuten remains the clear No. 1 RB for the Jaguars.",
+        "12": "Chris Rodriguez could make a spot start for the Jaguars in a juicy Week 12 matchup against the 1-9 Titans if Bhayshul Tuten (ankle) sits out, in which case Rodriguez would have fantasy RB2 upside. If Tuten suits up, Rodriguez would remain in the deep-league flex conversation as Jacksonville's change-of-pace RB against a Tennessee defense that has allowed 44.7 points per game in its last three. The Jaguars scored 40 points against the Titans in Week 10, though Rodriguez was limited to a season-low five rushing yards in that game while Tuten racked up 113 scrimmage yards and a TD.",
+        "2": "Chris Rodriguez had just six carries to Bhayshul Tuten's 15 in Jacksonville's season opener. Considering Rodriguez contributes almost nothing as a pass-catcher, with just six receptions in 36 career games, he'll be nothing more than a touchdown-dependent deep-league dart throw for fantasy purposes as long as Tuten is healthy. Rodriguez is unlikely to find the end zone in Week 2 against a Broncos defense that allowed the second-fewest rushing yards and fourth-fewest rushing TDs (eight) to RBs last season, though Denver gave up two total TDs to Chiefs RB Kenneth Walker in Week 1.",
+        "3": "Chris Rodriguez has notched just six rushing attempts in each of his first two games with the Jaguars. He's averaging a paltry 3.0 yards per carry and has yet to earn a target in the passing game, where Rodriguez has been a non-factor his entire NFL career. Bhayshul Tuten has 28 carries this season and is the clear lead back for the Jaguars. Rodriguez isn't an advisable fantasy play in Week 3 against a Patriots defense that's allowing a minuscule 8.0 points per game.",
+        "4": "Chris Rodriguez has recorded between six and eight carries in each of his first three games with the Jaguars heading into a Week 4 road tilt at Cincinnati. He scored his first TD of the season in the Week 3 rout of the Patriots, but Rodriguez will remain a touchdown-dependent deep-league option as long as Bhayshul Tuten is available. The Bengals have allowed the most receiving yards in the league to RBs, but Rodriguez almost certainly won't capitalize on that weakness, as he has yet to earn a target this year and has just six career catches in 38 games.",
+        "5": "Chris Rodriguez has a consistent role as the Jaguars' No. 2 RB behind Bhayshul Tuten, but Rodriguez's usage level is too low to warrant lineup consideration in most formats. Rodriguez has recorded between six and eight carries in each of his first four games with the Jaguars. He's riding a two-game TD streak but has been a complete non-factor in the passing game with zero targets while averaging a mediocre 4.2 yards per carry. Jacksonville faces an Eagles defense in Week 5 that ranks among the 10 most generous to RBs on the ground, allowing 106 rushing yards per game to the position.",
+        "6": "Chris Rodriguez has exceeded six rushing attempts in only one of five games with the Jaguars and has just one catch all season. With starting RB Bhayshul Tuten healthy heading into a Week 6 matchup with the Texans, Rodriguez doesn't look like a usable fantasy option in most formats against a stout Houston front seven that's limiting RBs to 3.5 yards per carry. Rodriguez remains a viable bench stash for managers hedging against a Tuten injury.",
+        "8": "Chris Rodriguez remains No. 2 on Jacksonville's RB depth chart behind Bhayshul Tuten, limiting Rodriguez's Week 8 fantasy appeal to deeper formats. Rodriguez logged a season-high 11 carries in Jacksonville's Week 6 loss to the Texans prior to a Week 7 bye. He has handled fewer than six carries only once all season, but Rodriguez is a non-factor in the passing game, with just one catch in 2026. Rodriguez will be a touchdown-dependent fantasy play in Week 8 against a Colts defense that has allowed five rushing scores to RBs through seven games.",
+        "9": "Chris Rodriguez is the clear No. 2 RB for the Jaguars behind Bhayshul Tuten heading into a Week 9 trip to Baltimore. Rodriguez has made the most of his opportunities, setting season highs in scrimmage yards in each of the past two games, with 55 in Week 6 against the Texans and 58 in Week 8 against the Colts. He remains a touchdown-dependent fantasy option for Week 9, as Rodriguez has just two catches this season and is averaging just under seven touches per game overall. The Ravens have allowed seven rushing scores to RBs in eight games, but there's an elevated chance of the Jaguars pulling away and leaning on Rodriguez more to run out the clock since Baltimore could be down to its third-string QB."
       }
     },
     {
@@ -5350,10 +5349,11 @@
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
-        "onTeamId": 5,
+        "onTeamId": 0,
         "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1795939200000
       }
     },
     {
@@ -5613,9 +5613,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1795852800000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
