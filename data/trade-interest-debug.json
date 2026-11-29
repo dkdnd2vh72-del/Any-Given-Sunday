@@ -65,7 +65,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[20]",
+      "path": "$.mTransactions2.transactions[22]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -85,7 +85,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[20].items[0]",
+      "path": "$.mTransactions2.transactions[22].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -98,7 +98,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[20].items[1]",
+      "path": "$.mTransactions2.transactions[22].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -111,7 +111,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30]",
+      "path": "$.mTransactions2.transactions[32]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -130,7 +130,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[0]",
+      "path": "$.mTransactions2.transactions[32].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -143,7 +143,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[1]",
+      "path": "$.mTransactions2.transactions[32].items[1]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 14,
@@ -156,7 +156,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[2]",
+      "path": "$.mTransactions2.transactions[32].items[2]",
       "values": {
         "fromLineupSlotId": 23,
         "fromTeamId": 8,
@@ -169,7 +169,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[3]",
+      "path": "$.mTransactions2.transactions[32].items[3]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 8,
@@ -182,7 +182,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[34]",
+      "path": "$.mTransactions2.transactions[36]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -201,7 +201,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[34].items[0]",
+      "path": "$.mTransactions2.transactions[36].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -214,7 +214,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[34].items[1]",
+      "path": "$.mTransactions2.transactions[36].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -666,11 +666,11 @@
       "path": "$.mTeam.teams[5].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 99,
-        "acquisitions": 23,
-        "drops": 22,
+        "acquisitions": 24,
+        "drops": 23,
         "misc": 0,
         "moveToActive": 64,
-        "moveToIR": 6,
+        "moveToIR": 7,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 0
@@ -3037,50 +3037,6 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
-        "id": 4047646,
-        "keeperValue": 3,
-        "keeperValueFuture": 2,
-        "lineupLocked": false,
-        "onTeamId": 8,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry.player",
-      "values": {
-        "active": true,
-        "defaultPositionId": 3,
-        "droppable": true,
-        "firstName": "A.J.",
-        "fullName": "A.J. Brown",
-        "id": 4047646,
-        "injured": true,
-        "injuryStatus": "INJURY_RESERVE",
-        "lastName": "Brown",
-        "lastNewsDate": 1795803518000,
-        "lastVideoDate": 1792766133000,
-        "proTeamId": 17,
-        "seasonOutlook": "Brown was traded to the Patriots in June. The veteran receiver enters 2026 looking to continue his streak of finishing in the top 15 in fantasy points per game during each of the four seasons he was with the Eagles. That includes an 11th-place finish in 2025 in which Brown reached the 1,000-yard mark for the sixth time in his seven NFL seasons while finding the end zone exactly seven times for the third year in a row. Brown continues to benefit from elite usage (he has finished no lower than seventh among WRs in target share each of the past seven seasons) and elite efficiency (he has finished 80th percentile or better in yards per route run all seven years). He could use more end zone targets in New England (he had a career-low four last season), but Brown, 29, is set to work as Drake Maye's top target in a good Patriots' offense. He is a fringe fantasy WR1.",
-        "universeId": 1
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "A.J. Brown will look to return from a two-week absence when the Patriots face the Lions in Week 10. Limited to just three games thus far, Brown amassed 16 targets in his last two outings and figures to again draw heavy volume if healthy. In a game where the Patriots could be down their top two running backs, a pass-heavy shootout appears possible, setting Brown up for a big game against a Lions secondary that's allowing 8.0 yards per target to opposing wideouts.",
-        "12": "A.J. Brown seems unlikely to play in Week 12 when the Patriots face the Chargers due to lingering hamstring issues. Mack Hollins, DeMario Douglas, Efton Chism and Kyle Williams could see elevated roles, but with Tommy DeVito under center, all will be volatile options.",
-        "2": "A.J. Brown won't suit up for at least four weeks for the Patriots, beginning in Week 2 against the Steelers, after landing on injured reserve due to a high-ankle sprain. Romeo Doubs, DeMario Douglas and Mack Hollins figure to be New England's top three wideouts.",
-        "7": "A.J. Brown will continue shaking off some rust when the Patriots face the Bears in Week 7. Returning from a four-week absence due to an ankle injury, Brown amassed 10 targets in Week 6 but finished with just three catches for 27 yards while struggling with drops. With New England's passing game operating at a high level, featuring 10 touchdown passes in three weeks, Brown should have ample opportunity for a breakout performance against a Chicago secondary that's allowing 9.8 yards per target to opposing wideouts.",
-        "8": "A.J. Brown will look to get on track when the Patriots face the Dolphins in Week 8. Brown has caught three passes in each of his three outings for his new squad, failing to score or top 48 receiving yards. While Miami has surrendered 14 touchdown passes overall, only three have gone to wide receivers, resulting in the second-fewest fantasy points allowed despite an appealing 8.8 yards per target. Brown may still be a week away from a breakout in his new uniform.",
-        "9": "A.J. Brown's availability for the Patriots' Week 9 game against the Packers is uncertain due to lingering knee and ankle injuries. Brown was a late-week addition to the injury report with a knee issue that has seemingly persisted since last season, in addition to an ankle problem that previously cost him four games. When healthy, Brown has been targeted regularly but has struggled with drops, posting a season-high 48 yards in Week 7. Should he play, he'll face a Packers defense that has allowed the sixth-fewest fantasy points to opposing receivers but has been vulnerable to their opposition's top option, allowing 70 or more yards six times."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[2].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 14.8,
         "id": 4258173,
         "keeperValue": 2,
@@ -3093,7 +3049,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[2].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Nico Collins has shared the wealth in recent weeks as the locked-in C.J. Stroud spreads the ball around to a deep Texans WR room that also includes Xavier Hutchinson, Tank Dell, Marvin Harrison and Kayshon Boutte. Collins has been targeted five or fewer times in each of the past three games, scoring just once over that span while averaging three catches for 45 yards. He'll need to pick up the pace to reach the 1,000-yard receiving mark for a fourth consecutive season. Collins has dropped from his customary fantasy WR1 standing to the WR2 range for a Week 10 matchup with a Browns secondary that's allowing 144 yards per game to WRs.",
         "11": "Nico Collins has had an inconsistent season but remains a borderline fantasy WR1 for Houston's Week 11 matchup with a Colts defense that's allowing 149 yards per game to WRs and could be without top cornerback Sauce Gardner (calf). Collins drew 16 targets in the Week 10 loss to Cleveland after being targeted 14 times over the previous three games combined. His season average of 68 yards per game is his lowest mark since 2022. He exceeded 1,000 yards in every season from 2023 through 2025 but sits at just 478 yards through Houston's first nine games, two of which he missed due to a hamstring injury. Collins has scored five times in seven appearances and continues to work as the top target for C.J. Stroud.",
@@ -3108,7 +3064,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[3].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[2].playerPoolEntry",
       "values": {
         "appliedStatTotal": 13.4,
         "id": 4723086,
@@ -3122,7 +3078,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[3].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[2].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Colston Loveland will remain a top option in Chicago's passing game against the Saints in Week 11. Loveland has seen success lately after a shaky start to the season, surpassing 50 yards in his last four games and finding the end zone twice in that stretch. The second-year tight end has now posted a 37-363-2 receiving line off 57 targets in the first nine outings of the season. He'll face a New Orleans defense that's ranked 25th in fantasy points allowed to TEs.",
         "12": "Colston Loveland will seek to keep it rolling in Week 12 as the Bears play the Lions. Loveland found the end zone again in Week 11 against the Saints, pairing his touchdown with three catches for 29 yards. The second-year tight end has now put together a 27-282-3 receiving line over the last five games after a shaky start to the season. Detroit has allowed the most fantasy points per game to the TE position.",
@@ -3137,7 +3093,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[4].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[3].playerPoolEntry",
       "values": {
         "appliedStatTotal": 8.3,
         "id": 4882093,
@@ -3151,7 +3107,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[4].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[3].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Bhayshul Tuten played through foot and ankle injuries in Jacksonville's Week 9 win over the Ravens. He scored his fifth touchdown in the past three games but was held to a season-low 29 scrimmage yards, less than half of his previous low of 62 yards from Week 2. Tuten has had a few extra days to recover since last Thursday's win and should be ready to assume his usual role as Jacksonville's top RB for a juicy Week 10 road matchup against the Titans, who are allowing 135 scrimmage yards per game to RBs. He profiles as a low-end RB1 or high-end RB2 in fantasy for Week 10, especially if his practice participation levels indicate that Tuten's injury scare is behind him.",
         "11": "Bhayshul Tuten has scored six times during his current four-game TD streak, and he has mustered at least 87 scrimmage yards in seven of Jacksonville's nine games this season. The second-year stud has crept into fantasy RB1 territory ahead of Jacksonville's Week 11 road game against the Giants, who have allowed just four rushing TDs to RBs but also three receiving TDs to the position through nine games. Tuten has five rushing TDs and three receiving scores this season while notching at least 12 carries in every game and two-plus receptions in all but two outings. His well-rounded skill set allows Jacksonville's lead back to maintain a prominent role regardless of the score.",
@@ -3165,7 +3121,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[5].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[4].playerPoolEntry",
       "values": {
         "appliedStatTotal": 16.5,
         "id": 4248528,
@@ -3179,7 +3135,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[6].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[5].playerPoolEntry",
       "values": {
         "appliedStatTotal": 28.5,
         "id": 4429096,
@@ -3193,7 +3149,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[7].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[6].playerPoolEntry",
       "values": {
         "appliedStatTotal": 4.3,
         "id": 4385690,
@@ -3207,7 +3163,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Dalton Kincaid's role in the Bills offense may be sliding as they enter a Week 10 matchup against the Jets. In Buffalo's first six games, Kincaid garnered less than a 66% snap share just once, but since the team's Week 7 bye, he's been under 60% in two outings, resulting in just nine targets. The Jets have been vulnerable against tight ends, allowing at least 72 yards in three straight weeks, but Kincaid's recent workload is a concern.",
         "11": "A lack of opportunities could keep the Bills' Dalton Kincaid from exploiting the Dolphins' defense in Week 11. He had just three targets for the second straight game in Week 10, and his snap share has declined in each of the last three games since Buffalo's Week 7 bye, reaching a season-low 46% in Week 10. Buffalo has been a run-heavy offense, often leaving Kincaid off the field in favor of more traditional blocking tight ends. With declining snaps, he will be left with too few chances to beat a defense that's allowing the seventh-most fantasy points per game to the position.",
@@ -3222,7 +3178,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[7].playerPoolEntry",
       "values": {
         "appliedStatTotal": 22.200000000000003,
         "id": 4361741,
@@ -3236,7 +3192,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Brock Purdy will continue to push toward MVP consideration when the 49ers face Dallas in Week 10. Purdy helped San Francisco improve to 7-1 this past Sunday with a win over the Raiders during which he threw for 232 yards with two touchdowns and one interception despite working without the team's top two wideouts, Mike Evans (Achilles) and Deebo Samuel (hamstring). Purdy also ran for 40 yards and a score in the victory, and he currently ranks sixth among NFL quarterbacks with 201 rushing yards on the campaign. Even if Evans and/or Samuel remain out for Week 10, the addition of Keenan Allen at the trade deadline should provide him with a reliable fallback option. Purdy is primed for a big day against a Cowboys defense that ranks 25th in the league by allowing a 99.1 quarterback rating this season.",
         "11": "Brock Purdy is coming off one of the best performances of his career as the 49ers prepare to host Minnesota in Week 11. Purdy threw for a career-best 389 yards with three touchdowns and no interceptions this past Sunday in a win over Dallas. The star quarterback now ranks second among QBs with at least 100 pass attempts in QB rating (115.2) and has posted an impressive 20:5 TD:INT. However, Purdy faces a tough test in the Vikings, who lead the NFL with 37 sacks and have allowed only six passing touchdowns while recording 10 interceptions.",
@@ -3251,7 +3207,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4832800,
@@ -3265,7 +3221,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Denzel Boston and the Browns welcome the 3-5 Texans to town in Week 10. He corralled six of seven targets for 98 yards during Cleveland's 23-22 overtime loss in Week 9. Boston just missed the 100-yard mark but established a new career high in receiving yards, pacing his team in receptions, yardage, and targets. He showed great rapport with Shedeur Sanders, who earned his first start of the season, but Deshaun Watson (concussion) is likely to return from a one-game absence to face his former team. Boston will look to build upon this effort against a Houston defense allowing the third-most fantasy points per game (38.5) to opposing WRs.",
         "12": "Denzel Boston and the Browns host the 4-7 Raiders on Sunday Night Football in Week 12. He brought in one of two targets for 16 yards during Cleveland's 27-24 win in Week 10. Boston struggled while appearing to aggravate a toe injury in the victory, but hopefully, the rookie has had enough time to get close to 100% following the team's bye. Boston will aim to find the end zone for the first time since Week 5 against a Las Vegas defense that's given up 13 TDs to the position, tied for fourth most in the league.",
@@ -3279,7 +3235,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 5.5,
         "id": -16030,
@@ -3293,7 +3249,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry.player",
+      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 16,
@@ -3309,7 +3265,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 43.900000000000006,
         "id": 4832955,
@@ -3323,7 +3279,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Emmett Johnson took advantage of his opportunities again in Kansas City's Week 9 win over the Jets, scoring his first career rushing touchdown while gaining 34 yards on six carries. Kenneth Walker, who found the end zone three times in the victory, remains firmly on top of the depth chart, but Johnson is beginning to earn a steady workload as the No. 2 option in the backfield. The rookie is averaging a tidy 4.3 yards per carry on the ground, while adding a 14-237-1 line on 16 targets over eight games. Johnson could make an impact on limited touches again in Week 10 against a Falcons defense that's tied for 29th in fantasy points per game allowed to RBs.",
         "11": "Emmett Johnson was incredible in his first career NFL start in Week 10 against the Falcons, leading Kansas City to a big win with 171 scrimmage yards and two receiving touchdowns. The opportunity came with Kenneth Walker sidelined by a groin injury, but the issue isn't expected to keep the former Seahawk sidelined for long. Johnson's performance does make a case for him to take on a bigger workload as the No. 2 option in the backfield once Walker is back. Johnson will look to exploit what volume he gets in Week 11 against a Cardinals defense that's tied for 18th in fantasy points per game allowed to RBs.",
@@ -3337,7 +3293,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 21.200000000000003,
         "id": 5081432,
@@ -3351,7 +3307,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Antonio Williams tied for third on the Commanders in targets last game.  Unfortunately, despite seeing six targets, Williams managed only three catches for 25 yards in the 20-13 loss to the Rams. Williams is unlikely to break loose in Week 10 versus the Giants either. New York is allowing just 177.8 passing yards per tilt, which is third in the NFL.",
         "11": "Antonio Williams found the end zone last game for Washington. The rookie snagged two passes for 42 yards and a touchdown in the 24-21 win over the G-Men. Williams has at least two catches in every game this season, and should continue to see steady work in the absence of Terry McLaurin. However, in Week 11, he will be facing a Bengals defense allowing just 216.2 passing yards per tilt, which is 11th in the league. In addition, Cincy has yielded just 11 passing scores, which is tied for fifth in the NFL.",
@@ -3365,7 +3321,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 11.4,
         "id": 4360234,
@@ -3379,7 +3335,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 15.2,
         "id": 3116164,
@@ -3393,7 +3349,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 22.88,
         "id": 4837248,
@@ -3404,6 +3360,32 @@
         "rosterLocked": false,
         "status": "ONTEAM",
         "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 7.4,
+        "id": 4879194,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Josh Cameron has just one catch over Jacksonville's last three games as the Jaguars have gone with more heavy multi-TE looks while relying less on their depth WRs behind Parker Washington and Jakobi Meyers. A Week 10 matchup with a Titans defense that's allowing the most catches and yards per game offers a bounce-back opportunity, but Cameron's recent lack of involvement leaves him as just a deep-league dart throw for Week 10, even against the lowly Titans. The rookie sixth-round pick showed promise early with 42-plus receiving yards or a TD in four of his first five NFL appearances before slowing down recently.",
+        "11": "Josh Cameron recorded a career-high 67 receiving yards and his third NFL touchdown in Jacksonville's Week 10 win over the Titans, bouncing back after a fallow three-game stretch during which he had just one catch for six yards. The rookie sixth-round pick has been inconsistent while working in a depth role behind Parker Washington and Jakobi Myers, which has usually resulted in a snap share hovering around 40%. Cameron is more likely to hit a valley than a peak in Week 11 against a Giants pass defense that ranks among the league's stingiest, so higher-probability dart throws are likely to be found on most waiver wires, even with six teams on bye.",
+        "12": "Josh Cameron has posted the two highest yardage totals of his young career in Jacksonville's last two games, catching six of 10 targets for 111 yards and a touchdown over that span. The rookie sixth-round pick is well positioned to build on his recent success in Week 12, when the Jaguars host a Titans defense that's allowing receivers to pile up 16 catches for 210 yards per game, both of which are league-high averages. Cameron seems to have supplanted Brian Thomas as Jacksonville's No. 3 WR behind Parker Washington and Jakobi Meyers.",
+        "4": "Josh Cameron has two touchdown catches in his first three games for the Jaguars, but the rookie sixth-round pick has drawn only three targets heading into a Week 4 road game against the Bengals. His nose for the end zone could pique the interest of managers in dynasty or keeper leagues, but Cameron isn't a viable fantasy option as long as WRs Parker Washington, Jakobi Meyers, and Brian Thomas are healthy. Cameron has also been contributing on special teams, both as a kick returner and in kick coverage.",
+        "5": "Josh Cameron has made some splashy plays for the Jaguars, scoring two TDs in his first four games while catching five of six targets for 74 yards. Dynasty managers should take notice of the rookie sixth-round pick's promising start, but Cameron doesn't get enough volume in a Jaguars WR room that also includes Parker Washington, Jakobi Meyers, and Brian Thomas to warrant much attention in redraft leagues heading into the Jaguars' Week 5 matchup with the Eagles in London. The Eagles are allowing 162 yards per game to WRs.",
+        "6": "Josh Cameron has topped 40 yards in each of Jacksonville's last two games and earned a career-high six targets in the Week 5 win over the Eagles as his role continues to grow. The rookie sixth-round pick drew just six targets over his first four games combined, so his floor remains too low to trust with a starting spot despite a favorable Week 6 matchup against a Texans secondary that has been among the worst in the league. However, Cameron's recent trends have been encouraging, so he's a player to monitor in dynasty formats and even deeper redraft leagues.",
+        "8": "Josh Cameron earned a season-high 50% snap share for the Jaguars in Week 6 against the Texans, though the rookie sixth-round pick finished that game without a target. Cameron's floor remains low due to his inconsistent usage in Jacksonville's deep WR room, but he has shown flashes of potential with either a TD or at least 42 receiving yards in four of his first six NFL appearances. Coming out of Jacksonville's Week 7 bye, Cameron is a viable forward-looking stash candidate but would be a risky lineup activation in Week 8 against the Colts, since Parker Washington and Jakobi Meyers are still clearly ahead of him on the depth chart, and Brian Thomas and Travis Hunter both bring first-round pedigrees."
       }
     },
     {
