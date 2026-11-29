@@ -1,7 +1,65 @@
 {
   "matches": [
     {
-      "path": "$.mTransactions2.transactions[5]",
+      "path": "$.mTransactions2.transactions[0]",
+      "values": {
+        "bidAmount": 0,
+        "executionType": "EXECUTE",
+        "expirationDate": 1796147722122,
+        "id": "5596b6d9-ec9a-409d-a228-0ccdc5b204a8",
+        "isActingAsTeamOwner": false,
+        "isLeagueManager": false,
+        "isPending": true,
+        "memberId": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
+        "proposedDate": 1795974922084,
+        "rating": 0,
+        "scoringPeriodId": 12,
+        "status": "PENDING",
+        "teamId": 8,
+        "type": "TRADE_PROPOSAL"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[0].items[0]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4385690,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[0].items[1]",
+      "values": {
+        "fromLineupSlotId": 20,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 5081432,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[0].items[2]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 5,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4432665,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[6]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -20,7 +78,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[5].items[0]",
+      "path": "$.mTransactions2.transactions[6].items[0]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 14,
@@ -33,7 +91,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[5].items[1]",
+      "path": "$.mTransactions2.transactions[6].items[1]",
       "values": {
         "fromLineupSlotId": 23,
         "fromTeamId": 11,
@@ -46,7 +104,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[6]",
+      "path": "$.mTransactions2.transactions[7]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -65,7 +123,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[22]",
+      "path": "$.mTransactions2.transactions[25]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -85,7 +143,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[22].items[0]",
+      "path": "$.mTransactions2.transactions[25].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -98,7 +156,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[22].items[1]",
+      "path": "$.mTransactions2.transactions[25].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -111,7 +169,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32]",
+      "path": "$.mTransactions2.transactions[36]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -130,7 +188,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32].items[0]",
+      "path": "$.mTransactions2.transactions[36].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -143,7 +201,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32].items[1]",
+      "path": "$.mTransactions2.transactions[36].items[1]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 14,
@@ -156,7 +214,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32].items[2]",
+      "path": "$.mTransactions2.transactions[36].items[2]",
       "values": {
         "fromLineupSlotId": 23,
         "fromTeamId": 8,
@@ -169,7 +227,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32].items[3]",
+      "path": "$.mTransactions2.transactions[36].items[3]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 8,
@@ -182,7 +240,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[36]",
+      "path": "$.mTransactions2.transactions[40]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -201,7 +259,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[36].items[0]",
+      "path": "$.mTransactions2.transactions[40].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -214,7 +272,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[36].items[1]",
+      "path": "$.mTransactions2.transactions[40].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -223,6 +281,67 @@
         "playerId": 4047365,
         "toLineupSlotId": -1,
         "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mPendingTransactions.pendingTransactions[0]",
+      "values": {
+        "bidAmount": 0,
+        "executionType": "EXECUTE",
+        "expirationDate": 1796147722122,
+        "id": "5596b6d9-ec9a-409d-a228-0ccdc5b204a8",
+        "isActingAsTeamOwner": false,
+        "isLeagueManager": false,
+        "isPending": true,
+        "memberId": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
+        "proposedDate": 1795974922084,
+        "rating": 0,
+        "scoringPeriodId": 12,
+        "status": "PENDING",
+        "teamId": 8,
+        "type": "TRADE_PROPOSAL"
+      }
+    },
+    {
+      "path": "$.mPendingTransactions.pendingTransactions[0].items[0]",
+      "values": {
+        "acquisitionBudget": 0,
+        "fromLineupSlotId": 6,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4385690,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mPendingTransactions.pendingTransactions[0].items[1]",
+      "values": {
+        "acquisitionBudget": 0,
+        "fromLineupSlotId": 20,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 5081432,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mPendingTransactions.pendingTransactions[0].items[2]",
+      "values": {
+        "acquisitionBudget": 0,
+        "fromLineupSlotId": 6,
+        "fromTeamId": 5,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4432665,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
         "type": "TRADE"
       }
     },
@@ -585,14 +704,74 @@
       }
     },
     {
+      "path": "$.mTeam.teams[3].pendingTransactions[0]",
+      "values": {
+        "bidAmount": 0,
+        "executionType": "EXECUTE",
+        "expirationDate": 1796147722122,
+        "id": "5596b6d9-ec9a-409d-a228-0ccdc5b204a8",
+        "isActingAsTeamOwner": false,
+        "isLeagueManager": false,
+        "isPending": true,
+        "memberId": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
+        "proposedDate": 1795974922084,
+        "rating": 0,
+        "scoringPeriodId": 12,
+        "skipTransactionCounters": false,
+        "status": "PENDING",
+        "subOrder": 0,
+        "teamId": 8,
+        "type": "TRADE_PROPOSAL"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[3].pendingTransactions[0].items[0]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4385690,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[3].pendingTransactions[0].items[1]",
+      "values": {
+        "fromLineupSlotId": 20,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 5081432,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[3].pendingTransactions[0].items[2]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 5,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4432665,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
+        "type": "TRADE"
+      }
+    },
+    {
       "path": "$.mTeam.teams[3].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 126,
-        "acquisitions": 24,
+        "acquisitions": 25,
         "drops": 24,
         "misc": 0,
-        "moveToActive": 84,
-        "moveToIR": 4,
+        "moveToActive": 86,
+        "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
         "trades": 1
@@ -660,6 +839,66 @@
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
         "waiverRank": 9
+      }
+    },
+    {
+      "path": "$.mTeam.teams[5].pendingTransactions[0]",
+      "values": {
+        "bidAmount": 0,
+        "executionType": "EXECUTE",
+        "expirationDate": 1796147722122,
+        "id": "5596b6d9-ec9a-409d-a228-0ccdc5b204a8",
+        "isActingAsTeamOwner": false,
+        "isLeagueManager": false,
+        "isPending": true,
+        "memberId": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
+        "proposedDate": 1795974922084,
+        "rating": 0,
+        "scoringPeriodId": 12,
+        "skipTransactionCounters": false,
+        "status": "PENDING",
+        "subOrder": 0,
+        "teamId": 8,
+        "type": "TRADE_PROPOSAL"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[5].pendingTransactions[0].items[0]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4385690,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[5].pendingTransactions[0].items[1]",
+      "values": {
+        "fromLineupSlotId": 20,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 5081432,
+        "toLineupSlotId": -1,
+        "toTeamId": 5,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTeam.teams[5].pendingTransactions[0].items[2]",
+      "values": {
+        "fromLineupSlotId": 6,
+        "fromTeamId": 5,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4432665,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
+        "type": "TRADE"
       }
     },
     {
@@ -822,10 +1061,10 @@
       "path": "$.mTeam.teams[9].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 25,
-        "acquisitions": 13,
-        "drops": 13,
+        "acquisitions": 14,
+        "drops": 14,
         "misc": 0,
-        "moveToActive": 34,
+        "moveToActive": 35,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -835,7 +1074,7 @@
     {
       "path": "$.mRoster.teams[0].roster",
       "values": {
-        "appliedStatTotal": 191.14,
+        "appliedStatTotal": 196.14000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -899,13 +1138,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.800000000000001,
+        "appliedStatTotal": 7.200000000000001,
         "id": 4696981,
         "keeperValue": 0,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -961,9 +1200,9 @@
         "id": 4360248,
         "keeperValue": 13,
         "keeperValueFuture": 6,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -975,9 +1214,9 @@
         "id": 4429205,
         "keeperValue": 10,
         "keeperValueFuture": 10,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1014,13 +1253,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.740000000000002,
+        "appliedStatTotal": 16.340000000000003,
         "id": 4360310,
         "keeperValue": 0,
         "keeperValueFuture": 12,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1043,13 +1282,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.5,
+        "appliedStatTotal": 16.4,
         "id": 3916433,
         "keeperValue": 9,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1091,13 +1330,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.1,
+        "appliedStatTotal": 10.7,
         "id": 4430539,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1265,7 +1504,7 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 246.04000000000002,
+        "appliedStatTotal": 261.54,
         "tradeReservedEntries": 0
       }
     },
@@ -1358,13 +1597,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 2.0,
+        "appliedStatTotal": 7.2,
         "id": 4880281,
         "keeperValue": 0,
         "keeperValueFuture": 8,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1386,13 +1625,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 12.0,
         "id": -16016,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1522,13 +1761,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 3.5,
         "id": 4426502,
         "keeperValue": 2,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1577,13 +1816,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 17.6,
+        "appliedStatTotal": 26.900000000000002,
         "id": 4038441,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1607,7 +1846,7 @@
     {
       "path": "$.mRoster.teams[2].roster",
       "values": {
-        "appliedStatTotal": 127.96000000000001,
+        "appliedStatTotal": 137.86,
         "tradeReservedEntries": 0
       }
     },
@@ -1643,13 +1882,13 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.1,
+        "appliedStatTotal": 21.1,
         "id": 3043078,
         "keeperValue": 2,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1703,13 +1942,13 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.7,
+        "appliedStatTotal": 5.800000000000001,
         "id": 4431459,
         "keeperValue": 7,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1862,9 +2101,9 @@
         "id": 4871023,
         "keeperValue": 0,
         "keeperValueFuture": 8,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1887,13 +2126,13 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 11.0,
+        "appliedStatTotal": 16.8,
         "id": 3916148,
         "keeperValue": 0,
         "keeperValueFuture": 9,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2063,7 +2302,7 @@
     {
       "path": "$.mRoster.teams[3].roster",
       "values": {
-        "appliedStatTotal": 140.62,
+        "appliedStatTotal": 172.72,
         "tradeReservedEntries": 0
       }
     },
@@ -2104,9 +2343,9 @@
         "id": 4427366,
         "keeperValue": 5,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2163,9 +2402,9 @@
         "id": 4239993,
         "keeperValue": 3,
         "keeperValueFuture": 5,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2188,13 +2427,13 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.400000000000002,
+        "appliedStatTotal": 17.500000000000004,
         "id": 4035538,
         "keeperValue": 7,
         "keeperValueFuture": 6,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2305,13 +2544,13 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.7,
+        "appliedStatTotal": 19.2,
         "id": 4242335,
         "keeperValue": 2,
         "keeperValueFuture": 1,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2370,9 +2609,9 @@
         "id": 4429615,
         "keeperValue": 6,
         "keeperValueFuture": 5,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2444,13 +2683,13 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.0,
+        "appliedStatTotal": 21.5,
         "id": 5082424,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2472,13 +2711,13 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.1000000000000005,
+        "appliedStatTotal": 18.0,
         "id": 4362619,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2518,9 +2757,37 @@
       }
     },
     {
+      "path": "$.mRoster.teams[3].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 8.7,
+        "id": 2576925,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 5,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Darren Waller will look to continue building on his stellar performance in the Panthers' Week 10 matchup against the Saints. Waller is coming off his best game of the season in the Week 9 loss to the Broncos, catching eight of 10 targets for 90 yards and a touchdown. He's clearly established himself as Carolina's top receiving tight end, leading the team's TE corps in targets (34), receptions (23), yards (299) and touchdowns (four) through eight games. Additionally, Waller is in for a great Week 10 matchup against a New Orleans defense that's allowed 16.1 fantasy points per game to opposing TEs this year.",
+        "11": "Darren Waller is expected to remain the Panthers' top receiving option at tight end during the Week 11 matchup against the Ravens. Despite Waller leading Carolina's tight end corps in receptions (25), targets (38) and receiving yards (323) through nine games this year, he's been super inconsistent as of late. The veteran has logged two-or-fewer receptions in four of his last five games, with the exception coming in the Week 9 loss to the Broncos, in which he caught eight of 10 targets for 90 yards and a touchdown. Waller is likely too inconsistent to start right now, despite a strong Week 11 matchup against a Ravens defense that's allowed six touchdowns to opposing TEs through nine contests this season.",
+        "12": "Darren Waller is expected to remain the Panthers' top pass-catching tight end during the Week 12 matchup against the Buccaneers. Despite being overshadowed by Mitchell Evans (5-44-1) during the Week 11 win over the Ravens, Waller remains first amongst Panthers tight ends in targets (41), receptions (28) and yards (365). In his first game against the Buccaneers this season, Waller was targeted just twice but caught a 50-yard touchdown to salvage his fantasy day. He could thrive in Week 12, as Tampa Bay's defense has given up 15.0 fantasy points per game to opposing tight ends this season.",
+        "3": "Darren Waller could remain a valuable part of the Panthers' offense in the Week 3 matchup against the Browns. Through two games, Waller appears to be the Panthers' top receiving option at tight end, leading the TE room in yards (66), receptions (five) and touchdowns (two). However, having only received five targets through two weeks, Waller is likely a touchdown-or-bust streaming option going forward. He's in for a tough Week 3 matchup against a Browns defense that's given up just 10.5 PPR fantasy points per game to the position this season.",
+        "4": "Darren Waller continues to emerge as a major part of the Panthers' passing attack ahead of the Week 4 matchup against the Lions. Waller had his most productive outing of the 2026 campaign in the Week 3 loss to the Browns, catching five of eight targets for 51 yards. He's taken over as Carolina's top receiving option at TE and could continue receiving more opportunities if Jalen Coker (hamstring) or Xavier Legette (knee) remain sidelined for Week 4. Regardless, Waller is in for a phenomenal Week 4 matchup against a Detroit defense that's allowed a whopping six receiving touchdowns to tight ends in three games this season.",
+        "6": "Darren Waller is expected to remain Carolina's top receiving tight end during the Week 6 matchup against the Eagles. Despite signing with the Panthers in early August, Waller ranks first amongst the team's tight end corps in targets (19), receptions (13), yards (148) and touchdowns (two) through four games. Waller could receive fewer opportunities in Week 6, however, with Jalen Coker (quadriceps) expected to return from injury. Regardless, Waller is in for a difficult matchup against an Eagles defense that's allowed just 9.9 fantasy points per game to opposing TEs this season.",
+        "7": "Darren Waller is expected to remain the Panthers' primary pass-catching tight end in the Week 7 matchup against the Buccaneers. Despite going with a catch in Carolina's Week 6 win over the Eagles, Waller still leads the TE corps in targets (18) and yards (148) through five contests. However, Waller will likely see less opportunities to score with Jalen Coker back from injury. Regardless, Waller is in for a favorable Week 7 matchup against a Tampa Bay defense that's already allowed four receiving touchdowns to TEs this year.",
+        "8": "Darren Waller is expected to remain Carolina's top receiving option at tight end in the Week 8 matchup against the Packers. Despite the Panthers' poor offensive performance in the Week 7 loss to the Buccaneers, Waller was productive, catching one of two targets for 50 yards and a touchdown. On the season, Waller has paced Carolina's tight-end corps in touchdowns (three), targets (22) and yards (198). However, he could struggle against a strong Packers defense in Week 8 that's allowed just 9.0 fantasy points per game to opposing TEs this season, the second-fewest in the NFL.",
+        "9": "Darren Waller will look to bounce back from another poor performance in Carolina's Week 9 matchup against the Broncos. Waller has underwhelmed over the last two weeks, catching just two of four targets for 61 yards and a touchdown. Despite this, he still ranks first amongst Panthers tight ends in targets (24), yards (209) and touchdown (three), though he still likely isn't reliable enough to be a weekly starter. Waller could have success against Denver in Week 9, however, as its defense has allowed 16.9 fantasy points per game to tight ends this season, the sixth-most in the NFL."
+      }
+    },
+    {
       "path": "$.mRoster.teams[4].roster",
       "values": {
-        "appliedStatTotal": 126.16,
+        "appliedStatTotal": 147.64,
         "tradeReservedEntries": 0
       }
     },
@@ -2611,13 +2878,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.9,
+        "appliedStatTotal": 12.100000000000001,
         "id": 4569618,
         "keeperValue": 0,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2645,9 +2912,9 @@
         "id": 3916387,
         "keeperValue": 3,
         "keeperValueFuture": 5,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2782,9 +3049,9 @@
         "id": 4361050,
         "keeperValue": 0,
         "keeperValueFuture": 11,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2885,13 +3152,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.8000000000000007,
+        "appliedStatTotal": 5.800000000000001,
         "id": 4567104,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2899,13 +3166,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.4,
+        "appliedStatTotal": 13.32,
         "id": 14880,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2929,13 +3196,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.46,
+        "appliedStatTotal": 23.740000000000002,
         "id": 4432577,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2958,13 +3225,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 9.0,
+        "appliedStatTotal": 20.0,
         "id": -16020,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3001,20 +3268,20 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 147.78,
+        "appliedStatTotal": 175.48,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[5].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 15.900000000000002,
         "id": 4430807,
         "keeperValue": 1,
         "keeperValueFuture": 1,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3037,13 +3304,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.8,
+        "appliedStatTotal": 17.6,
         "id": 4258173,
         "keeperValue": 2,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3099,9 +3366,9 @@
         "id": 4882093,
         "keeperValue": 0,
         "keeperValueFuture": 5,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3237,13 +3504,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.5,
+        "appliedStatTotal": 15.5,
         "id": -16030,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3323,13 +3590,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 11.4,
+        "appliedStatTotal": 10.4,
         "id": 4360234,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3341,9 +3608,9 @@
         "id": 3116164,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3365,13 +3632,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.4,
+        "appliedStatTotal": 10.8,
         "id": 4879194,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3391,20 +3658,20 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 141.72,
+        "appliedStatTotal": 158.82000000000002,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[6].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.1,
+        "appliedStatTotal": 10.6,
         "id": 4362628,
         "keeperValue": 1,
         "keeperValueFuture": 1,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3441,13 +3708,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.5,
+        "appliedStatTotal": 26.9,
         "id": 4595348,
         "keeperValue": 0,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3565,13 +3832,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.280000000000001,
+        "appliedStatTotal": 17.520000000000003,
         "id": 4360689,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3623,13 +3890,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.7,
+        "appliedStatTotal": 14.899999999999999,
         "id": 4711533,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3742,9 +4009,9 @@
         "id": 4869645,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3795,20 +4062,20 @@
     {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 170.9,
+        "appliedStatTotal": 183.50000000000003,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[7].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 13.7,
+        "appliedStatTotal": 17.4,
         "id": 4262921,
         "keeperValue": 1,
         "keeperValueFuture": 1,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3860,13 +4127,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.6000000000000005,
+        "appliedStatTotal": 12.600000000000001,
         "id": 4239996,
         "keeperValue": 12,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3950,9 +4217,9 @@
         "id": 4432620,
         "keeperValue": 0,
         "keeperValueFuture": 6,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4014,13 +4281,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.200000000000003,
+        "appliedStatTotal": 21.1,
         "id": 4361370,
         "keeperValue": 9,
         "keeperValueFuture": 8,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4101,13 +4368,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 3.9000000000000004,
         "id": 4429059,
         "keeperValue": 0,
         "keeperValueFuture": 11,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4178,13 +4445,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 11.3,
+        "appliedStatTotal": 12.3,
         "id": 3042519,
         "keeperValue": 8,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4240,13 +4507,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.0,
+        "appliedStatTotal": 21.0,
         "id": -16034,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4281,7 +4548,7 @@
     {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 175.6,
+        "appliedStatTotal": 190.3,
         "tradeReservedEntries": 0
       }
     },
@@ -4302,13 +4569,13 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.6,
+        "appliedStatTotal": 9.2,
         "id": 4362238,
         "keeperValue": 3,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4517,13 +4784,13 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.5,
+        "appliedStatTotal": 26.6,
         "id": 4036133,
         "keeperValue": 6,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4574,13 +4841,13 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 13.4,
+        "appliedStatTotal": 15.4,
         "id": 4686361,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4621,9 +4888,9 @@
         "id": 4686422,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4689,7 +4956,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 125.9,
+        "appliedStatTotal": 143.20000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -4784,13 +5051,13 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.9,
+        "appliedStatTotal": 32.0,
         "id": 3915511,
         "keeperValue": 0,
         "keeperValueFuture": 7,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 14,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4865,7 +5132,7 @@
         "injured": true,
         "injuryStatus": "OUT",
         "lastName": "Jacobs",
-        "lastNewsDate": 1795650798000,
+        "lastNewsDate": 1795968148000,
         "lastVideoDate": 1793198730000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
@@ -4928,67 +5195,19 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.7,
+        "appliedStatTotal": 9.8,
         "id": 2971573,
         "keeperValue": 0,
         "keeperValueFuture": 14,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 14,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
     },
     {
       "path": "$.mRoster.teams[9].roster.entries[9].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 7.2,
-        "id": 3054850,
-        "keeperValue": 4,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 14,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[9].roster.entries[9].playerPoolEntry.player",
-      "values": {
-        "active": true,
-        "defaultPositionId": 2,
-        "droppable": true,
-        "firstName": "Alvin",
-        "fullName": "Alvin Kamara",
-        "id": 3054850,
-        "injured": false,
-        "injuryStatus": "ACTIVE",
-        "lastName": "Kamara",
-        "lastNewsDate": 1795406559000,
-        "lastVideoDate": 1795375389000,
-        "proTeamId": 18,
-        "seasonOutlook": "Kamara is entering his age-31 season set to play a change-of-pace role behind Travis Etienne and is unlikely to be a fantasy option. Over the past seven seasons, only two backs age 31 or older have posted a top-30 fantasy campaign, and both required 16-plus touchdowns. (Kamara hasn't cleared nine TDs since 2020 and scored once in 2025). Injuries limited Kamara to career-low marks across the board last season (including a 10% target share, considerably worse than his previous career low of 18%), and he hasn't played a full season since his rookie year (2017). A longtime fantasy star, Kamara is worth no more than a late flier.",
-        "universeId": 2
-      }
-    },
-    {
-      "path": "$.mRoster.teams[9].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Kamara is expected to remain the Saints' top pass-catching running back in the Week 10 matchup against the Panthers. Kamara received fewer than 10 touches for the third time in New Orleans' last four games during the Week 9 win over the Browns, despite backfield mate Kendre Miller being release prior to the contest. Regardless, Kamara ranks first amongst Saints RBs in targets (31), receptions (25), receiving yards (150) and receiving touchdowns (one) in seven appearances this year. He could find success against a Panthers defense that's allowed 230 yards and a touchdown through the air to opposing running backs this season.",
-        "11": "Alvin Kamara will remain one of the Saints' top running backs in the Week 11 matchup against the Bears. Kamara was limited to just five touches while Travis Etienne returned from injury in the Week 10 loss to the Panthers. However, Kamara scored two touchdowns on those touches and appeared to be operating as New Orleans' top red-zone RB. With Kamara, Etienne and Audric Estime all playing roles in the Saints' backfield, it may be hard to trust any of them going forward. Kamara could take advantage of a Chicago defense that's allowed 7.3 yards per target and two receiving touchdowns to opposing RBs this season.",
-        "12": "Alvin Kamara will likely play a minimal offensive role during the Saints' Week 12 matchup against the Bengals. Despite finding the end zone during the Week 11 loss to the Saints, Kamara played just eight offensive snaps while Travis Etienne and CJ Donaldson each played 32. Additionally, Kamara has received just seven touches over the Saints' last two games, suggesting his role in the offense has diminished. Expect Kamara to have minimal value in Week 12 against a Bengals defense that's given up just 294 receiving yards to RBs through nine games this year.",
-        "2": "Alvin Kamara (knee) is expected to serve as one of the Saints' top running backs if active for the Week 2 matchup against the Ravens. Kamara was sidelined for Week 1 but is expected to return for Week 2, likely operating as the Saints' top receiving back. He could take work away from Travis Etienne, who caught seven of eight targets in last week's overtime loss. Tyler Shough attempted 56 passes in Week 1, which bodes well for Kamara's potential upside as a receiver. He's in for a solid Week 2 matchup as well, with the Ravens defense giving up 5.3 yards per touch to RBs in Week 1.",
-        "3": "Alvin Kamara is expected to operate as the Saints' top pass-catching back in the Week 3 matchup against the Raiders. In his return from a sprained MCL in the Week 2 win over the Ravens, Kamara led the Saints' backfield in carries (nine), targets (six) and receptions (five). Despite this, Travis Etienne was more efficient with his opportunities, averaging 3.1 yards per carry compared to Kamara's 1.7. Even so, the Saints' backfield is in for a tough Week 3 matchup against a Las Vegas defense that's allowed just 3.8 yards per carry thus far.",
-        "4": "Alvin Kamara will likely be in for a larger offensive role with Travis Etienne (hamstring)  sidelined for New Orleans' Week 4 matchup against the Falcons. Kamara has received nine carries in each of the last two weeks after sitting out Week 1, but he's struggled with efficiency, averaging just 2.8 yards per carry. Additionally, he saw just one target in the Week 3 loss to the Raiders, suggesting he may not have the same receiving volume as in past years. Regardless, this receiving volume should increase with Etienne out for Week 4. Kamara could still struggle against a Falcons defense that's given up 13.5 PPR fantasy points per game to RBs this season.",
-        "5": "Alvin Kamara is expected to remain the Saints' top running back while Travis Etienne (hamstring) is sidelined during the Week 5 matchup against the Vikings. In his first game without Etienne this season, Kamara totaled 58 yards on 12 touches, but his workload was largely impacted by the game script. He led New Orleans' backfield in targets (seven), which is a positive sign for his fantasy outlook going forward. Even so, Kamara is in for a tough Week 5 matchup against a Minnesota defense that's allowed just 14.7 fantasy points per game to running backs this season, the fewest in the NFL.",
-        "6": "Alvin Kamara is expected to remain one of the Saints' top running backs in the Week 6 matchup against the Giants. Despite operating as New Orleans' No. 1 RB over the last two weeks, Kamara logged fewer snaps (12) and carries (three) than Kendre Miller (six carries on 13 snaps) in the Week 5 loss to the Vikings. Additionally, he got fewer targets than Miller (two to three), which is a very negative sign for his outlook going forward. Even so, Kamara could be productive against a Giants defense that's given up just 94 receiving yards but two receiving touchdowns to RBs this season.",
-        "7": "Alvin Kamara is expected to remain one of the Saints' top running backs in the Week 7 matchup against the Steelers. Kamara had his best game of the 2026 campaign in a Week 6 win over the Giants, accounting for 69 yards and a touchdown on nine touches. Despite this, he logged just 18 offensive snaps, which is fewer both than Kendre Miller (31) and CJ Donaldson (22). Kamara dealt with an injury in the first half, but with Miller receiving 20 carries, it appears as if Kamara's upside is limited, operating primarily as a receiver out of the backfield. Additionally, he's in for a tough Week 7 matchup against a Steelers defense that's given up just 20.8 fantasy points per game to opposing RBs this season.",
-        "9": "Alvin Kamara is expected to remain the Saints' top pass-catching running back in the Week 9 matchup against the Browns. Kamara has received seven targets in two of New Orleans' last four games, proving his value to the team's passing attack. While not the most effective rusher at this stage in his career, Kamara has averaged 43 total yards on 10.5 touches per game through six contests this season. He could struggle against a tough Browns defense that's allowed just 28 total receptions to running backs through eight games this season."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[9].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 12.2,
         "id": 4688813,
@@ -5002,7 +5221,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[9].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Josh Downs was traded to the Chiefs where he'll be catching passes from Patrick Mahomes, assuming the QB is healthy after hurting his elbow in Week 9. Downs will enjoy a QB upgrade, but he'll face more competition for targets from Rashee Rice, Xavier Worthy and Travis Kelce. With Worthy also nursing an injury, Downs could log a big workload in Week 10 against a Falcons secondary that just traded away safety Jessie Bates and ranks 19th in fantasy points per game allowed to WRs.",
         "11": "Josh Downs made an immediate difference in his Kansas City debut, catching four of five targets for 53 yards and a touchdown in Sunday's win over the Falcons despite running just eight routes and playing only 10 snaps. Picked up from the Colts at the trade deadline, Downs' efficiency on a limited workload bodes well, but he'll still be the No. 2 wide receiver behind Rashee Rice, with Travis Kelce and the team's running backs also factoring significantly into the passing game. Downs will try to build on this performance in Week 11 against a Cardinals secondary that ranks 17th in fantasy points per game allowed to WRs.",
@@ -5018,7 +5237,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[9].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 11.5,
         "id": -16003,
@@ -5032,7 +5251,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[12]",
+      "path": "$.mRoster.teams[9].roster.entries[11]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -5044,7 +5263,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[9].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4567048,
@@ -5058,7 +5277,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[13]",
+      "path": "$.mRoster.teams[9].roster.entries[12]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -5069,7 +5288,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[9].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 19.1,
         "id": 4685472,
@@ -5083,7 +5302,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 21.6,
         "id": 4373678,
@@ -5097,7 +5316,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Khalil Shakir remains an efficient secondary option in the Bills' passing game ahead of a Week 10 matchup with the Jets. He caught four passes in Week 9, the fifth time in eight outings he's done so, resulting in 50 or more yards at the same rate. Shakir has only one touchdown, and the Jets' secondary has allowed just nine touchdown catches by receivers, likely limiting Shakir's potential in Week 10, but his role and usage are clear and steady, setting him up for stability as a potential streamer.",
         "11": "Khalil Shakir is in search of a bounce-back outing in Week 11 when the Bills face the Dolphins. He logged only three targets in Week 10, the second time this season he's had such low volume, and now has four games with 38 yards or fewer in nine outings. Buffalo threw only 21 times against the Jets, and if they jump to a big lead again against Miami, a similar game flow could emerge, potentially giving Shakir too few opportunities to better a secondary that's allowing 9.3 yards per target.",
@@ -5109,6 +5328,54 @@
         "6": "Khalil Shakir continues to play a minimal role in the Bills' passing game as they enter a Week 6 matchup with the Raiders. Shakir had just three targets in Week 5, the second time he's experienced that limited volume in three weeks despite the continued absence of DJ Moore (shoulder). Shakir is averaging a career-best 14.2 yards per catch and with Las Vegas proving vulnerable over the middle (nine catches, 122 yards, two touchdowns last week to DeMario Douglas and Efton Chism), Shakir could exploit a favorable matchup despite a lack of heavy volume.",
         "8": "Khalil Shakir will reprise his slot role in Week 8 when the Bills host the Ravens. Shakir hasn't directly benefited from DJ Moore's (shoulder) absence, with a largely unchanged role prior to Buffalo's Week 7 bye, logging six or more targets in four of six contests. While he's topped four catches just once, he's averaging 13.2 yards per catch, his highest mark since 2023. Baltimore's secondary has been more vulnerable to larger, outside X receivers, with Drake London, Tee Higgins, and Carnell Tate all topping 100 yards against them. Shakir will need to continue to take advantage of his opportunities to be a viable fantasy option.",
         "9": "Khalil Shakir continues to provide stability in Buffalo's passing game ahead of a Week 9 matchup with the Vikings. Shakir has recorded at least six targets in five of seven outings, going for 50 or more yards four times. It's a modest floor with only one touchdown catch, and it's even lower facing a Minnesota defense that's allowing the third-fewest fantasy points to opposing receivers, including just four touchdowns in seven games."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 8.8,
+        "id": 4432773,
+        "keeperValue": 2,
+        "keeperValueFuture": 0,
+        "lineupLocked": true,
+        "onTeamId": 14,
+        "rosterLocked": true,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 3,
+        "droppable": true,
+        "firstName": "Brian",
+        "fullName": "Brian Thomas Jr.",
+        "id": 4432773,
+        "injured": false,
+        "injuryStatus": "ACTIVE",
+        "lastName": "Thomas Jr.",
+        "lastNewsDate": 1795814782000,
+        "lastVideoDate": 1795395152000,
+        "proTeamId": 30,
+        "seasonOutlook": "Thomas is one of the biggest wild cards in fantasy after a roller-coaster start to his career. The 2024 first-round pick was fantasy's No. 4-scoring wide receiver as a rookie, but only played at that WR1 level with Mac Jones under center. Thomas averaged 5.8 targets and 14.4 fantasy PPG with Trevor Lawrence under center that season, and was even worse with Lawrence in 2025 (6.2 targets, 9.9 PPG). With Jakobi Meyers, Parker Washington and Travis Hunter in the mix, Thomas was utilized as more of a vertical threat in 2025 (his 14.4 aDOT was fourth highest), which led to a big dip in catch rate and touchdowns, as well as more drops. The Jaguars offense is suddenly very crowded, so Thomas is more likely to be a boom/bust flex than he is the superstar we expected one year ago. The 23-year-old's raw talent makes him worth middle-round consideration.",
+        "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Brian Thomas has been almost completely phased out of Jacksonville's offense, with just one catch over the past four games. Even a favorable Week 10 matchup against a Titans defense that is allowing the most catches and yards per game to WRs won't be enough to get Thomas back on the fantasy radar.",
+        "11": "Brian Thomas tied his season high with three catches in Week 10 against the Titans, but he produced just 29 yards and remains an afterthought in Jacksonville's prolific passing game. The 2024 first-round pick has just 13 receptions in nine games during what has been a disappointing third NFL season. With Parker Washington and Jakobi Meyers both healthy and clearly ahead of him on the WR depth chart, Thomas has minimal fantasy appeal for a Week 11 matchup against a stingy Giants secondary. Even if one of Washington or Meyers were to get hurt, it's unclear if Thomas would inherit additional opportunities over Josh Cameron or Travis Hunter, so Thomas is safely droppable in all but the deepest formats.",
+        "12": "Brian Thomas has just 84 receiving yards in his last eight games. He has scored three times over that span, giving Thomas an inkling of deep-league fantasy appeal in Jacksonville's Week 12 home matchup against a Titans defense that has allowed the most production in the league to wide receivers. Thomas tied his season high with three catches in the Jaguars' Week 10 win at Tennessee, though he posted just 29 receiving yards. Parker Washington and Jakobi Meyers are far more likely to capitalize on this favorable matchup.",
+        "2": "Brian Thomas tied for second on the Jaguars with 40 receiving yards on three targets in the season opener, as Trevor Lawrence threw just 21 passes in a lopsided win over the Browns. Fellow WRs Parker Washington and Jakobi Meyers both got into the end zone, while Thomas failed to score. Thomas also left the game to be evaluated for a shoulder injury, though he managed to return. There are a lot of mouths to feed in Jacksonville's passing game, and the team's entire offensive output could be limited in a Week 2 road matchup against a Denver defense that allowed the third-fewest points in the NFL last season and employs star CB Patrick Surtain. Given that context, Thomas is a boom-or-bust fantasy WR3 for Week 2.",
+        "3": "Brian Thomas has notched exactly three catches for 40 yards in each of his first two games this season, providing a baseline expectation for the 2024 first-round pick's production in Jacksonville's Week 3 home game against the Patriots. Thomas is certainly capable of more, considering he averaged over 75 receiving yards per game as a rookie and scored 10 TDs that year, but has only two TDs in 16 games since then and is unlikely to score against a Patriots defense that has allowed only one touchdown this season. Perhaps breakout teammate Parker Washington will draw attention from top Patriots cornerback Christian Gonzalez to free up some space for Thomas to operate, but Thomas' lackluster production since the start of last season coupled with the tricky matchup make him a low-end flex play at best for Week 3.",
+        "4": "Brian Thomas has played fewer than 40% of Jacksonville's offensive snaps in two of the team's first three games while totaling just 88 yards. He has been outperformed by Parker Washington and Jakobi Meyers in the Jaguars' WR room, which leaves Thomas as a risky fantasy option in Week 4 against the Bengals. Benching the struggling Thomas is a defensible move, though he still maintains starter-worthy upside here considering Thomas flashed elite talent en route to an 87-1,282-10 line as a rookie in 2024, and the Bengals just allowed three different Steelers wideouts to score in Week 3.",
+        "5": "Brian Thomas has just 25 receiving yards over Jacksonville's last two games after kicking off the season with consecutive 40-yard performances. The 2024 first-round pick has played fewer than 50% of snaps on offense while being outperformed by Parker Washington and Jakobi Meyers. Thomas is too talented to overlook completely, but he's a risky flex option for Week 5 against the Eagles in London. The matchup would become more favorable if Eagles CB Quinyon Mitchell (knee) sits. Philadelphia is allowing 162 receiving yards per game to wide receivers.",
+        "6": "Brian Thomas is coming off a Week 5 goose egg against the Eagles and has just 25 receiving yards over Jacksonville's last three games after kicking off the season with consecutive 40-yard performances. The 2024 first-round pick has a snap share below 50% this season heading into a Week 6 matchup against the Texans in London. Houston has struggled to defend WRs, allowing 193 yards per game to the position, but Thomas isn't a trustworthy fantasy option despite the favorable matchup given his recent struggles. Unless you are desperate for a bye-week plug-in in a deeper format, Thomas should be left on the bench if not dropped outright.",
+        "8": "Brian Thomas has dropped out of fantasy starting consideration in virtually all formats after finishing without a reception in each of Jacksonville's last two games. He has been outplayed by Parker Washington and Jakobi Meyers throughout the season, and even Josh Cameron and Travis Hunter have found more success in recent weeks than Thomas among Jacksonville's wide receivers. Thomas will face a Colts defense in Week 8 that's giving up 142 yards per game to WRs, but don't expect him to be a significant contributor considering he has been limited to a 9-105-1 receiving line on 20 targets through six games.",
+        "9": "Brian Thomas has caught just one of seven targets over Jacksonville's past three games, but at least that one catch went for a 12-yard touchdown in Week 8 against the Colts. Jacksonville is reportedly open to trading the 2024 first-round pick, so perhaps Thomas will be more involved in the Week 9 game plan against the Ravens to showcase his skills. The Jaguars may be able to pull away from a Ravens team that's starting its third-string QB and feed Thomas targets against a Baltimore defense that's allowing 177.6 yards per game to WRs. Thomas could be worth a speculative add if he was dropped in your league since a change of scenery could boost his value, but the upside of a possible uptick in Week 9 usage is overshadowed by the fact he has just one catch in the last three games, so Thomas is best left on the bench."
       }
     },
     {
@@ -5135,11 +5402,12 @@
         "id": 2576336,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5150,11 +5418,12 @@
         "id": 4429160,
         "keeperValue": 2,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5188,9 +5457,9 @@
         "id": 4429205,
         "keeperValue": 10,
         "keeperValueFuture": 10,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5340,11 +5609,12 @@
         "id": 4690013,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5355,11 +5625,12 @@
         "id": 2998565,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5370,11 +5641,12 @@
         "id": 4427834,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5401,11 +5673,12 @@
         "id": 4685247,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5536,11 +5809,12 @@
         "id": 4685246,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5598,11 +5872,12 @@
         "id": 4911851,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5662,11 +5937,12 @@
         "id": 3116365,
         "keeperValue": 6,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5804,11 +6080,12 @@
         "id": 4243389,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -5840,11 +6117,12 @@
         "id": 4883647,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -6031,11 +6309,12 @@
         "id": 4708049,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
@@ -6076,11 +6355,12 @@
         "id": 4360939,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1796198400000
       }
     },
     {
