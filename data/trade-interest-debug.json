@@ -59,7 +59,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[6]",
+      "path": "$.mTransactions2.transactions[7]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -78,7 +78,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[6].items[0]",
+      "path": "$.mTransactions2.transactions[7].items[0]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 14,
@@ -91,7 +91,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[6].items[1]",
+      "path": "$.mTransactions2.transactions[7].items[1]",
       "values": {
         "fromLineupSlotId": 23,
         "fromTeamId": 11,
@@ -104,7 +104,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[7]",
+      "path": "$.mTransactions2.transactions[8]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -123,7 +123,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30]",
+      "path": "$.mTransactions2.transactions[34]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -143,7 +143,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[0]",
+      "path": "$.mTransactions2.transactions[34].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -156,7 +156,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[1]",
+      "path": "$.mTransactions2.transactions[34].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -169,7 +169,78 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[42]",
+      "path": "$.mTransactions2.transactions[47]",
+      "values": {
+        "bidAmount": 0,
+        "executionType": "CANCEL",
+        "id": "01b4cd72-7804-4d84-bcb0-b7af8ef18676",
+        "isActingAsTeamOwner": false,
+        "isLeagueManager": false,
+        "isPending": false,
+        "memberId": "{DA8908AB-98F1-494C-8908-AB98F1494C2A}",
+        "proposedDate": 1796070393931,
+        "rating": 0,
+        "relatedTransactionId": "4efd150c-df0c-434e-aadf-893ceb11e748",
+        "scoringPeriodId": 12,
+        "status": "CANCELED",
+        "teamId": 14,
+        "type": "TRADE_PROPOSAL"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[47].items[0]",
+      "values": {
+        "fromLineupSlotId": 23,
+        "fromTeamId": 14,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4431299,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[47].items[1]",
+      "values": {
+        "fromLineupSlotId": 2,
+        "fromTeamId": 14,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4569173,
+        "toLineupSlotId": -1,
+        "toTeamId": 8,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[47].items[2]",
+      "values": {
+        "fromLineupSlotId": 23,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4832955,
+        "toLineupSlotId": -1,
+        "toTeamId": 14,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[47].items[3]",
+      "values": {
+        "fromLineupSlotId": 4,
+        "fromTeamId": 8,
+        "isKeeper": false,
+        "overallPickNumber": 0,
+        "playerId": 4258173,
+        "toLineupSlotId": -1,
+        "toTeamId": 14,
+        "type": "TRADE"
+      }
+    },
+    {
+      "path": "$.mTransactions2.transactions[49]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -188,7 +259,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[42].items[0]",
+      "path": "$.mTransactions2.transactions[49].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -201,7 +272,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[42].items[1]",
+      "path": "$.mTransactions2.transactions[49].items[1]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 14,
@@ -214,7 +285,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[42].items[2]",
+      "path": "$.mTransactions2.transactions[49].items[2]",
       "values": {
         "fromLineupSlotId": 23,
         "fromTeamId": 8,
@@ -227,7 +298,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[42].items[3]",
+      "path": "$.mTransactions2.transactions[49].items[3]",
       "values": {
         "fromLineupSlotId": 4,
         "fromTeamId": 8,
@@ -240,7 +311,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[46]",
+      "path": "$.mTransactions2.transactions[54]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -259,7 +330,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[46].items[0]",
+      "path": "$.mTransactions2.transactions[54].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 5,
@@ -272,7 +343,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[46].items[1]",
+      "path": "$.mTransactions2.transactions[54].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 14,
@@ -2931,7 +3002,7 @@
         "injured": true,
         "injuryStatus": "INJURY_RESERVE",
         "lastName": "Jackson",
-        "lastNewsDate": 1795017123000,
+        "lastNewsDate": 1796071826000,
         "lastVideoDate": 1793563606000,
         "proTeamId": 33,
         "seasonOutlook": "Jackson, 29, is eyeing a rebound after a disappointing, injury-plagued 2025. Jackson started the season strong (26-plus fantasy points in each of his first three games) but left Week 4 because of an injury and wasn't the same once he returned in Week 9 (13.5 fantasy points per game in his final nine outings). Jackson's overall rushing was down, but that was likely a product of him not being fully healthy, especially considering his scramble rate (8.4%) remained high. Jackson has a new coach (Jesse Minter) and playcaller (Declan Doyle), but his supporting cast is otherwise similar to a 2024 campaign in which he paced all quarterbacks in fantasy points. Assuming he's back to full health, Jackson is a strong bet for a rebound and should be valued as a high-end QB1.",
