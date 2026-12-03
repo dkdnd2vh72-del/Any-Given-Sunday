@@ -3,13 +3,13 @@
   "matchups": [
     {
       "away": {
-        "projection": 123.09,
+        "projection": 127.73,
         "score": 0.0,
         "teamId": 13,
         "teamName": "Pollard Express"
       },
       "home": {
-        "projection": 135.79,
+        "projection": 134.64,
         "score": 0.0,
         "teamId": 14,
         "teamName": "Chance make champions"
@@ -17,13 +17,13 @@
     },
     {
       "away": {
-        "projection": 124.73,
+        "projection": 125.66,
         "score": 0.0,
         "teamId": 3,
         "teamName": "Burden Of Victory IIIx"
       },
       "home": {
-        "projection": 122.78,
+        "projection": 125.51,
         "score": 0.0,
         "teamId": 1,
         "teamName": "Big Blue"
@@ -31,13 +31,13 @@
     },
     {
       "away": {
-        "projection": 124.37,
+        "projection": 123.21,
         "score": 0.0,
         "teamId": 8,
         "teamName": "King Johnson"
       },
       "home": {
-        "projection": 108.81,
+        "projection": 110.99,
         "score": 0.0,
         "teamId": 7,
         "teamName": "Gett'n Saucy"
@@ -45,13 +45,13 @@
     },
     {
       "away": {
-        "projection": 123.29,
+        "projection": 123.08,
         "score": 0.0,
         "teamId": 12,
         "teamName": "Injured Reserve"
       },
       "home": {
-        "projection": 94.23,
+        "projection": 89.82,
         "score": 0.0,
         "teamId": 5,
         "teamName": "The Bowers Rangers"
@@ -59,13 +59,13 @@
     },
     {
       "away": {
-        "projection": 123.85,
+        "projection": 124.76,
         "score": 0.0,
         "teamId": 11,
         "teamName": "More Wins Than PSI"
       },
       "home": {
-        "projection": 119.65,
+        "projection": 133.11,
         "score": 0.0,
         "teamId": 4,
         "teamName": "Champagne Step-Papi"
@@ -82,7 +82,7 @@
       "id": 1,
       "name": "Big Blue",
       "playoffSeed": 7,
-      "projection": 122.78,
+      "projection": 125.51,
       "record": {
         "losses": 14,
         "pointsAgainst": 1542.48,
@@ -97,20 +97,9 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "proTeam": "JAX",
-          "projection": 18.34,
+          "projection": 18.27,
           "slot": "QB",
           "slotId": 0,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "4696981",
-          "name": "Cam Skattebo",
-          "position": "RB",
-          "proTeam": "NYG",
-          "projection": 11.32,
-          "slot": "RB",
-          "slotId": 2,
           "tradeInterest": null
         },
         {
@@ -126,11 +115,22 @@
         },
         {
           "actual": 0.0,
+          "id": "4685702",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "proTeam": "CLE",
+          "projection": 11.67,
+          "slot": "RB",
+          "slotId": 2,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
           "id": "4374302",
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "proTeam": "DET",
-          "projection": 18.71,
+          "projection": 18.7,
           "slot": "WR",
           "slotId": 4,
           "tradeInterest": null
@@ -152,29 +152,29 @@
           "name": "Travis Kelce",
           "position": "TE",
           "proTeam": "KC",
-          "projection": 13.44,
+          "projection": 13.43,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "4685702",
-          "name": "Quinshon Judkins",
+          "id": "4696981",
+          "name": "Cam Skattebo",
           "position": "RB",
-          "proTeam": "CLE",
-          "projection": 11.36,
+          "proTeam": "NYG",
+          "projection": 11.32,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "-16012",
-          "name": "Chiefs D/ST",
+          "id": "-16027",
+          "name": "Buccaneers D/ST",
           "position": "D/ST",
-          "proTeam": "KC",
-          "projection": 5.14,
+          "proTeam": "TB",
+          "projection": 7.65,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -196,18 +196,18 @@
           "name": "Brenton Strange",
           "position": "TE",
           "proTeam": "JAX",
-          "projection": 10.91,
+          "projection": 10.98,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "-16027",
-          "name": "Buccaneers D/ST",
+          "id": "-16012",
+          "name": "Chiefs D/ST",
           "position": "D/ST",
-          "proTeam": "TB",
-          "projection": 7.65,
+          "proTeam": "KC",
+          "projection": 5.14,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -218,7 +218,7 @@
           "name": "Dylan Sampson",
           "position": "RB",
           "proTeam": "CLE",
-          "projection": 9.34,
+          "projection": 9.47,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -229,7 +229,7 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "proTeam": "JAX",
-          "projection": 13.09,
+          "projection": 13.19,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -240,7 +240,7 @@
           "name": "Kenny Gainwell",
           "position": "RB",
           "proTeam": "TB",
-          "projection": 9.01,
+          "projection": 0.0,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -270,13 +270,13 @@
       ]
     },
     {
-      "acquisitions": 39,
+      "acquisitions": 38,
       "actual": 0.0,
       "htmlId": "numbers",
       "id": 3,
       "name": "Burden Of Victory IIIx",
       "playoffSeed": 3,
-      "projection": 124.73,
+      "projection": 125.66,
       "record": {
         "losses": 10,
         "pointsAgainst": 1579.28,
@@ -346,7 +346,7 @@
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "proTeam": "CLE",
-          "projection": 12.45,
+          "projection": 13.03,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
@@ -357,7 +357,7 @@
           "name": "Jonah Coleman",
           "position": "RB",
           "proTeam": "DEN",
-          "projection": 15.26,
+          "projection": 15.61,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
@@ -401,7 +401,7 @@
           "name": "Jameson Williams",
           "position": "WR",
           "proTeam": "DET",
-          "projection": 12.77,
+          "projection": 12.76,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -453,13 +453,13 @@
       ]
     },
     {
-      "acquisitions": 11,
+      "acquisitions": 13,
       "actual": 0.0,
       "htmlId": "champagne-step-papi",
       "id": 4,
       "name": "Champagne Step-Papi",
       "playoffSeed": 6,
-      "projection": 119.65,
+      "projection": 133.11,
       "record": {
         "losses": 11,
         "pointsAgainst": 1489.6799999999998,
@@ -525,33 +525,33 @@
         },
         {
           "actual": 0.0,
-          "id": "4431459",
-          "name": "Tyler Warren",
+          "id": "4576297",
+          "name": "AJ Barner",
           "position": "TE",
-          "proTeam": "IND",
-          "projection": 0.0,
+          "proTeam": "SEA",
+          "projection": 11.01,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "4871023",
-          "name": "Carnell Tate",
+          "id": "2976212",
+          "name": "Stefon Diggs",
           "position": "WR",
-          "proTeam": "TEN",
-          "projection": 13.27,
+          "proTeam": "WSH",
+          "projection": 13.7,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "-16008",
-          "name": "Lions D/ST",
+          "id": "-16021",
+          "name": "Eagles D/ST",
           "position": "D/ST",
-          "proTeam": "DET",
-          "projection": 5.37,
+          "proTeam": "PHI",
+          "projection": 7.39,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -574,6 +574,17 @@
           "position": "QB",
           "proTeam": "CHI",
           "projection": 15.51,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4871023",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "proTeam": "TEN",
+          "projection": 13.27,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -613,22 +624,11 @@
         },
         {
           "actual": 0.0,
-          "id": "4372016",
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "proTeam": "DEN",
-          "projection": 9.39,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "2976212",
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "proTeam": "WSH",
-          "projection": 13.7,
+          "id": "4431459",
+          "name": "Tyler Warren",
+          "position": "TE",
+          "proTeam": "IND",
+          "projection": 0.0,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -636,13 +636,13 @@
       ]
     },
     {
-      "acquisitions": 25,
+      "acquisitions": 26,
       "actual": 0.0,
       "htmlId": "nabers-think-im-sellin-dope",
       "id": 5,
       "name": "The Bowers Rangers",
       "playoffSeed": 9,
-      "projection": 94.23,
+      "projection": 89.82,
       "record": {
         "losses": 16,
         "pointsAgainst": 1682.08,
@@ -690,7 +690,7 @@
           "name": "Emeka Egbuka",
           "position": "WR",
           "proTeam": "TB",
-          "projection": 11.74,
+          "projection": 11.7,
           "slot": "WR",
           "slotId": 4,
           "tradeInterest": null
@@ -701,9 +701,20 @@
           "name": "Tee Higgins",
           "position": "WR",
           "proTeam": "CIN",
-          "projection": 13.84,
+          "projection": 0.0,
           "slot": "WR",
           "slotId": 4,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4243331",
+          "name": "Cade Otton",
+          "position": "TE",
+          "proTeam": "TB",
+          "projection": 9.49,
+          "slot": "TE",
+          "slotId": 6,
           "tradeInterest": null
         },
         {
@@ -723,7 +734,7 @@
           "name": "Steelers D/ST",
           "position": "D/ST",
           "proTeam": "PIT",
-          "projection": 6.4,
+          "projection": 6.38,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -767,7 +778,7 @@
           "name": "Chris Rodriguez Jr.",
           "position": "RB",
           "proTeam": "JAX",
-          "projection": 6.11,
+          "projection": 12.63,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -778,7 +789,7 @@
           "name": "DK Metcalf",
           "position": "WR",
           "proTeam": "PIT",
-          "projection": 10.34,
+          "projection": 10.35,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -819,13 +830,13 @@
       ]
     },
     {
-      "acquisitions": 11,
+      "acquisitions": 12,
       "actual": 0.0,
       "htmlId": "gettn-saucy",
       "id": 7,
       "name": "Gett'n Saucy",
       "playoffSeed": 4,
-      "projection": 108.81,
+      "projection": 110.99,
       "record": {
         "losses": 10,
         "pointsAgainst": 1594.5400000000002,
@@ -869,10 +880,10 @@
         },
         {
           "actual": 0.0,
-          "id": "4569618",
-          "name": "Garrett Wilson",
+          "id": "4832800",
+          "name": "Denzel Boston",
           "position": "WR",
-          "proTeam": "NYJ",
+          "proTeam": "CLE",
           "projection": 0.0,
           "slot": "WR",
           "slotId": 4,
@@ -895,7 +906,7 @@
           "name": "Sam LaPorta",
           "position": "TE",
           "proTeam": "DET",
-          "projection": 12.67,
+          "projection": 12.66,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
@@ -913,11 +924,11 @@
         },
         {
           "actual": 0.0,
-          "id": "-16014",
-          "name": "Rams D/ST",
+          "id": "-16009",
+          "name": "Packers D/ST",
           "position": "D/ST",
-          "proTeam": "LAR",
-          "projection": 5.3,
+          "proTeam": "GB",
+          "projection": 7.49,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -950,7 +961,18 @@
           "name": "Courtland Sutton",
           "position": "WR",
           "proTeam": "DEN",
-          "projection": 7.83,
+          "projection": 7.82,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4569618",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "proTeam": "NYJ",
+          "projection": 0.0,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -979,22 +1001,11 @@
         },
         {
           "actual": 0.0,
-          "id": "-16009",
-          "name": "Packers D/ST",
+          "id": "-16014",
+          "name": "Rams D/ST",
           "position": "D/ST",
-          "proTeam": "GB",
-          "projection": 7.41,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "4683062",
-          "name": "Xavier Worthy",
-          "position": "WR",
-          "proTeam": "KC",
-          "projection": 6.04,
+          "proTeam": "LAR",
+          "projection": 5.3,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1013,13 +1024,13 @@
       ]
     },
     {
-      "acquisitions": 28,
+      "acquisitions": 30,
       "actual": 0.0,
       "htmlId": "king-johnson",
       "id": 8,
       "name": "King Johnson",
       "playoffSeed": 2,
-      "projection": 124.37,
+      "projection": 123.21,
       "record": {
         "losses": 9,
         "pointsAgainst": 1516.6799999999996,
@@ -1085,22 +1096,22 @@
         },
         {
           "actual": 0.0,
-          "id": "3116164",
-          "name": "Mike Gesicki",
+          "id": "4367209",
+          "name": "Greg Dulcich",
           "position": "TE",
-          "proTeam": "CIN",
-          "projection": 7.96,
+          "proTeam": "MIA",
+          "projection": 9.03,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "4882093",
-          "name": "Bhayshul Tuten",
+          "id": "4569173",
+          "name": "Rhamondre Stevenson",
           "position": "RB",
-          "proTeam": "JAX",
-          "projection": 16.66,
+          "proTeam": "NE",
+          "projection": 14.45,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
@@ -1118,13 +1129,24 @@
         },
         {
           "actual": 0.0,
-          "id": "4360234",
-          "name": "Evan McPherson",
+          "id": "16339",
+          "name": "Brandon McManus",
           "position": "K",
-          "proTeam": "CIN",
-          "projection": 8.22,
+          "proTeam": "LAR",
+          "projection": 8.2,
           "slot": "K",
           "slotId": 17,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4882093",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "proTeam": "JAX",
+          "projection": 0.0,
+          "slot": "Bench",
+          "slotId": 20,
           "tradeInterest": null
         },
         {
@@ -1151,33 +1173,11 @@
         },
         {
           "actual": 0.0,
-          "id": "4832955",
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "proTeam": "KC",
-          "projection": 6.94,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "4367209",
-          "name": "Greg Dulcich",
-          "position": "TE",
-          "proTeam": "MIA",
-          "projection": 9.03,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
           "id": "4879194",
           "name": "Josh Cameron",
           "position": "WR",
           "proTeam": "JAX",
-          "projection": 10.69,
+          "projection": 10.78,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1189,6 +1189,17 @@
           "position": "WR",
           "proTeam": "HOU",
           "projection": 7.22,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "3912547",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "proTeam": "SEA",
+          "projection": 17.87,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1213,7 +1224,7 @@
       "id": 11,
       "name": "More Wins Than PSI",
       "playoffSeed": 10,
-      "projection": 123.85,
+      "projection": 124.76,
       "record": {
         "losses": 17,
         "pointsAgainst": 1438.04,
@@ -1261,7 +1272,7 @@
           "name": "Ja'Marr Chase",
           "position": "WR",
           "proTeam": "CIN",
-          "projection": 21.23,
+          "projection": 22.14,
           "slot": "WR",
           "slotId": 4,
           "tradeInterest": null
@@ -1338,7 +1349,7 @@
           "name": "Evan Engram",
           "position": "TE",
           "proTeam": "DEN",
-          "projection": 6.65,
+          "projection": 6.64,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1349,7 +1360,7 @@
           "name": "Jadarian Price",
           "position": "RB",
           "proTeam": "SEA",
-          "projection": 10.21,
+          "projection": 10.22,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1371,7 +1382,7 @@
           "name": "Tyler Allgeier",
           "position": "RB",
           "proTeam": "ARI",
-          "projection": 12.59,
+          "projection": 12.63,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1383,8 +1394,8 @@
           "position": "QB",
           "proTeam": "NO",
           "projection": 0.0,
-          "slot": "Bench",
-          "slotId": 20,
+          "slot": "IR",
+          "slotId": 21,
           "tradeInterest": null
         }
       ]
@@ -1396,7 +1407,7 @@
       "id": 12,
       "name": "Injured Reserve",
       "playoffSeed": 8,
-      "projection": 123.29,
+      "projection": 123.08,
       "record": {
         "losses": 14,
         "pointsAgainst": 1418.54,
@@ -1433,7 +1444,7 @@
           "name": "Saquon Barkley",
           "position": "RB",
           "proTeam": "PHI",
-          "projection": 12.8,
+          "projection": 12.71,
           "slot": "RB",
           "slotId": 2,
           "tradeInterest": null
@@ -1488,7 +1499,7 @@
           "name": "Texans D/ST",
           "position": "D/ST",
           "proTeam": "HOU",
-          "projection": 6.09,
+          "projection": 5.97,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -1565,7 +1576,7 @@
           "name": "Woody Marks",
           "position": "RB",
           "proTeam": "HOU",
-          "projection": 7.05,
+          "projection": 7.06,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1584,13 +1595,13 @@
       ]
     },
     {
-      "acquisitions": 30,
+      "acquisitions": 31,
       "actual": 0.0,
       "htmlId": "pollard-express",
       "id": 13,
       "name": "Pollard Express",
       "playoffSeed": 5,
-      "projection": 123.09,
+      "projection": 127.73,
       "record": {
         "losses": 10,
         "pointsAgainst": 1381.76,
@@ -1601,11 +1612,11 @@
       "roster": [
         {
           "actual": 0.0,
-          "id": "12483",
-          "name": "Matthew Stafford",
+          "id": "4360698",
+          "name": "Joe Milton III",
           "position": "QB",
-          "proTeam": "LAR",
-          "projection": 12.01,
+          "proTeam": "PHI",
+          "projection": 16.0,
           "slot": "QB",
           "slotId": 0,
           "tradeInterest": null
@@ -1616,7 +1627,7 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "proTeam": "DET",
-          "projection": 28.42,
+          "projection": 28.41,
           "slot": "RB",
           "slotId": 2,
           "tradeInterest": null
@@ -1638,7 +1649,7 @@
           "name": "KC Concepcion",
           "position": "WR",
           "proTeam": "CLE",
-          "projection": 10.14,
+          "projection": 10.73,
           "slot": "WR",
           "slotId": 4,
           "tradeInterest": null
@@ -1671,7 +1682,7 @@
           "name": "Rashee Rice",
           "position": "WR",
           "proTeam": "KC",
-          "projection": 10.33,
+          "projection": 10.32,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
@@ -1682,7 +1693,7 @@
           "name": "49ers D/ST",
           "position": "D/ST",
           "proTeam": "SF",
-          "projection": 7.2,
+          "projection": 7.28,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -1704,18 +1715,7 @@
           "name": "Chase Brown",
           "position": "RB",
           "proTeam": "CIN",
-          "projection": 13.4,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "4360698",
-          "name": "Joe Milton III",
-          "position": "QB",
-          "proTeam": "PHI",
-          "projection": 16.05,
+          "projection": 13.48,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1744,22 +1744,33 @@
         },
         {
           "actual": 0.0,
-          "id": "4361411",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "proTeam": "PIT",
-          "projection": 7.22,
+          "id": "12483",
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "proTeam": "LAR",
+          "projection": 12.01,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "4686422",
-          "name": "Xavier Hutchinson",
+          "id": "4361411",
+          "name": "Pat Freiermuth",
+          "position": "TE",
+          "proTeam": "PIT",
+          "projection": 7.23,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4567156",
+          "name": "Treylon Burks",
           "position": "WR",
-          "proTeam": "HOU",
-          "projection": 6.48,
+          "proTeam": "WSH",
+          "projection": 8.74,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1784,7 +1795,7 @@
       "id": 14,
       "name": "Chance make champions",
       "playoffSeed": 1,
-      "projection": 135.79,
+      "projection": 134.64,
       "record": {
         "losses": 9,
         "pointsAgainst": 1616.8200000000002,
@@ -1810,7 +1821,7 @@
           "name": "Bucky Irving",
           "position": "RB",
           "proTeam": "TB",
-          "projection": 23.02,
+          "projection": 22.27,
           "slot": "RB",
           "slotId": 2,
           "tradeInterest": null
@@ -1821,7 +1832,7 @@
           "name": "Kenneth Walker III",
           "position": "RB",
           "proTeam": "KC",
-          "projection": 18.38,
+          "projection": 18.37,
           "slot": "RB",
           "slotId": 2,
           "tradeInterest": null
@@ -1854,18 +1865,18 @@
           "name": "Trey McBride",
           "position": "TE",
           "proTeam": "ARI",
-          "projection": 18.16,
+          "projection": 18.67,
           "slot": "TE",
           "slotId": 6,
           "tradeInterest": null
         },
         {
           "actual": 0.0,
-          "id": "4569173",
-          "name": "Rhamondre Stevenson",
+          "id": "4047365",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "proTeam": "NE",
-          "projection": 14.45,
+          "proTeam": "GB",
+          "projection": 13.55,
           "slot": "FLEX",
           "slotId": 23,
           "tradeInterest": null
@@ -1898,7 +1909,18 @@
           "name": "Bears D/ST",
           "position": "D/ST",
           "proTeam": "CHI",
-          "projection": 3.91,
+          "projection": 3.83,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "4832955",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "proTeam": "KC",
+          "projection": 6.96,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1910,17 +1932,6 @@
           "position": "WR",
           "proTeam": "KC",
           "projection": 7.25,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
-          "id": "4047365",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "proTeam": "GB",
-          "projection": 13.55,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
