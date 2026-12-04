@@ -46,7 +46,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30]",
+      "path": "$.mTransactions2.transactions[31]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[0]",
+      "path": "$.mTransactions2.transactions[31].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -78,7 +78,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[30].items[1]",
+      "path": "$.mTransactions2.transactions[31].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 3,
@@ -91,7 +91,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31]",
+      "path": "$.mTransactions2.transactions[32]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -109,7 +109,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[50]",
+      "path": "$.mTransactions2.transactions[51]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -128,7 +128,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[50].items[0]",
+      "path": "$.mTransactions2.transactions[51].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -141,7 +141,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[50].items[1]",
+      "path": "$.mTransactions2.transactions[51].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -154,7 +154,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[50].items[2]",
+      "path": "$.mTransactions2.transactions[51].items[2]",
       "values": {
         "fromLineupSlotId": 6,
         "fromTeamId": 4,
@@ -425,7 +425,7 @@
       "path": "$.mTeam.teams[1]",
       "values": {
         "abbrev": "VM ",
-        "currentProjectedRank": 4,
+        "currentProjectedRank": 3,
         "divisionId": 1,
         "draftDayProjectedRank": 8,
         "eliminated": false,
@@ -542,7 +542,7 @@
       "path": "$.mTeam.teams[4]",
       "values": {
         "abbrev": "Sauc",
-        "currentProjectedRank": 3,
+        "currentProjectedRank": 4,
         "divisionId": 1,
         "draftDayProjectedRank": 3,
         "eliminated": false,
@@ -567,10 +567,10 @@
       "path": "$.mTeam.teams[4].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 15,
-        "acquisitions": 12,
-        "drops": 11,
+        "acquisitions": 13,
+        "drops": 12,
         "misc": 0,
-        "moveToActive": 38,
+        "moveToActive": 39,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -2505,7 +2505,7 @@
     {
       "path": "$.mRoster.teams[4].roster",
       "values": {
-        "appliedStatTotal": 123.64000000000001,
+        "appliedStatTotal": 130.04000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -2688,55 +2688,6 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.4,
-        "id": 4038815,
-        "keeperValue": 0,
-        "keeperValueFuture": 8,
-        "lineupLocked": false,
-        "onTeamId": 7,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[4].roster.entries[6].playerPoolEntry.player",
-      "values": {
-        "active": true,
-        "defaultPositionId": 2,
-        "droppable": true,
-        "firstName": "Rico",
-        "fullName": "Rico Dowdle",
-        "id": 4038815,
-        "injured": false,
-        "injuryStatus": "ACTIVE",
-        "lastName": "Dowdle",
-        "lastNewsDate": 1795825304000,
-        "lastVideoDate": 1793558765000,
-        "proTeamId": 23,
-        "seasonOutlook": "Dowdle signed with the Steelers after nearly identical campaigns with the Cowboys in 2024 (1,328 yards and five TDs on 274 touches) and Panthers in 2025 (1,373 yards and seven TDs on 275 touches). He was effective as a rusher (4.57 yards per carry) and fairly busy as a receiver (50 targets both years) en route to finishing just inside the top 25 in fantasy points per game both seasons. Now in Pittsburgh, the 28-year-old is expected to share work with Jaylen Warren. Earning lead-rusher duties could get Dowdle into the weekly flex discussion, but the ceiling will be low and he'll likely need an injury in order to find his way to consistent fantasy output. Consider him for your bench.",
-        "universeId": 1
-      }
-    },
-    {
-      "path": "$.mRoster.teams[4].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Rico Dowdle and the Steelers travel to take on the Bengals for a Week 10 AFC North showdown. He had his best showing of the season during Week 8's victory, rushing 15 times for 56 yards and his first touchdown with Pittsburgh. Dowdle battled a toe injury in the early portion of the season, but he's starting to come along, tallying 15 touches in each of his previous two outings. He will look to keep improving versus Cincinnati's 15th-ranked defense in fantasy points allowed per game (20.9) to RBs.",
-        "11": "In Week 11, Rico Dowdle and the Steelers visit the Eagles for an interconference tilt. He rushed five times for 26 yards and caught both targets for eight yards during Pittsburgh's 38-18 loss in Week 10. Dowdle and Jaylen Warren (7 carries, 15 yards) both struggled to make much of an impact, as the Steelers managed just 247 total yards of offense on the night. Dowdle could be more involved against an Eagles squad that has lost seven in a row, but Philadelphia's defense is allowing the seventh-fewest fantasy points per game to opposing RBs (19.7) in the league.",
-        "12": "Rico Dowdle and the Steelers welcome the Broncos to town for a Week 12 meeting on Black Friday. He rushed five times for 15 yards and hauled in four of five targets for 19 yards during Pittsburgh's Week 11 loss. Dowdle again trailed Jaylen Warren in backfield touches, as the former earned nine to the latter's 11. Dowdle will look to make the most of his opportunities against Denver's 25th-ranked defense in fantasy points allowed per game (24.9) to RBs.",
-        "13": "Rico Dowdle and the Steelers look to remain undefeated at home when they battle the Texans in Week 13. He took 11 carries for a game-high 71 rushing yards and caught his lone target for three yards during Pittsburgh's Week 12 win. Dowdle managed 74 scrimmage yards to Jaylen Warren's 46 despite Warren leading in touches, 21-12, but Dowdle also lost a fumble. However, with Mason Rudolph under center, the Steelers are likely to continue relying on the ground game, which is good news for both running backs.",
-        "2": "Rico Dowdle and the Steelers are on the road for a Week 2 matchup against the Patriots. He rushed eight times for 15 yards and caught two of five targets for another six yards during Pittsburgh's Week 1 20-13 win over Atlanta. Dowdle's backfield partner, Jaylen Warren, was much more efficient with his 15 touches, which he turned into 73 scrimmage yards. It will be difficult to trust Dowdle in a tilt versus New England's 14th-ranked defense, which has allowed 84 rushing yards to the position.",
-        "3": "Rico Dowdle and the Steelers host the Bengals and their 14th-ranked run defense in Week 3. He finished Pittsburgh's loss last week with seven carries for 22 yards and caught both targets for 22 yards. Dowdle left the game in the second quarter with a toe injury, was cleared and returned to play in the second half but then left for good after appearing to re-injure the same toe. Keep an eye on his status in practice this week, as there's a good chance he'll be limited, thus leaving his status for Sunday's contest against the Bengals in question.",
-        "4": "Rico Dowdle and the Steelers visit the division-rival Browns for a Week 4 road tilt. He sat out Pittsburgh's Week 3 victory with a toe injury he sustained in Week 2, and it looks like he's in real jeopardy of missing a second consecutive contest. Dowdle didn't practice at all last week and was not present at Monday's walkthrough session, which isn't a great sign for his availability on a short week. He'll have to practice in some capacity if he hopes to face Cleveland's sixth-ranked defense in fantasy points allowed (17.1) to RBs.",
-        "5": "Rico Dowdle and the Steelers host the Colts in a battle between 2-2 teams in Week 5. He missed his second consecutive game with a toe injury sustained in Week 2. Jaylen Warren accounted for 20 of 22 touches by running backs during Pittsburgh's Week 4 loss, a pattern that would surely continue if Dowdle remains sidelined against Indianapolis. Monitor his practice participation leading up to a favorable matchup versus the Colts' 23rd-ranked defense in fantasy points allowed (24.2) to RBs.",
-        "6": "Rico Dowdle and the Steelers travel to face off with the Buccaneers in Week 6. After sitting out the last three games with a toe injury, it appears Dowdle is ready to make his return against the 1-4 Bucs. He was brought to Pittsburgh to form a dynamic one-two punch alongside Jaylen Warren, but the incumbent starter has excelled as the featured player out of the backfield, particularly over the last three weeks. Assuming Dowdle takes the field in Week 6, he's likely to work as the clear backup to Warren, so it's best he remains on fantasy benches versus Tampa Bay's sixth-ranked defense in fantasy points allowed per game (17.4) to RBs.",
-        "7": "Rico Dowdle and the Steelers travel to Paris for a Week 7 meeting with the Saints. He returned from a three-game absence due to a toe injury and registered seven carries for 40 yards and three catches on four targets for nine yards during Pittsburgh's overtime win in Week 6. Dowdle played just 28% of snaps on offense as he works his way back into game shape, and he was pretty effective in limited action, so his workload should rise steadily in Week 7. Jaylen Warren started and earned 16 touches to Dowdle's 10, and there's a good chance they'll both be heavily involved versus a New Orleans defense that ranks dead-last in fantasy points allowed per game (30.7) to RBs.",
-        "8": "Rico Dowdle and the Steelers look to even the season series against the Browns in Week 8. He rushed nine times for 41 yards and caught all six of his targets for 45 yards in Week 7 during Pittsburgh's 16-10 victory in Paris. Dowdle finished first in receptions and second in yardage despite being out-touched by starter Jaylen Warren, who turned his 21 touches into 137 scrimmage yards. Dowdle was inactive for the Week 4 loss against Cleveland, so he'll look to make an impact with first place in the AFC North at stake."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 44.0,
         "id": 4241416,
         "keeperValue": 0,
@@ -2749,7 +2700,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Chuba Hubbard is expected to remain Carolina's bell-cow back during the Week 10 matchup against the Saints. Hubbard has now logged 20-plus touches in five of the Panthers' last six games, averaging the eighth-most touches per game (20.0) in the NFL this year. His receiving volume has jumped over the last three weeks as well, catching 15 of 18 targets for 82 yards during that span. Hubbard figures to have a huge game in Week 10 against a New Orleans defense that has allowed the most fantasy points per game to opposing running backs (28.6) this season.",
         "11": "Chubba Hubbard will continue operating as the Panthers' bell-cow back in the Week 11 matchup against the Ravens. Hubbard put Carolina on his back during the Week 10 win over the Saints, accumulating 172 yards and two touchdowns on 32 touches. On the season, Hubbard ranks fifth in the NFL in touches per game (21.3) eighth in scrimmage yards per game (106.4), suggesting he'll remain one of fantasy's top running backs as the year progresses. Despite this, he could struggle against a good Ravens defense that's allowed just 19.9 fantasy points per game to opposing running backs through nine games this season.",
@@ -2765,7 +2716,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry",
       "values": {
         "appliedStatTotal": 4.5,
         "id": 4361050,
@@ -2779,7 +2730,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry.player",
+      "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 4,
@@ -2798,7 +2749,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Isaiah Likely found the end zone again for the Giants last game. Likely snagged five passes for 53 yards and a touchdown in the 19-11 win over Philadelphia. Likely now has scored four touchdowns in his last four contests. He is a great bet to find the end zone again versus a suspect Washington pass defense. Washington has surrendered 16 passing touchdowns this season, which is tied for 25th in the league.  In addition, the Commanders are allowing 240 passing yards per clash, which is 30th in the league.",
         "11": "Isaiah Likely notched a career-high 127 yards receiving last game for the Giants. Likely reeled in nine passes, one of which went for a 66-yard touchdown, though the G-Men fell to Washington by a score of 24-21. Still, Likely has scored in back-to-back contests, and has five scores in his last five outings.  In Week 11, the Giants will face a Jacksonville defense that has been mediocre against the pass in 2026. The Jags are allowing 228.2 passing yards per tilt, which is 19th in the NFL. However, Jacksonville has surrendered just 10 passing scores this season, which is fourth in the NFL.",
@@ -2814,7 +2765,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[9].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry",
       "values": {
         "appliedStatTotal": 16.5,
         "id": -16014,
@@ -2828,7 +2779,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[9].playerPoolEntry.player",
+      "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 16,
@@ -2844,7 +2795,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[10].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 4.0,
         "id": 4567104,
@@ -2858,7 +2809,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 9.24,
         "id": 14880,
@@ -2872,7 +2823,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Kirk Cousins is coming off his worst performance of the season, getting picked off three times while throwing just one touchdown in the Raiders' Week 9 loss to the 49ers. With Las Vegas now 4-5, the team elected to hand the reins of the offense to rookie Fernando Mendoza by trading Cousins back to the franchise he had the most success with, the Vikings. Cousins' 20 TD passes through nine games is second in the NFL behind Joe Burrow's 23, and he's fifth in passing yards. Given his familiarity with Kevin O'Connell's offense, he should immediately step in as the starter for Minnesota in Week 10 against a Packers defense that ranks eighth in fantasy points per game allowed to QBs.",
         "11": "Kirk Cousins will take the reins again as the Vikings take on the 49ers in Week 11. Cousins shone in his Week 10 return to Minnesota, completing 68 percent of passes for 207 yards with a 2:1 TD:INT. The veteran will look to regain his form even more with his old squad this week ahead of what could be a tough matchup in Mexico City. The 49ers have ranked 14th in fantasy points allowed to QBs so far this season.",
@@ -2889,7 +2840,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 24.54,
         "id": 4432577,
@@ -2903,7 +2854,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "C.J. Stroud is coming off a 384-yard, five-TD masterpiece in Houston's Week 9 win over the Chargers and has thrown 10 touchdown passes over the past three games. He has showcased an elite ceiling with four games north of 300 passing yards this season, so the surging Stroud is a start-worthy Week 10 option, even in a road game against a Browns defense that ranks among the 10 stingiest units against the pass. The Ohio State product is no stranger to playing in the Buckeye State this time of year, though it's worth noting that the Browns are 3-0 at home while allowing just 17.3 points per game at Huntington Bank Field compared to 24.0 points per game in six games elsewhere.",
         "11": "C.J. Stroud tossed three more touchdown passes in Houston's Week 10 loss to the Browns, bringing his TD:INT ratio to 19:3 through nine games, with 13 of those scores coming in his last four outings. The fourth-year QB's brilliance has largely been wasted on the 3-6 Texans, as the defense and running game have both declined from last season. Houston's playoff hopes aren't extinguished yet, but Stroud can't afford a Week 11 letdown in a home rematch against a Colts defense that held him to 167 yards and one TD in Week 3, when the Texans lost 19-17 at Indianapolis. The 3-7 Colts have allowed a 16:2 TD:INT ratio, so Stroud is worth starting in this Week 11 rematch Thursday despite his poor performance in the first meeting between these AFC South rivals.",
@@ -2919,7 +2870,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 1.4,
         "id": 3128429,
@@ -2933,7 +2884,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Courtland Sutton caught a season-high five passes in the Broncos' last game before their Week 10 bye, turning one of the receptions into his second touchdown of the season. The veteran wide receiver's target volume increased after Jaylen Waddle left the contest early due to a concussion. He has yet to reach 50 receiving yards or see double-digit targets in any game this year as the No. 2 option in a sluggish passing game. Sutton will attempt to contribute in Week 11 against a Raiders secondary that ranks 24th in fantasy points per game allowed to WRs.",
         "12": "Courtland Sutton disappeared from the game plan in the Broncos' Week 11 win over the Raiders, failing to catch either of his two targets. It's the first time since Week 7 of the 2024 season he hasn't caught a pass, but with the offense leaning more heavily on rookie running back Jonah Coleman, there hasn't been much need for Bo Nix to air it out. Sutton is on pace to fall short of 500 receiving yards over a full season for the first time in his career, and fail to reach 50 catches for the first time since he was a rookie in 2018. He'll be a risky play in Week 12 against a Steelers secondary that ranks 12th in fantasy points per game allowed to WRs.",
@@ -2949,7 +2900,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 2.0,
         "id": -16009,
@@ -2963,7 +2914,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[4].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4832800,
@@ -2977,7 +2928,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[4].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Denzel Boston and the Browns welcome the 3-5 Texans to town in Week 10. He corralled six of seven targets for 98 yards during Cleveland's 23-22 overtime loss in Week 9. Boston just missed the 100-yard mark but established a new career high in receiving yards, pacing his team in receptions, yardage, and targets. He showed great rapport with Shedeur Sanders, who earned his first start of the season, but Deshaun Watson (concussion) is likely to return from a one-game absence to face his former team. Boston will look to build upon this effort against a Houston defense allowing the third-most fantasy points per game (38.5) to opposing WRs.",
         "12": "Denzel Boston and the Browns host the 4-7 Raiders on Sunday Night Football in Week 12. He brought in one of two targets for 16 yards during Cleveland's 27-24 win in Week 10. Boston struggled while appearing to aggravate a toe injury in the victory, but hopefully, the rookie has had enough time to get close to 100% following the team's bye. Boston will aim to find the end zone for the first time since Week 5 against a Las Vegas defense that's given up 13 TDs to the position, tied for fourth most in the league.",
@@ -2989,6 +2940,20 @@
         "6": "Denzel Boston and the Browns host the division-rival Ravens for an AFC North clash in Week 6. He caught three of seven targets for 46 yards, including a 29-yard touchdown in the fourth quarter, during Cleveland's 17-12 Week 5 loss. The rookie wideout continues to shine for the Browns, as he now has a 16-330-3 line on 29 targets through five games to begin his career. With KC Concepcion (concussion) questionable for Week 6, Boston should remain Deshaun Watson's top target versus Baltimore's 23rd-ranked defense in fantasy points allowed per contest (36.2) to WRs.",
         "7": "Denzel Boston and the Browns are on the road for an interconference clash against the Titans in Week 7. He caught just one of five targets for 15 yards during Cleveland's comeback victory in Week 6. Boston tied for last in receptions but finished second in targets, as Deshaun Watson completed only 16 of his 26 pass attempts. It's still a positive sign that the Browns want to get the ball in the rookie's hands despite the meager offensive output. Boston will aim to bounce back versus Tennessee's 24th-ranked defense in fantasy points allowed per game (35.9) to WRs.",
         "8": "Denzel Boston and the Browns head to Pittsburgh for an AFC North clash in Week 8. He hauled in three of eight targets for 27 yards in Cleveland's 27-24 victory in Week 7. Boston finished third on the team in targets but was a distant fourth in yardage behind fellow rookie KC Concepcion (129), Harold Fannin Jr. (91) and Dylan Sampson (32). Boston will look to rebound against a Steelers defense he posted a 4-89-0 receiving line on seven targets back in Week 4."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 6.4,
+        "id": 3116389,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 7,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
       }
     },
     {
