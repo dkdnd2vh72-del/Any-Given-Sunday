@@ -46,7 +46,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31]",
+      "path": "$.mTransactions2.transactions[32]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31].items[0]",
+      "path": "$.mTransactions2.transactions[32].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -78,7 +78,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[31].items[1]",
+      "path": "$.mTransactions2.transactions[32].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 3,
@@ -91,7 +91,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[32]",
+      "path": "$.mTransactions2.transactions[33]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -109,7 +109,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[51]",
+      "path": "$.mTransactions2.transactions[52]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -128,7 +128,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[51].items[0]",
+      "path": "$.mTransactions2.transactions[52].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -141,7 +141,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[51].items[1]",
+      "path": "$.mTransactions2.transactions[52].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -154,7 +154,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[51].items[2]",
+      "path": "$.mTransactions2.transactions[52].items[2]",
       "values": {
         "fromLineupSlotId": 6,
         "fromTeamId": 4,
@@ -567,10 +567,10 @@
       "path": "$.mTeam.teams[4].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 15,
-        "acquisitions": 13,
-        "drops": 12,
+        "acquisitions": 14,
+        "drops": 13,
         "misc": 0,
-        "moveToActive": 39,
+        "moveToActive": 40,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -606,8 +606,8 @@
       "path": "$.mTeam.teams[5].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 126,
-        "acquisitions": 30,
-        "drops": 29,
+        "acquisitions": 31,
+        "drops": 30,
         "misc": 0,
         "moveToActive": 72,
         "moveToIR": 8,
@@ -648,7 +648,7 @@
         "acquisitions": 33,
         "drops": 32,
         "misc": 0,
-        "moveToActive": 67,
+        "moveToActive": 68,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -765,7 +765,7 @@
         "acquisitions": 15,
         "drops": 15,
         "misc": 0,
-        "moveToActive": 41,
+        "moveToActive": 42,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1025,9 +1025,9 @@
         "fullName": "Jakobi Meyers",
         "id": 3916433,
         "injured": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lastName": "Meyers",
-        "lastNewsDate": 1796338194000,
+        "lastNewsDate": 1796420183000,
         "lastVideoDate": 1790533083000,
         "proTeamId": 30,
         "seasonOutlook": "One of the league's most underrated players, Meyers is entering his first full season with Jacksonville after being acquired via trade in November. The 2019 UDFA has produced 800-plus receiving yards in five consecutive seasons while operating primarily as a short-to-intermediate target. More of a solid producer than a high-ceiling contributor, Meyers has finished no lower than 32nd in fantasy points over the last five seasons, but has yet to do better than 19th. The 29-year-old isn't much of a touchdown scorer (23 TDs in 78 games since 2021) and has substantial target competition via Parker Washington, Brian Thomas Jr., Brenton Strange and Travis Hunter. Meyers is a good player, but is likely to cap out as a flex option.",
@@ -2158,9 +2158,9 @@
         "fullName": "David Montgomery",
         "id": 4035538,
         "injured": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "lastName": "Montgomery",
-        "lastNewsDate": 1796334575000,
+        "lastNewsDate": 1796423111000,
         "lastVideoDate": 1790951846000,
         "proTeamId": 34,
         "seasonOutlook": "Montgomery was traded to Houston after spending his first seven NFL seasons with Chicago and Detroit. The veteran back is coming off a down year in 2025, when he posted career lows in touches (182), yardage (908, his first season under 1,000) and fantasy points per game (9.8). Montgomery was still effective as a rusher (4.53 yards per carry, 2.28 yards after contact) but lost work to Jahmyr Gibbs and wasn't involved much as receiver. The latter doesn't figure to change much in Houston, and while Montgomery is a decent bet to pace the team in carries, second-year back Woody Marks figures to sustain a substantial offensive role. Montgomery enters his age-29 season as a touchdown-dependent flex with limited upside.",
@@ -2449,7 +2449,7 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Rodriguez Jr.",
-        "lastNewsDate": 1795993225000,
+        "lastNewsDate": 1796421697000,
         "lastVideoDate": 1795979437000,
         "proTeamId": 30,
         "seasonOutlook": "Rodriguez, a 2023 sixth-round NFL draft pick, spent his first three seasons with Washington and has primarily played a depth role, but he did hit career-high marks in touches (115), yardage (530) and touchdowns (six) in 2025. Rodriguez has handled more than 10 touches in nine career games and averaged 13.1 touches, 65.9 yards and 11.7 fantasy points with a total of seven touchdowns in those outings. Though he's an effective rusher, Rodriguez is not an option in the passing game (seven career targets). The 26-year-old's contract included a healthy $6.2 million in guarantees, so he's likely to have a legitimate offensive role as a counterpart to second-year backs Bhayshul Tuten and LeQuint Allen Jr. Rodriguez might score the occasional touchdown, but his role won't allow consistent fantasy output. He's best stashed on benches.",
@@ -2505,7 +2505,7 @@
     {
       "path": "$.mRoster.teams[4].roster",
       "values": {
-        "appliedStatTotal": 130.04000000000002,
+        "appliedStatTotal": 126.54000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -2945,8 +2945,8 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.4,
-        "id": 3116389,
+        "appliedStatTotal": 2.9000000000000004,
+        "id": 4040761,
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
@@ -2954,6 +2954,18 @@
         "rosterLocked": false,
         "status": "ONTEAM",
         "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Singletary got the starting nod for the Giants last game, but did not find much room to roam. Singletary had a season-high 21 carries due to the injury to Cam Skattebo, though managed just 31 yards in the 19-11 win over the Eagles. Skattebo looks poised to return in Week 10 versus the Commanders, so Singletary's touches will likely take a massive hit as a result. In addition, Washington has been fairly stingy against the run in 2026, allowing just 102.3 rushing yards per tilt, which is 12th in the league. In addition, the Commanders have yielded just seven rushing touchdowns, which is tied for 11th in the NFL.",
+        "11": "Devin Singletary played just five snaps last game for the Giants. With Cam Skattebo healthy, Singletary was left largely riding the pine, a spot he will likely continue to occupy in Week 11 versus the Jags. The matchup versus Jacksonville is also far from ideal. Jacksonville is allowing just 91 rushing yards per clash, which is sixth in the NFL. In addition, the Jags have surrendered only five rushing touchdowns this season, which is tied for fourth in the league.",
+        "12": "Devin Singletary managed just two touches last game for the Giants. Singletary has just three touches over the last two contests, and even with starter Cam Skattebo fumbling, Singletary continues to serve mostly as depth. Singletary is also averaging just 2.9 yards per carry this season, which has not helped his cause. In Week 12, he could find some room to roam against the lowly Colts, though.  Indianapolis is allowing 134.4 rushing yards per tilt, which is 29th in the NFL.",
+        "13": "Devin Singletary had eight rushes last game for the Giants. Unfortunately, he managed just 29 yards with the additional work, and had fewer touches than starter Cam Skattebo. While Skat tweaked his calf towards the end of the contest, the injury is considered minor and is unlikely to prevent Skattebo from suiting up in Week 13 versus the 49ers. Tyrone Tracy could also return from Injured Reserve, which could further muddle the background. The Niners are also allowing just 83.9 rushing yards per game, which is third in the NFL, so Singletary's usage could be extremely restricted.",
+        "2": "Devin Singletary acted as the No. 2 back for the Giants in their season-opening win in Week 1 over Dallas. He received the second-most carries out of the backfield behind starter Cam Skattebo, while also catching four passes for 22 yards and a touchdown in the 28-20 triumph. Fellow rusher Tyrone Tracy lost a fumble in this game as well, which could further solidify Singletary's role, though veteran Najee Harris also looms. In Week 2, the Giants will be facing a Rams defense that was surprisingly suspect against the run in their first game of the season. The Rams allowed 174 yards on the ground, which currently ranks them 30th in the league. However, Aaron Donald will return to the fold out of retirement versus the G-Men to give the defensive line a boost.",
+        "3": "Devin Singletary managed just three carries for nine yards last game for the Giants. He remains firmly behind Cam Skattebo on the depth chart. Starting quarterback Jaxson Dart could be lost for the season due to a knee injury, so teams will likely gameplan to stop the run. That could mean tough sledding for the running game for the G-Men overall. However, in Week 3, the Giants will face a mediocre Titans run defense that has given up 120.5 rushing yards per tilt, which is 21st in the NFL. In addition, the Titans have already surrendered three rushing scores in the first two games of the season.",
+        "9": "Singletary scored the winning touchdown last game for the Giants, and could have a larger role in the backfield moving forward. Tyrone Tracy was placed on Injured Reserve following the most recent contest, leaving only Singletary and Cam Skattebo as the healthy options out of the backfield. Though talks of a trade for Jonathan Taylor have intensified, nothing appears imminent heading into a tasty Week 9 clash with Philadelphia. The Eagles have been torched on the ground in 2026, allowing 131.9 rushing yards per tilt, which is 28th in the league. Likewise, the Eagles have given up 10 rushing scores, which is tied for 24th in the NFL."
       }
     },
     {
@@ -3274,36 +3286,6 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 16.3,
-        "id": 4432708,
-        "keeperValue": 4,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 8,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Marvin Harrison accounted for just 20 of C.J. Stroud's 384 passing yards and none of Stroud's five touchdown passes in Houston's Week 9 win over the Chargers. The trade acquisition from Arizona has just six catches for 60 yards and one TD in three appearances for Houston heading into a Week 10 trip to Cleveland. With Nico Collins, Tank Dell, Xavier Hutchinson and Kayshon Boutte also vying for targets in Houston's deep WR room, Harrison isn't a trustworthy Week 10 fantasy option. The 2024 fourth overall pick is droppable in most redraft formats, as the change of scenery hasn't improved Harrison's short-term fantasy outlook.",
-        "11": "Marvin Harrison sat out Houston's Week 10 loss to the Browns due to a hamstring injury and is out again for Week 11 against the Colts. He won't be a trustworthy fantasy option for the foreseeable future while battling for targets in a deep Texans WR room that also includes Nico Collins, Tank Dell, Xavier Hutchinson and Kayshon Boutte. Harrison has 11 catches for 145 yards and two touchdowns in seven games split between the Cardinals and Texans this season.",
-        "12": "Marvin Harrison hasn't suited up since Week 9 due to a hamstring injury. Even if he returns in Week 12 against the Ravens, Harrison will be tough to trust considering he has just six catches for 60 yards and one touchdown in three appearances for Houston. Fellow Houston wideouts Nico Collins, Xavier Hutchinson, Tank Dell and Kayshon Boutte (hip) are all more likely to capitalize on facing the reeling Ravens defense, which has allowed at least 33 points in four of the last five games.",
-        "13": "Marvin Harrison posted his best game of the season in his Week 12 return from a hamstring injury, catching all four of his targets for a season-high 63 yards, including his second touchdown in four games with the Texans. He's a viable deep-league dart throw in Week 13 against the Steelers, though Harrison's floor remains low as he continues to battle for targets in a deep Texans WR room that also includes Nico Collins, Tank Dell and Xavier Hutchinson, as well as possibly Kayshon Boutte (hip). Pittsburgh has been stingy against WRs, limiting them to five TDs in 11 games while allowing a middling 148 yards per game to the position.",
-        "2": "Marvin Harrison will look to get going in Arizona's Week 2 tilt against Seattle. Harrison notched just one catch on three targets in a season-opening win over the Chargers, though that reception did go for a robust 33 yards. With that said, the fact that he drew such a small amount of QB Jacoby Brissett's 37 targets provides some cause for concern, especially with newcomer Kendrick Bourne getting a healthy eight targets and No. 2 wideout Michael Wilson drawing seven. The Cardinals' wideout corps as a whole faces a tough challenge in the Seahawks, who didn't allow any Patriots pass catcher to exceed 51 yards in a Week 1 victory.",
-        "3": "Marvin Harrison will look to bounce back from his Week 2 goose egg when the Cardinals face San Francisco in Week 3. Harrison was targeted by QB Jacoby Brissett just once Sunday in a loss to the Seahawks and finished without a catch. The third-year receiver concerningly has just one catch for 33 yards through two weeks, and perhaps even more distressingly for his fantasy managers, he's drawn only four targets to Michael Wilson's 14 so far. The 49ers rank in the top 10 through two weeks by giving up only 247 receiving yards to wideouts.",
-        "4": "Marvin Harrison heads into the Cardinals' Week 4 matchup against the Giants having yet to get going this season. Harrison did record a campaign-best three catches and 40 yards this past Sunday in a loss to San Francisco, but he was far outshined by fellow wideout Michael Wilson, who posted an 11-89-1 line on a massive 17 targets. Star tight end Trey McBride also continued to shine with a 9-75-0 receiving line, so Harrison appears to be QB Jacoby Brissett's third option in the passing game at the moment. The Giants could present an opportunity for Harrison to get into the end zone, as they've given up four receiving TDs to wideouts so far this year, tied for fifth-most in the NFL.",
-        "5": "Marvin Harrison heads into Arizona's Week 5 matchup against Detroit struggling to build chemistry with QB Jacoby Brissett. Though Harrison recorded a 12-yard touchdown reception in Week 4 against the Giants, that was his only catch on four targets. The third-year wideout has exceeded one reception just once through four games this season and has totaled only 12 targets, remarkably far behind the 44 targets fellow wideout Michael Wilson has logged. With that said, the Lions could provide a prime opportunity for Harrison to get back on track, as Detroit has surrendered 207.3 receiving yards per game to wideouts, third-worst in the league.",
-        "6": "Marvin Harrison could make his Texans debut in Week 6 against the Jaguars. Harrison will likely be brought along slowly after being acquired in a trade from Arizona, so expectations should be tempered for Week 6, though the 2024 fourth overall pick is at least worth a flier in deeper leagues against a Jacksonville secondary that has allowed the most yards in the NFL to wide receivers. Harrison had just 85 receiving yards in four games for the Cardinals this season, but a reunion with former Ohio State QB C.J. Stroud could be what Harrison needs to get his career back on track. While catching passes from Stroud in 2022, Harrison posted his best college season, with 77 catches for 1,263 yards and 14 touchdowns.",
-        "7": "Marvin Harrison was on the field for only 12 snaps in his Texans debut against the Jaguars in Week 6 but came away with three catches for 34 yards from former college teammate C.J. Stroud. Harrison's role figures to grow as he gets acclimated to his new surroundings and learns the playbook. The trade acquisition from Arizona had only 85 receiving yards through four games with the Cardinals this season, but Harrison was considered an elite wide receiver prospect when he was drafted fourth overall in 2024. He's certainly worth a speculative add if available, but Harrison will remain a risky flex option in Week 7 against the Giants since his usage is likely to be limited again.",
-        "9": "Marvin Harrison has drawn four targets in each of his first two games with the Texans. The 2024 fourth overall pick of the Cardinals could start to earn a larger role with his new team, especially after having a chance to further familiarize himself with the playbook during Houston's Week 8 bye. Harrison won't be a recommended fantasy option until he earns a larger role, as he played just 19% of offensive snaps in his Texans debut and 21% in his second game with the team. He'll be a risky Week 9 option against the Chargers' mediocre secondary, but Harrison's future looks brighter in Houston than it did in Arizona."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 19.599999999999998,
         "id": 16339,
         "keeperValue": 0,
@@ -3316,7 +3298,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 15.04,
         "id": 3912547,
@@ -3330,7 +3312,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Sam Darnold is slated to miss Seattle's Week 10 matchup against Las Vegas due to a quadriceps injury. Drew Lock is dealing with an oblique issue but is expected to be able to start at quarterback for a second straight week.",
         "12": "Sam Darnold (quad/ribs) is expected to return as Seattle's starting QB for the team's Week 12 matchup against San Francisco. Darnold missed the Seahawks' past two games due to the pair of injuries, but he's line to return following the club's Week 11 bye. If that does indeed happen, Drew Lock is likely to return to the backup role despite playing well during Darnold's absence. Whoever ultimately starts will face a 49ers defense that has given up an 89.1 QB rating this season to rank 15th in the NFL in that category.",
@@ -3346,7 +3328,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[15]",
+      "path": "$.mRoster.teams[5].roster.entries[14]",
       "values": {
         "acquisitionDate": 1796250121787,
         "acquisitionType": "TRADE",
@@ -3358,7 +3340,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 42.0,
         "id": 4569173,
@@ -3372,7 +3354,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Rhamondre Stevenson is uncertain to suit up for the Patriots in Week 10 against the Lions due to a knee injury. New England fell into a big hole in Week 9, limiting Stevenson's carries prior to the injury, and he finished with a season-low six for the third time this season. His passing game involvement included a second touchdown reception in three weeks. If he plays, Stevenson figures to again lead the Patriots' backfield since TreVeyon Henderson will also likely be sidelined. Stevenson's rushing yard expectations can be tempered against a defense that's allowing a mere 3.9 yards per carry. Corey Kiner would be in line for lead back duties assuming both Stevenson and Henderson are sidelined.",
         "12": "Rhamondre Stevenson could see heavy volume for the Patriots in Week 12 against the Chargers, with Tommy DeVito unlikely to spark the passing game. Emerging from a Week 11 bye, Stevenson can hopefully avoid an injury designation after a knee issue limited him to 36 yards on 12 carries over his last two outings. Facing a stacked front, Stevenson will rely on volume to beat a defense that's allowing 4.1 yards per carry and 10 touchdowns to backs in as many games, landing him in RB2/flex territory.",
@@ -3388,9 +3370,58 @@
       }
     },
     {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 10.3,
+        "id": 4372016,
+        "keeperValue": 8,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 3,
+        "droppable": true,
+        "firstName": "Jaylen",
+        "fullName": "Jaylen Waddle",
+        "id": 4372016,
+        "injured": false,
+        "injuryStatus": "ACTIVE",
+        "lastName": "Waddle",
+        "lastNewsDate": 1795822213000,
+        "lastVideoDate": 1795553282000,
+        "proTeamId": 7,
+        "seasonOutlook": "Waddle was traded to Denver after spending his first five seasons in Miami. The 2021 first-round pick was solid during his Dolphins tenure, finishing in the top 30 among receivers in fantasy PPG four times, though never reaching the top 10 while often playing second fiddle to Tyreek Hill. Although he has been a reliable target and has missed only seven games in five years, Waddle hasn't finished a season higher than 20th in targets or catches since 2021. In Denver, the 27-year-old Waddle will compete with Courtland Sutton for the team lead in targets in a scheme that likes to spread the ball around. Not utilized near the goal line much at 5-foot-10 and 180 pounds (he's yet to clear seven end zone targets in a season), Waddle is likely to max out as a back-end WR2 in Denver.",
+        "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "11": "Jaylen Waddle sustained a concussion in the Broncos' final game before their bye, winding up with just a 22-yard reception on his only target. The former Dolphin has struggled to adjust to his new offense, and through nine games this season he's produced a 30-337-2 line on 52 targets, putting him on pace for a career low in receiving yards. Assuming he clears the concussion protocol in time to suit up in Week 11, he'll be facing a Raiders secondary that ranks 24th in fantasy points per game allowed to WRs.",
+        "12": "Jaylen Waddle continues to struggle to make a big difference in the Broncos' passing game. In a Week 11 win over the Raiders, the former Dolphin caught three of six targets for 61 yards, his highest yardage total since Week 2. Waddle is on pace to record fewer than 700 receiving yards in a season for the first time, and with the Denver offense leaning more heavily on rookie running back Jonah Coleman, Bo Nix hasn't had to air it out much. Waddle seems unlikely to break out in Week 12 against a Steelers secondary that ranks 12th in fantasy points per game allowed to WRs.",
+        "13": "Jaylen Waddle is still struggling to get on the same page as quarterback Bo Nix. In two games since the Broncos' bye, Waddle has caught eight of 14 targets for 114 yards, and he's scored just one touchdown in the last seven contests. The former Dolphin will get a chance at a revenge game in Week 13, but he'll be taking on a stingy Miami secondary that ranks fifth in fantasy points per game allowed to WRs.",
+        "2": "Jaylen Waddle did not contribute much in his Broncos' debut, catching just one of three targets for a meager two yards in the Week 1 loss to Kansas City. Steve Spagnuolo's rebuilt secondary prioritized taking Waddle out of the picture, and the former Dolphin wideout hasn't yet established enough chemistry with QB Bo Nix to overcome consistent double teams. Waddle will look to bounce back in Week 2 against a Jaguars defense that was tied for 17th last season in points per game allowed to WRs.",
+        "3": "Jaylen Waddle broke out in the Broncos' Week 2 win over the Jaguars, erupting for an 8-138-0 line on 10 targets as he began to get on the same page as quarterback Bo Nix. Waddle logged plenty of downfield targets but also had a red zone look, usage that promises plenty more big performances. The former Dolphin hasn't had a 1,000-yard season since 2023, but the early returns in Denver suggest he'll have little trouble returning to that level in 2026. He'll face a Rams secondary in Week 3 that's allowed just 19 receptions to WRs through two weeks, tied for seventh in the NFL, but three of those have gone for touchdowns.",
+        "4": "Jaylen Waddle is struggling to adjust to his new offense with the Broncos. The former Dolphins wide receiver caught only two of his seven targets in a Week 3 win over the Rams for 10 yards, while adding a 14-yard run. Waddle leads Denver with 20 targets through three games, but he's turned them into just 11 catches for 150 yards, and he's still looking for his first TD of the season. He'll face a 49ers secondary in Week 4 that ranks ninth in fantasy points per game allowed to WRs.",
+        "5": "Jaylen Waddle scored his first touchdown with the Broncos in a Week 4 loss to the 49ers, but it was overall another disappointing performance from the former Dolphin. Waddle has recorded double-digit targets only once in four games to begin the season, leading to a modest 16-185-1 line on 26 looks from Bo Nix. That's still better numbers than Courtland Sutton, and the issue seems to be the overall struggles of the offense under first-time play caller Davis Webb. How long Sean Payton lets that situation last before reclaiming those duties is an open question for Denver. Waddle will try to hit paydirt again in Week 5 against a Chargers secondary that ranks 18th in fantasy points per game allowed to WRs.",
+        "6": "Jaylen Waddle continues to struggle in his first season with the Broncos. He's been held to 35 receiving yards or fewer in four of five games, including a 2-19-0 line on five targets in a Week 5 win over the Chargers. Having Sean Payton reclaim play-calling duties should help the offense in the long run, but Waddle will be tough to trust until he begins to display consistent chemistry with Bo Nix. Waddle will face a Seahawks secondary in Week 6 that ranks fourth in fantasy points per game allowed to WRs.",
+        "7": "Jaylen Waddle remains stuck in neutral as part of a sluggish Broncos passing game. The former Dolphin has gone four straight games without reaching 40 receiving yards, managing just a 13-88-1 line on 25 targets over that stretch while quarterback Bo Nix tries to find a rhythm. Waddle showed his upside back in Week 2 with an 8-138-0 line, but until the Denver offense begins clicking, his production will remain erratic. He could break out in Week 7 against a Cardinals secondary that's given up 10 touchdowns to wide receivers this season, 31st in the league.",
+        "8": "Jaylen Waddle left the Broncos' Week 7 win over the Cardinals in the fourth quarter with a chest injury after producing a modest 4-48-0 line on seven targets. The former Miami wideout hasn't been able to get comfortable in his new environment; he has been held under 50 receiving yards in six of his first seven games for Denver. The severity of Waddle's injury isn't clear, but the team had little incentive to get him back on the field with a big lead. Assuming he is cleared to play in Week 8, he'll have a tough time producing a ceiling game against a Kansas City secondary that ranks third in fantasy points per game allowed to WRs.",
+        "9": "Jaylen Waddle caught his second touchdown of the season in the Broncos' Week 8 win over Kansas City, but his overall numbers remain disappointing, The former Dolphin has just a 29-315-2 line on 51 targets through eight games, and the struggles of quarterback Bo Nix have prevented Waddle from finding a rhythm in his new offense. Waddle has been targeted 10 or more times only once in those eight games, while last season's No. 1 wide receiver for Denver, Courtland Sutton, handled double-digit targets six times in 2025. Waddle will look for more volume in Week 9 against a Panthers team that just fired its defensive coordinator, and which is tied for 15th in fantasy points per game allowed to WRs."
+      }
+    },
+    {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 121.32,
+        "appliedStatTotal": 137.82000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -3494,7 +3525,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Smith",
-        "lastNewsDate": 1796337940000,
+        "lastNewsDate": 1796418933000,
         "lastVideoDate": 1792512538000,
         "proTeamId": 21,
         "seasonOutlook": "It's generally tough for a former Heisman Trophy winner and first-round draft pick to fly under the radar, but that has been the case for Smith in recent years. With all eyes on A.J. Brown, Smith has finished no lower than 30th among receivers in fantasy PPG in each of his five seasons (top 30 in PPG each of the last four). The \"slim reaper\" saw a big dip in touchdowns last season (four, after at least seven the prior three seasons), but remained very efficient (career 9.1 yards per target and 2.1 yards per route run). Smith has handled roughly one-quarter of the Eagles' targets throughout his career, and that may rise slightly after Brown was traded to New England. Smith, 27, is the Eagles' No. 1 receiver for the first time as a non-rookie and is well positioned for a strong WR2 campaign.",
@@ -3542,7 +3573,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Coker",
         "lastNewsDate": 1796100433000,
-        "lastVideoDate": 1792359746000,
+        "lastVideoDate": 1796399877000,
         "proTeamId": 29,
         "seasonOutlook": "After missing nearly the entire first half of 2025, Coker passed Xavier Legette and took on a larger offensive role opposite Tetairoa McMillan. From Week 8 onward (11 games, including the playoffs), Coker played 73% of the snaps and handled a 17.8% target share. The fantasy output was inconsistent (below 11.5 points in seven games), but he peaked down the stretch (more than 14 points in four of his final six, including a 9-134-1 showing against the Rams in the playoffs). Coker's strong finish is encouraging, though his rookie season went similarly (14-plus points three times, but under 11 in the other nine games). A healthy 2026 could get Coker to the next level, but flex production is his likely ceiling as long as McMillan is commanding one-quarter (if not more) of the targets in Carolina's Bryce Young-led offense.",
         "universeId": 2
@@ -4418,8 +4449,8 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Warren",
-        "lastNewsDate": 1796330284000,
-        "lastVideoDate": 1795543013000,
+        "lastNewsDate": 1796403469000,
+        "lastVideoDate": 1796399726000,
         "proTeamId": 23,
         "seasonOutlook": "Warren reached career-high marks in touches (251), yardage (1,291) and touchdowns (eight) last season, his fourth in the league. The former undrafted free agent put up 13.6 fantasy points per game (19th among backs) and PFF tracked him with 56 forced missed tackles (seventh). Pittsburgh swapped out Kenneth Gainwell for Rico Dowdle as Warren's running mate, and the two are expected to split work in a Mike McCarthy offense that rarely deploys its backs in the passing game. Warren is capable and effective as a rusher and receiver, but his ceiling figures to be limited in this committee. He's likely to cap out as a flex.",
         "universeId": 1
@@ -4497,7 +4528,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Stafford",
-        "lastNewsDate": 1796360687000,
+        "lastNewsDate": 1796420710000,
         "lastVideoDate": 1796350838000,
         "proTeamId": 14,
         "seasonOutlook": "The reigning NFL MVP, Stafford returns for his 18th NFL season and his fifth with the Rams. The 38-year-old is fresh off an elite season in which he led the NFL in passing yards and touchdowns, which allowed him nine top-10 fantasy weeks (tied for third most at the position). Stafford's third-place finish in fantasy points per game was his first top-10 finish since 2019, and some regression is likely due to a complete lack of rushing (65 or fewer rushing yards in five straight seasons and one rushing touchdown since 2017). Stafford still has receivers Puka Nacua and Davante Adams and a strong offensive line at his disposal, so another big passing season is possible. That's just enough to keep him in the fringe QB1 mix.",
@@ -4726,7 +4757,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 141.24,
+        "appliedStatTotal": 151.04,
         "tradeReservedEntries": 0
       }
     },
@@ -4877,7 +4908,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Jacobs",
-        "lastNewsDate": 1796336930000,
+        "lastNewsDate": 1796419468000,
         "lastVideoDate": 1793198730000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
