@@ -109,7 +109,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[52]",
+      "path": "$.mTransactions2.transactions[53]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -128,7 +128,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[52].items[0]",
+      "path": "$.mTransactions2.transactions[53].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -141,7 +141,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[52].items[1]",
+      "path": "$.mTransactions2.transactions[53].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -154,7 +154,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[52].items[2]",
+      "path": "$.mTransactions2.transactions[53].items[2]",
       "values": {
         "fromLineupSlotId": 6,
         "fromTeamId": 4,
@@ -531,7 +531,7 @@
         "acquisitions": 26,
         "drops": 25,
         "misc": 0,
-        "moveToActive": 94,
+        "moveToActive": 95,
         "moveToIR": 6,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -646,7 +646,7 @@
       "values": {
         "acquisitionBudgetSpent": 136,
         "acquisitions": 33,
-        "drops": 32,
+        "drops": 33,
         "misc": 0,
         "moveToActive": 68,
         "moveToIR": 8,
@@ -2010,7 +2010,7 @@
     {
       "path": "$.mRoster.teams[3].roster",
       "values": {
-        "appliedStatTotal": 149.86,
+        "appliedStatTotal": 137.26,
         "tradeReservedEntries": 0
       }
     },
@@ -3535,20 +3535,6 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 4.4,
-        "id": 4685512,
-        "keeperValue": 0,
-        "keeperValueFuture": 5,
-        "lineupLocked": false,
-        "onTeamId": 11,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[6].roster.entries[5].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 28.2,
         "id": 4695883,
         "keeperValue": 0,
@@ -3561,7 +3547,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[5].playerPoolEntry.player",
+      "path": "$.mRoster.teams[6].roster.entries[4].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 3,
@@ -3580,7 +3566,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[5].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[4].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Jalen Coker is expected to remain one of the Panthers' top receiving options in the Week 10 matchup against the Saints. Coker has cooled down along with the majority of Carolina's offense over the last three weeks, catching just seven of 14 targets for 74 yards and a touchdown during that span. Despite this, Bryce Young is still tied for the most pass attempts per game in the NFL (38.5), which bodes well for Coker's fantasy outlook going forward. Coker could take advantage of a New Orleans secondary that's given up 11.1 yards per completion this year.",
         "11": "Jalen Coker will look to bounce back from a poor performance in the Panthers' Week 11 matchup against the Ravens. After catching 16 of 18 targets for 204 yards and two touchdowns across Carolina's first two games this season, Coker has managed just 15 receptions on 35 targets for 189 yards and one touchdown over his last six contests. He remains second on the team in receptions (31), targets (53) and receiving yards (393) but likely can't be trusted after four consecutive performances of less than 10.0 fantasy points. However, Coker is in for a favorable Week 11 matchup against a Baltimore secondary that's allowed 9.2 yards per target to opposing wideouts through nine contests this year.",
@@ -3596,7 +3582,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[5].playerPoolEntry",
       "values": {
         "appliedStatTotal": 13.219999999999999,
         "id": 4360689,
@@ -3610,7 +3596,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[5].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Tyler Shough is expected to continue leading the Saints' offense during the Week 10 matchup against the Panthers. Shough played turnover-free football in the Week 9 overtime win over the Browns, completing 21 of 35 passes for 265 yards and a touchdown. He remains tied for the league-lead in passing attempts per game (38.5). Additionally, 2026 first-round pick Jordyn Tyson made his season debut in Week 9, suggesting Shough's fantasy outlook is very positive going forward. Shough could continue to thrive in Week 10 against a Carolina defense that's allowed 20.4 fantasy points per game to opposing quarterbacks this season.",
         "11": "Tyler Shough is set to lead the Saints' offense into the Week 11 matchup against the Bears. Shough had an underwhelming outing in the Week 10 loss to the Panthers, completing 25 of 35 pass attempts for 187 yards, one touchdown and one interception. Despite this, he remains tied for the second-most pass attempts per game (38.1) in the NFL this season, suggesting he'll have loads of opportunities for points as the year progresses. Shough is set to face a Bears defense that's given up just 20.8 fantasy points per game to opposing quarterbacks this season.",
@@ -3626,7 +3612,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[7].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 3150744,
@@ -3640,7 +3626,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Chase McLaughlin could have limited scoring opportunities in the Buccaneers' Week 11 matchup against the Lions. McLaughlin has been one of fantasy's top kickers through nine games this season, converting on all 22 of his field-goal tries and all 18 of his point-after attempts. Despite this, he could have few scoring chances in Week 11 against a Detroit defense that's given up just 5.3 kicking points per game on the season.",
         "12": "Chase McLaughlin could receive few scoring chances during Tampa Bay's Week 12 matchup against the Panthers. McLaughlin didn't attempt a field goal during the Week 11 loss to the Lions but converted on all three of his extra points. On the season, the veteran has been perfect, making all 22 of his field-goal tries and all 21 of his point-after attempts. Despite his impressive season, Carolina has held opponents to just 7.1 kicking points per game, making this an unfavorable matchup for McLaughlin.",
@@ -3656,7 +3642,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[7].playerPoolEntry",
       "values": {
         "appliedStatTotal": 18.3,
         "id": 4711533,
@@ -3670,7 +3656,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Ollie Gordon should log heavy volume again in an inviting Week 10 matchup when the Dolphins face the Colts. Gordon has 16 or more carries in three straight games and five of his last six, scoring four times and topping 100 yards twice. He has no major competition for carries with Jaylen Wright injured and sparingly used even when healthy. Indianapolis is allowing 4.8 yards per carry, the third-highest mark in the league, setting Gordon up to take advantage of a big workload.",
         "11": "Ollie Gordon will have a heavy workload for as long as the Dolphins remain competitive in Week 11 against the Bills. Gordon has at least 16 carries in five straight games and caught a season-high four passes in Week 10, though Miami was in a four-quarter game against the Colts. Buffalo figures to be a far more difficult opponent, which could force a heavier pass-game script. With Buffalo allowing just 3.8 yards per carry, Gordon could be touchdown-dependent for top-end fantasy scoring.",
@@ -3685,7 +3671,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[9].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry",
       "values": {
         "appliedStatTotal": 8.620000000000001,
         "id": 4036378,
@@ -3699,7 +3685,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[10].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 11.3,
         "id": 3046439,
@@ -3713,7 +3699,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Hunter Henry figures to be a popular option for the Patriots in Week 10 against a Lions defense that struggles against opposing tight ends. Henry has just three targets in each of his last two games and has topped 48 yards just twice all season, but Week 10 presents an inviting opportunity. Detroit has allowed 11 touchdown receptions to tight ends and 8.2 yards per target, the highest numbers across the league. With New England potentially missing its top two running backs, a pass-heavy script would set Henry up for top-end production.",
         "12": "Hunter Henry is saddled with an unfavorable Week 12 matchup when the Patriots take on the Chargers. He has just three targets in each of New England's last three games. Tommy DeVito playing quarterback could lead to additional check-downs, but that wasn't the case in Week 10 against Detroit. The Chargers have allowed one touchdown to a tight end, though a league-high 9.4 yards per target. Still, Henry isn't set up for a productive effort.",
@@ -3729,7 +3715,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 16.6,
         "id": 4373626,
@@ -3743,7 +3729,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Tyler Allgeier should remain Arizona's lead RB against the Rams in Week 10. Allgeier took on that role this past Sunday in a loss to Arizona and finished with 46 yards on 17 carries along with zero yards on two catches while drawing three targets. It was a quiet performance against a premier defense, but Allgeier seems likely to continue to lead the Cardinals' backfield while Jeremiyah Love (ankle) remains sidelined. Allgeier faces another tough draw in Week 10, as the Rams have yielded the fourth-fewest fantasy points per game (14.2) to running backs this season.",
         "11": "Tyler Allgeier and the Cardinals will face a tough Kansas City defense in Week 11. Allgeier struggled in this past Sunday's loss to the Rams, gaining only 14 yards on five carries and failing to catch his only target. What's more, he logged just a 44 percent offensive snap share despite the absence of Jeremiyah Love (ankle), who's slated to miss several more weeks. Allgeier may be splitting backfield work with Bam Knight against a sturdy KC run defense that is yielding the second-fewest yards per carry (3.46) to running backs this season.",
@@ -3760,7 +3746,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 6.0,
         "id": -16002,
@@ -3774,7 +3760,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 7.9,
         "id": 4869645,
@@ -3788,7 +3774,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Caleb Douglas appears to be the best option among Dolphins receivers entering a Week 10 matchup with the Colts. He has 14 targets over the last two weeks as Malik Washington's role shrinks, and Douglas has 70 receiving yards in two of his last three outings despite Malik Willis' struggles. Indianapolis is more vulnerable against the run, which figures to be Miami's plan offensively, especially with Kyle McCord replacing the injured Willis, but Douglas has proven he can take advantage of whatever opportunities come his way, setting him up for a deep league play against a defense that's allowing 8.8 yards per target to opposing wideouts.",
         "11": "Caleb Douglas continues to make big plays on increased chances ahead of the the Dolphins' Week 11 game against the Bills. Douglas notched eight targets for the second-straight game in Week 10, reaching 70 yards for the third time in four outings. While new quarterback Kyle McCord threw 32 passes to 11 different teammates in his debut, Douglas remained the steady top option. Buffalo allows just 7.3 yards per target, the eighth-lowest in the league, but with Miami likely to be throwing from behind often, Douglas can be a preferred option.",
@@ -3803,7 +3789,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 3051876,
@@ -3817,7 +3803,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Evan Engram tied his season highs with four catches on five targets in Week 9, the Broncos' last game before their bye. The veteran tight end has caught one pass or fewer in five of nine games this year, and he hasn't gotten into the end zone since Week 1. With Denver's WR corps potentially fully healthy for the first time all season, Engram's role as a pass catcher could be even more limited. He'll try to make a difference in Week 11 against a Raiders defense that ranks 27th in fantasy points per game allowed to TEs.",
         "12": "Evan Engram is coming off his most productive game of the season in the Broncos' Week 11 win over the Raiders. The veteran tight end set new season highs in catches, targets, and receiving yards with a 6-74-0 line on eight looks from Bo Nix. However, Engram missed his chance to score his first touchdown since Week 1 when Adam Trautman vultured a one-yard TD on his only catch. Engram had managed just seven catches for 48 yards over his prior four games combined. He'll remain a volatile option in Week 12 against a Steelers defense that ranks 14th in fantasy points per game allowed to TEs.",
@@ -3833,7 +3819,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 13.5,
         "id": 4360569,
