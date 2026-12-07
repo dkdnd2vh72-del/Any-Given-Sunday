@@ -46,7 +46,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[43]",
+      "path": "$.mTransactions2.transactions[45]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[43].items[0]",
+      "path": "$.mTransactions2.transactions[45].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -78,7 +78,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[43].items[1]",
+      "path": "$.mTransactions2.transactions[45].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 3,
@@ -91,7 +91,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[44]",
+      "path": "$.mTransactions2.transactions[46]",
       "values": {
         "bidAmount": 0,
         "executionType": "EXECUTE",
@@ -109,7 +109,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[67]",
+      "path": "$.mTransactions2.transactions[70]",
       "values": {
         "bidAmount": 0,
         "executionType": "CANCEL",
@@ -128,7 +128,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[67].items[0]",
+      "path": "$.mTransactions2.transactions[70].items[0]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -141,7 +141,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[67].items[1]",
+      "path": "$.mTransactions2.transactions[70].items[1]",
       "values": {
         "fromLineupSlotId": 20,
         "fromTeamId": 8,
@@ -154,7 +154,7 @@
       }
     },
     {
-      "path": "$.mTransactions2.transactions[67].items[2]",
+      "path": "$.mTransactions2.transactions[70].items[2]",
       "values": {
         "fromLineupSlotId": 6,
         "fromTeamId": 4,
@@ -2742,7 +2742,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Likely",
         "lastNewsDate": 1796596001000,
-        "lastVideoDate": 1795995584000,
+        "lastVideoDate": 1796669604000,
         "proTeamId": 19,
         "seasonOutlook": "Likely signed with the Giants after four years of backing up Mark Andrews in Baltimore. Likely is reuniting with coach John Harbaugh and is finally expected to play a consistent offensive role. During his time in Baltimore, Likely was limited to 50% of the team's offensive snaps and never finished a season better than 20th among tight ends in snaps, routes, targets, catches, yards or fantasy PPG. His only extensive stretch with Andrews sidelined came back in 2023. During the seven-game span, Likely posted a 23-356-6 receiving line on a 16% target share and averaged a solid 13.5 fantasy PPG. The 26-year-old is obviously unproven, but his receiving skills in New York's ascending offense are enough to put him on the TE2 radar.",
         "universeId": 2
@@ -3421,7 +3421,7 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 233.48,
+        "appliedStatTotal": 234.48,
         "tradeReservedEntries": 0
       }
     },
@@ -3748,7 +3748,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 10.0,
+        "appliedStatTotal": 11.0,
         "id": -16002,
         "keeperValue": 0,
         "keeperValueFuture": 0,
