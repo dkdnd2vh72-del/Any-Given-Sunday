@@ -277,17 +277,17 @@
         "primaryOwner": "{AAC3053F-739A-47B3-BDE7-76E008C53EB4}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 4
+        "waiverRank": 3
       }
     },
     {
       "path": "$.mTeam.teams[1].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 110,
-        "acquisitions": 38,
-        "drops": 39,
+        "acquisitions": 39,
+        "drops": 40,
         "misc": 0,
-        "moveToActive": 91,
+        "moveToActive": 93,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -316,7 +316,7 @@
         "primaryOwner": "{689C6304-D941-4316-8C0E-89C21B8C9FEB}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 9
+        "waiverRank": 7
       }
     },
     {
@@ -355,7 +355,7 @@
         "primaryOwner": "{B3C294EA-3898-4B1F-B641-0336C1ED9F9F}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 5
+        "waiverRank": 4
       }
     },
     {
@@ -394,7 +394,7 @@
         "primaryOwner": "{113D06BF-E687-4014-BD06-BFE687C014C5}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 10
+        "waiverRank": 8
       }
     },
     {
@@ -433,17 +433,17 @@
         "primaryOwner": "{F6751FD1-28B9-4C99-9EBC-72956781AF08}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 7
+        "waiverRank": 10
       }
     },
     {
       "path": "$.mTeam.teams[5].transactionCounter",
       "values": {
-        "acquisitionBudgetSpent": 126,
-        "acquisitions": 32,
-        "drops": 33,
+        "acquisitionBudgetSpent": 141,
+        "acquisitions": 36,
+        "drops": 35,
         "misc": 0,
-        "moveToActive": 74,
+        "moveToActive": 75,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -472,17 +472,17 @@
         "primaryOwner": "{6DFCEF0A-EDE4-4244-BCEF-0AEDE4924420}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 3
+        "waiverRank": 2
       }
     },
     {
       "path": "$.mTeam.teams[6].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 136,
-        "acquisitions": 33,
+        "acquisitions": 34,
         "drops": 33,
         "misc": 0,
-        "moveToActive": 69,
+        "moveToActive": 70,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -511,17 +511,17 @@
         "primaryOwner": "{55557D11-0BB9-4FB9-957D-110BB9EFB9E5}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 2
+        "waiverRank": 9
       }
     },
     {
       "path": "$.mTeam.teams[7].transactionCounter",
       "values": {
-        "acquisitionBudgetSpent": 48,
-        "acquisitions": 11,
-        "drops": 10,
+        "acquisitionBudgetSpent": 59,
+        "acquisitions": 12,
+        "drops": 11,
         "misc": 0,
-        "moveToActive": 31,
+        "moveToActive": 32,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -550,7 +550,7 @@
         "primaryOwner": "{B9D0D9CD-0373-43B0-B535-9F31B41A51F8}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 8
+        "waiverRank": 6
       }
     },
     {
@@ -560,7 +560,7 @@
         "acquisitions": 31,
         "drops": 30,
         "misc": 0,
-        "moveToActive": 63,
+        "moveToActive": 64,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -589,17 +589,17 @@
         "primaryOwner": "{DA8908AB-98F1-494C-8908-AB98F1494C2A}",
         "rankCalculatedFinal": 0,
         "rankFinal": 0,
-        "waiverRank": 6
+        "waiverRank": 5
       }
     },
     {
       "path": "$.mTeam.teams[9].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 35,
-        "acquisitions": 15,
-        "drops": 15,
+        "acquisitions": 16,
+        "drops": 16,
         "misc": 0,
-        "moveToActive": 42,
+        "moveToActive": 44,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1075,7 +1075,7 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 109.32000000000001,
+        "appliedStatTotal": 113.00000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -1264,37 +1264,6 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 4.2,
-        "id": 4360635,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 3,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Chig Okonkwo has been targeted at least six times in three of the last four contests for the Commanders. Okonkwo caught six passes for 57 yards in the 20-13 loss to the Rams last game. Okonkwo has at least 55 receiving yards in three of the last four games for Washington. However, he will face a difficult test in the form of the New York Giants in Week 10. New York is allowing just 177.8 passing yards per tilt, which is third in the NFL.",
-        "11": "Chig Okonkwo has been a frequent target of quarterback Jayden Daniels since returning from injury for the Commanders. Okonkwo has at least six targets in four of the last five contests for Washington.  In fact, Okonkwo has been targeted 15 times over the last two games alone. Okonkwo is still looking for his first touchdown of the season, though. In Week 11, he will face a fairly stingy Cincinnati pass defense. The Bengals are allowing only 216.2 passing yards per clash, which is 11th in the league. Likewise, Cincy has given up just 11 throwing scores, which is tied for fifth in the NFL.",
-        "12": "Chig Okonkwo continues to serve as an excellent safety valve for the Commanders. Okonkwo reeled in four passes for 66 yards in the stunning 22-20 win over the Bengals. Okonkwo has at least four catches in five of his last six games played, though he is still looking for his first touchdown of the season. In Week 12, Chig will face a lackluster Arizona pass defense. The Cardinals are allowing 226.4 passing yards per tilt, which is 20th in the NFL. In addition, the Cardinals have surrendered the most passing touchdowns in the league to date.",
-        "13": "Chig Okonkwo tied for the team lead in targets last game for the Commanders. Okonkwo and Stefon Diggs both had seven targets, though Chig managed four catches for just 28 yards in the 27-17 win over Arizona. Okonkwo has garnered at least five targets in each of the last four contests. In Week 13, the Commanders face an abysmal Titans pass defense. Tennessee is allowing a league-worst 270.8 passing yards per contest. In addition, the Titans have surrendered 18 passing touchdowns, which is tied for 19th in the NFL.",
-        "14": "Chig Okonkwo had a team-high six targets last game for Washington. Unfortunately, he could do little with the opportunities, catching two passes for 12 yards in the 27-20 loss to his former squad, the Tennessee Titans. However, Okonkwo has at least six targets in six of his last eight outings played.  With rookie wideout Antonio Williams sidelined in the short term following knee surgery, Okonkwo could also see some additional looks, including versus the Texans in Week 14. Houston has been surprisingly suspect against the pass in 2026, allowing 235.9 passing yards per tilt, which is 28th in the NFL.",
-        "2": "Chig Okonkwo had a rough debut Week 1 for the Commanders. On only three targets, the former Titan caught a mere two passes for 16 yards in the 24-22 loss to the Eagles. He subsequently injured his hamstring and did not return. Meanwhile, both Stefon Diggs and rookie Antonio Williams found the end zone in their respective debuts for Washington. John Bates and Ben Sinnott would step in at tight end if Chig misses Week 2 versus Dallas. If he suits up, Okonkwo would have a favorable matchup against a Cowboys defense that allowed two touchdowns to Giants tight end Isaiah Likely in the season opener.",
-        "3": "Chig Okonkwo did not play in Week 2 for the Commanders. Washington's active tight ends did not fare well, catching a combined two passes for 20 yards in the 37-20 loss to Dallas. Starting quarterback Jayden Daniels only played a half due to injury, and veteran backup Marcus Mariota will likely start in Week 3 versus a devastating Seattle defense. The Seahawks are allowing just 8.5 points per game thus far in 2026, which is second in the league. Seattle is also allowing the fewest passing yards per contest at 124.5 per tilt. None of this appears to be a recipe for success for Okonkwo, even if he is able to suit up.",
-        "4": "Chig Okonkwo is set to practice with the Commanders as the squad heads to London for Week 4. John Bates has handled the tight end slot amid limited fanfare without Okonkwo, as Bates caught a nine-yard pass last game in Okonkwo's absence. If Okonkwo can suit up in Week 4, he may have an intriguing matchup versus the Colts, even with backup quarterback Marcus Mariota under center. Indianapolis is allowing 276 passing yards per tilt, which is 30th in the NFL.",
-        "5": "Chig Okonkwo returned to the lineup for the Commanders following a two-game absence due to a hamstring ailment. Okonkwo was targeted four times, but managed two catches for a mere five yards in the dismal 30-13 loss to the Colts. Starting quarterback Jayden Daniels could return to the fold in Week 5 versus the Giants, though, which would certainly be a boost for the passing game. However, New York has been fairly stingy against the pass in 2026, allowing just 205.3 passing yards per tilt, which is 10th in the NFL.",
-        "6": "Chig Okonkwo made his presence felt for Washington in his return to the lineup. Following a two-game absence due to a hamstring ailment, Okonkwo led the team with six targets en route to four catches for 60 yards in the 27-27 tie with the Giants. In Week 6, the Commanders face the undefeated San Francisco 49ers. The Niners are allowing just 199.6 passing yards per tilt, which is eighth in the league. In addition, San Fran has given up just five passing touchdowns, which is tied for fourth in the NFL.",
-        "8": "Chig Okonkwo has posted back-to-back 60-plus yard outings for Washington, and could see an uptick in targets for the remainder of the season.  No. 1 wideout Terry McLaurin will miss the rest of the 2026 campaign for the Commanders due to a knee injury. Okonkwo has amassed 13 targets in the last two games alone. In Week 8, Washington will face division rival Philadelphia. The reeling Eagles have been suspect in defending the pass this season. Philadelphia is giving up 244.5 passing yards per tilt, which is 27th in the league.",
-        "9": "Chig Okonkwo made a dazzling one-handed catch last game for Washington. The highlight-reel grab is a candidate for one of the top receptions of the NFL season to date. Okonkwo finished with two catches for 32 yards in the 27-10 win over the Eagles. He was targeted four times. In Week 9, Okonkwo will face a stellar Rams pass defense. Los Angeles is allowing just 191.9 passing yards per game, which is fourth in the NFL. In addition, the Rams have yielded just 10 passing scores this season, which is tied for eighth in the league."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 7.9,
         "id": 3917232,
         "keeperValue": 0,
@@ -1307,7 +1276,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Tyler Bass continues to see heavy volume in the Bills' prolific offense ahead of a Week 10 matchup with the Jets. Seemingly always assured of a handful of PATs, making at least two in every game, Bass has at least three field goals in four straight games, creating double-digit scoring upside with consistency. The Jets are allowing the ninth-fewest fantasy points per game to opposing kickers however, largely due to opponents converting drives into touchdowns, surrendering just 13 field goal attempts in nine games, which should test Bass' current form.",
         "11": "Tyler Bass faces unsettled scoring chances when the Bills host the Dolphins in Week 11. After attempting multiple field goals in five straight games, Bass tried just one in Week 10 with Buffalo coasting to a win and converting drives into touchdowns. That script seems likely to manifest again in Week 11 against an overmatched Miami defense, so while Bass will have a multi-PAT floor, his ceiling could be capped.",
@@ -1324,7 +1293,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 17.200000000000003,
         "id": 4612826,
@@ -1338,7 +1307,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[12]",
+      "path": "$.mRoster.teams[1].roster.entries[11]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -1350,7 +1319,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 22.8,
         "id": 4426502,
@@ -1364,7 +1333,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Drake London is expected to remain the Falcons' top pass catcher during the Week 10 matchup against the Chiefs. London has cooled down after a terrific stretch of games from Weeks 3 through 5, averaging just 4.3 receptions and 52.8 receiving yards per game over Atlanta's last four contests. He's also averaging just 7.6 targets per game this season, his lowest mark since 2023, so it appears the Falcons are struggling to get him involved. Additionally, London is in for a difficult Week 10 matchup against a Chiefs secondary that's allowed just 23.5 fantasy points per game to opposing wideouts this year.",
         "12": "Drake London is expected to remain the Falcons' top wideout during the Week 12 matchup against the Vikings. Prior to Atlanta's Week 11 bye, London had one of his best performances of the 2026 season, catching six of 12 targets for 109 yards. With Michael Penix at quarterback this year, London has averaged 5.5 receptions and 90.1 receiving yards per game, making him one of the league's most productive receivers. Despite this, London could definitely struggle against the Vikings in Week 12, as they have allowed just 27.8 fantasy points per game to opposing wideouts this year.",
@@ -1381,7 +1350,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[13]",
+      "path": "$.mRoster.teams[1].roster.entries[12]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -1393,7 +1362,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 7.6000000000000005,
         "id": 4361579,
@@ -1407,7 +1376,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4038441,
@@ -1421,7 +1390,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Justice Hill and the Ravens host the winless Chargers on Monday Night Football in Week 10. He erupted for 85 yards on nine carries, including a 65-yard TD run, and caught all three of his targets for seven yards during Baltimore's Week 9 loss. With Jacoby Brissett expected to start under center, Hill and the Ravens' offense could start to become a bit more pass-friendly, but that's certainly no guarantee. He'll look to keep contributing against the Chargers' 21st-ranked defense in fantasy points allowed per game (22.8) to opposing RBs.",
         "11": "Justice Hill and the Ravens are back on the road for an interconference clash against the Panthers in Week 11. He had three carries for four yards and caught five of seven targets for 34 yards during Baltimore's Week 10 defeat. Hill set new season highs in receptions and yardage with Jacoby Brissett making his team debut, a trend that could continue. Hill will try to exploit a Carolina defense allowing 27.3 fantasy points per game (29th) to opposing RBs.",
@@ -1435,6 +1404,37 @@
         "7": "Justice Hill and the Ravens host the Bengals for an AFC North clash in Week 7. He did not record a carry but brought in all three of his targets for nine yards during Baltimore's 13-10 loss in Week 6. Derrick Henry accounted for 17 of the 18 rushing attempts out of the Ravens' backfield, a trend that should continue as long as he remains healthy. Hill should remain on fantasy benches against a Cincinnati defense that is tied for ninth in fantasy points allowed per game (19.0) to RBs",
         "8": "Justice Hill and the Ravens are on the road for a Week 8 meeting with the Bills. He had three carries for seven yards and caught three of four targets for 26 yards during Baltimore's 35-13 loss in Week 7. Rasheen Ali registered 19 yards on four carries, but that can likely be attributed to the Ravens giving up all 35 points in the second half. Regardless, as long as Derrick Henry is healthy, Hill's involvement on offense will continue to be limited.",
         "9": "Justice Hill and the Ravens return home for a meeting with the Jaguars on Thursday Night Football in Week 9. He rushed three times for 15 yards and caught four of eight targets for 20 yards during Baltimore's Week 8 loss. Hill led the team in receptions and targets while finishing second in yardage in a game where the Ravens managed just 167 total yards of offense. He could earn similar opportunities with Lamar Jackson (thumb) on IR and Joe Fagnano (knee) likely to start, but it's going to be difficult to trust any Baltimore player in fantasy going forward."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 20.200000000000003,
+        "id": 4685720,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 3,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Bryce Young is expected to continue leading the Panthers' offense during the Week 10 matchup against the Saints. Young played well despite a loss in Week 9 against the Broncos, throwing for 276 yards, three touchdowns and an interception. He remains tied for the league-lead in passing attempts per game (38.5) and fourth in passing yards per game (274.6). which are both positive signs for his outlook going forward. Additionally, Young is in for a favorable Week 10 matchup against a Saints defense that's allowed 21.2 fantasy points per game to opposing quarterbacks this year.",
+        "11": "Bryce Young is expected to continue leading the Panthers' offense during the Week 11 matchup against the Ravens. Young had a relatively underwhelming performance in the Week 10 win over the Saints, completing 17 of 30 passes for 200 yards without a touchdown or interception. Despite this outing, Young ranks sixth in the NFL in pass attempts (37.6) and yards (266.3) per game, suggesting a positive fantasy outlook moving forward. However, Young could struggle against a solid Ravens defense that's given up just 20.4 fantasy points per game to opposing quarterbacks through nine games this year.",
+        "12": "Bryce Young is expected to continue leading Carolina's offense into the Week 12 matchup against the Buccaneers. Young performed well during the Week 11 win over the Ravens, throwing for 254 yards, two touchdowns and an interception while posting his best single-game completion rate of the season (73.3%). Although Carolina has relied more on Chuba Hubbard and the rushing attack over the last couple of weeks, Young remains eighth in the NFL in pass attempts per game (36.8), which bodes well for his fantasy outlook rest-of-season. Despite this, Young could struggle against a solid Buccaneers defense that's allowed just 18.3 fantasy points per game to opposing quarterbacks this season.",
+        "13": "Bryce Young will look to stay hot in the Panthers' Week 13 matchup against the Vikings. Young logged his third 300-yard passing performance of the season during the Week 12 win over the Buccaneers, throwing for two touchdowns and no interceptions. He ranks sixth in the NFL in passing yards (268.6) and eighth in passing attempts per game (36.1) this season, making him one of fantasy's top quarterbacks as the year progresses. Despite this, Young is in for a very unfavorable Week 13 matchup against a Vikings defense that has allowed just 14.6 fantasy points per game to opposing quarterbacks this season, the fewest in the NFL.",
+        "14": "Bryce Young will continue to lead the Panthers' offense into the Week 14 matchup against the Saints. Young was relatively productive despite a loss in Week 13 against the Vikings, throwing for 255 yards, two touchdowns and no interceptions. Young currently ranks sixth in the NFL in most pass attempts per game (36.3), so he's expected to keep airing it out as the season progresses. He could definitely find success in Week 14 against a Saints defense that just allowed Jordan Love to throw for 344 yards and three touchdowns a Week 13 loss to the Packers.",
+        "2": "Bryce Young will look to stay hot in the Panthers' Week 2 matchup against the Falcons, whose defense allowed just 14.8 fantasy points to quarterbacks in Week 1. Despite Carolina's defensive struggles, Young threw for 361 yards, the third-most in the NFL during Week 1, and led the offense to 37 points. Additionally, he added a touchdown on the ground as the Panthers offense looked more aggressive than in 2025. Young is also in for a favorable matchup, as he threw for 569 yards and accounted for four total touchdowns in two games versus the Falcons in 2025.",
+        "3": "Bryce Young will look to stay hot in the Panthers' Week 3 matchup against the Browns, whose defense has surrendered 22.1 fantasy points per game to quarterbacks this season. Young has been one of the most productive QBs in the NFL through two weeks, as he's tied for the most touchdown passes in the league (six) while ranking second in passing yards (648). He's also threatened defenses with his legs, adding 16 yards and a score on the ground. Young could very well finish as one of fantasy's top quarterbacks again in Week 3 while playing a Browns defense that's allowed five touchdown passes this season.",
+        "4": "Bryce Young is expected to lead the Panthers' offense into a Week 4 matchup against the Lions. Despite a Week 3 loss, Young remained productive, throwing for 291 yards, one touchdown and an interception. Through three weeks, the Alabama product has accounted for eight total touchdowns and two turnovers while leading Carolina's offense to 29.7 points per game. He's dealing with injuries to Jalen Coker (quad) and Xavier Legette (knee), which could result in the Panthers leaning more on the ground game in Week 4. Regardless, Young should be in for a favorable matchup against a Lions defense that's given up the most fantasy points per game to opposing QBs (35.3) this season.",
+        "6": "Bryce Young is expected to continue leading Carolina's offense in the Week 6 matchup against the Eagles. Young has performed very well to start the season, leading the NFL in passing yards per game (317) while accounting for 10 total touchdowns. In his most recent performance, a Week 4 win over the Lions, Young threw for a whopping 329 yards and two touchdowns. He's expected to remain one of fantasy's top quarterbacks while facing an Eagles defense that's allowed 22.4 fantasy points per game to opposing QBs this season.",
+        "7": "Bryce Young is expected to remain productive in the Panthers' Week 7 matchup against the Buccaneers. Through five games this season, Young has thrown for 1,549 yards and accounted for 12 touchdowns with just two interceptions, leading the league with 309.8 passing yards per game. He's emerged as one of fantasy's top quarterbacks while leading the Panthers' offense to 29.2 points per game, the fourth-best mark in the NFL. Expect Young to remain productive in Week 7 against a Buccaneers defense that's given up just 18.7 fantasy points per game to opposing QBs this season.",
+        "8": "Bryce Young will look to bounce back from a poor performance in the Panthers' Week 8 matchup against the Packers. Young underwhelmed for the first time all season in the Week 7 loss to the Buccaneers, completing 14 of 27 passes for 163 yards, one touchdown and two interceptions. Despite this, Young has been one of the league's most productive quarterbacks this season, throwing for an average of 285.3 yards and 2.0 touchdowns per game. He'll look to rebound in Week 8 against a strong Packers defense that's given up just 17.8 fantasy points per game to opposing QBs this season.",
+        "9": "Bryce Young will look to bounce back from a tough Week 8 performance in the Panthers' Week 9 matchup against the Broncos. Young has really struggled over Carolina's last two contests, completing just 37 of 68 pass attempts for 372 yards, two touchdowns and three interceptions. Young has been playing through a knee injury since the Week 3 loss to the Browns, which could be hindering his performance. However, he could bounce back in Week 9, as Denver's defense has given up 20.7 fantasy points per game to opposing quarterbacks this season."
       }
     },
     {
@@ -2032,10 +2032,10 @@
         "firstName": "David",
         "fullName": "David Montgomery",
         "id": 4035538,
-        "injured": false,
-        "injuryStatus": "ACTIVE",
+        "injured": true,
+        "injuryStatus": "INJURY_RESERVE",
         "lastName": "Montgomery",
-        "lastNewsDate": 1796617379000,
+        "lastNewsDate": 1796835359000,
         "lastVideoDate": 1790951846000,
         "proTeamId": 34,
         "seasonOutlook": "Montgomery was traded to Houston after spending his first seven NFL seasons with Chicago and Detroit. The veteran back is coming off a down year in 2025, when he posted career lows in touches (182), yardage (908, his first season under 1,000) and fantasy points per game (9.8). Montgomery was still effective as a rusher (4.53 yards per carry, 2.28 yards after contact) but lost work to Jahmyr Gibbs and wasn't involved much as receiver. The latter doesn't figure to change much in Houston, and while Montgomery is a decent bet to pace the team in carries, second-year back Woody Marks figures to sustain a substantial offensive role. Montgomery enters his age-29 season as a touchdown-dependent flex with limited upside.",
@@ -2157,7 +2157,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Taylor",
         "lastNewsDate": 1795995784000,
-        "lastVideoDate": 1795994664000,
+        "lastVideoDate": 1796824106000,
         "proTeamId": 11,
         "seasonOutlook": "Taylor enters the 2026 season having improved in fantasy points per game in each of the past three years. Last season, he delivered his best production since his huge 2021 campaign, as he paced the NFL in carries and TDs while finishing second in carries inside the 5-yard line (19) and fourth in fantasy points. A piece of the step forward was increased usage in the passing game, as he ranked in the top 10 among backs in routes, targets, catches and receiving yards, setting career highs in each. Taylor's season likely would've been even better had QB Daniel Jones not been injured, as the running back averaged 24.8 points with Jones but 12.9 without him. Jones is expected to be ready to play in Week 1, so the 27-year-old Taylor is safe to value as a mid- to high-end RB1.",
         "universeId": 1
@@ -2850,7 +2850,7 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 114.01999999999998,
+        "appliedStatTotal": 115.51999999999998,
         "tradeReservedEntries": 0
       }
     },
@@ -3070,65 +3070,6 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.5,
-        "id": 4879194,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 8,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Josh Cameron has just one catch over Jacksonville's last three games as the Jaguars have gone with more heavy multi-TE looks while relying less on their depth WRs behind Parker Washington and Jakobi Meyers. A Week 10 matchup with a Titans defense that's allowing the most catches and yards per game offers a bounce-back opportunity, but Cameron's recent lack of involvement leaves him as just a deep-league dart throw for Week 10, even against the lowly Titans. The rookie sixth-round pick showed promise early with 42-plus receiving yards or a TD in four of his first five NFL appearances before slowing down recently.",
-        "11": "Josh Cameron recorded a career-high 67 receiving yards and his third NFL touchdown in Jacksonville's Week 10 win over the Titans, bouncing back after a fallow three-game stretch during which he had just one catch for six yards. The rookie sixth-round pick has been inconsistent while working in a depth role behind Parker Washington and Jakobi Myers, which has usually resulted in a snap share hovering around 40%. Cameron is more likely to hit a valley than a peak in Week 11 against a Giants pass defense that ranks among the league's stingiest, so higher-probability dart throws are likely to be found on most waiver wires, even with six teams on bye.",
-        "12": "Josh Cameron has posted the two highest yardage totals of his young career in Jacksonville's last two games, catching six of 10 targets for 111 yards and a touchdown over that span. The rookie sixth-round pick is well positioned to build on his recent success in Week 12, when the Jaguars host a Titans defense that's allowing receivers to pile up 16 catches for 210 yards per game, both of which are league-high averages. Cameron seems to have supplanted Brian Thomas as Jacksonville's No. 3 WR behind Parker Washington and Jakobi Meyers.",
-        "13": "Josh Cameron would be a viable flex option in most formats for Week 13 against the Bears if Parker Washington (shoulder) misses a second consecutive game for the Jaguars. Even if Washington plays, you could do worse than Cameron in deeper formats. The rookie sixth-round pick had 58 yards on a career-high five catches in Washington's absence against the Titans in Week 12, and Cameron was trending up even before Washington's injury, posting six catches for 111 yards and a touchdown on 10 targets over the two preceding games. Jakobi Meyers remains ahead of Cameron on the totem pole, but the Jaguars could be down as many as three skill-position starters on offense due to injuries to Washington, RB Bhayshul Tuten (ankle) and TE Brenton Strange (concussion). The Bears give up 157 yards per game to WRs but have limited the position to eight TDs in 11 games.",
-        "14": "Josh Cameron has recorded 22 receptions on 36 targets for 307 yards and three touchdowns across 12 appearances this season, averaging nearly 14 yards per catch despite receiving only three targets per game. The Jacksonville receiver could benefit from an expanded offensive role against Pittsburgh in Week 14 if Parker Washington (shoulder) remains sidelined, especially after he ranked second on the team in targets behind Jakobi Meyers. The Steelers have allowed 17.5 fantasy points per game to wideouts, the fourth-fewest in the league, so this matchup should be far from ideal.",
-        "4": "Josh Cameron has two touchdown catches in his first three games for the Jaguars, but the rookie sixth-round pick has drawn only three targets heading into a Week 4 road game against the Bengals. His nose for the end zone could pique the interest of managers in dynasty or keeper leagues, but Cameron isn't a viable fantasy option as long as WRs Parker Washington, Jakobi Meyers, and Brian Thomas are healthy. Cameron has also been contributing on special teams, both as a kick returner and in kick coverage.",
-        "5": "Josh Cameron has made some splashy plays for the Jaguars, scoring two TDs in his first four games while catching five of six targets for 74 yards. Dynasty managers should take notice of the rookie sixth-round pick's promising start, but Cameron doesn't get enough volume in a Jaguars WR room that also includes Parker Washington, Jakobi Meyers, and Brian Thomas to warrant much attention in redraft leagues heading into the Jaguars' Week 5 matchup with the Eagles in London. The Eagles are allowing 162 yards per game to WRs.",
-        "6": "Josh Cameron has topped 40 yards in each of Jacksonville's last two games and earned a career-high six targets in the Week 5 win over the Eagles as his role continues to grow. The rookie sixth-round pick drew just six targets over his first four games combined, so his floor remains too low to trust with a starting spot despite a favorable Week 6 matchup against a Texans secondary that has been among the worst in the league. However, Cameron's recent trends have been encouraging, so he's a player to monitor in dynasty formats and even deeper redraft leagues.",
-        "8": "Josh Cameron earned a season-high 50% snap share for the Jaguars in Week 6 against the Texans, though the rookie sixth-round pick finished that game without a target. Cameron's floor remains low due to his inconsistent usage in Jacksonville's deep WR room, but he has shown flashes of potential with either a TD or at least 42 receiving yards in four of his first six NFL appearances. Coming out of Jacksonville's Week 7 bye, Cameron is a viable forward-looking stash candidate but would be a risky lineup activation in Week 8 against the Colts, since Parker Washington and Jakobi Meyers are still clearly ahead of him on the depth chart, and Brian Thomas and Travis Hunter both bring first-round pedigrees."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 5.0,
-        "id": 4367209,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 8,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Greg Dulcich will again have a favorable matchup when the Dolphins face the Colts in Week 10. He was presented with the best possible matchup in Week 9 against Detroit but managed only 14 yards on four targets and remains without a touchdown reception on the season as Malik Willis struggled under center before being placed on the IR. Indianapolis has allowed seven touchdowns to tight ends, including one in each of their last three games, but Dulcich has been held to 43 yards or fewer in six of eight outings and now has to develop a rapport with new QB Kyle McCord. Dulcich is out of the Week 10 mix despite the favorable matchup.",
-        "11": "Greg Dulcich faces an uphill battle for meaningful production in the Dolphins' Week 11 game against the Bills. He had two straight appealing matchups with the Lions and Colts in Weeks 9 and 10, and turned that into just two catches for 14 yards. With suspect quarterback play and a matchup with a Buffalo defense that's allowed just one tight end to score against them in nine games, Dulcich can only be useful for lineups in deeper formats.",
-        "12": "Greg Dulcich has been unable to take advantage of favorable matchups as the Dolphins prepare for their Week 12 tilt with the Jets. He tied a season-high with seven targets in Week 11 but pulled in only two for 12 yards. He has yet to score and posted only two outings of 50 or more yards this season. One was against the Jets in Week 7, an 86-yard pop against a defense that's allowing a very targetable 8.1 yards per target to tight ends. Dulcich is a deep league streamer.",
-        "13": "Greg Dulcich is trending positively for the Dolphins entering Week 13 against the Broncos. He's had three positive matchups in his last four outings, but finally took advantage of one in Week 12, popping for a season-high seven catches and his first touchdown of the season. He's amassed 15 targets over the last two weeks. With Miami without WR Malik Washington and Caleb Douglas potentially drawing shadow coverage from Patrick Surtain, the Dolphins will need a second option in the passing game. Pair that with Denver allowing the fourth-most fantasy points per game to tight ends, and Dulcich looks like a sound streaming option.",
-        "14": "Greg Dulcich brings inconsistent usage into the Dolphins' Week 14 matchup with the Bears. Dulcich got two targets for the second time in four weeks in Week 13 while amassing 15 in the two other outings. Chicago has defended tight ends at a high level, allowing 7.0 yards per target and the eighth-fewest fantasy points per game. While Miami will likely need to throw from behind early, Dulcich hasn't shown he can capitalize on additional opportunities.",
-        "2": "Greg Dulcich will look for increased target share in Week 2 when the Dolphins face the 49ers. Entering the season opener, Miami had minimal proven pass catchers, creating optimism around Dulcich, but despite a 74% snap rate, Dulcich was targeted just twice. San Francisco allowed just four catches and 31 yards to tight ends in their opener, so even if Miami is forced to throw from behind, it doesn't yet appear Dulcich has Malik Willis' eye, suggesting there are better fantasy options.",
-        "3": "Greg Dulcich's opportunities have been limited in Miami's passing game heading into a Week 3 matchup with the Chiefs. Dulcich has four total catches on five targets to open the year, tallying 35 yards. Kansas City has allowed volume to the position through two weeks, surrendering 12 catches and two touchdowns, but just 74 total yards and 4.6 yards per target. Better fantasy options are available.",
-        "4": "Greg Dulcich will look to build on Week 3's momentum in Week 4 when the Dolphins face the Vikings. After just five targets in his first two weeks, Dulcich recorded seven in Week 3, logging five receptions for 55 yards. Miami's receiving room is thin, and Malik Willis will be under constant pressure from Brian Flores' heavy-blitz scheme, allowing Dulcich to work underneath. Minnesota hasn't allowed a tight end to score, but three opposing tight ends have recorded at least 50 yards, giving Dulcich moderate Week 4 potential.",
-        "5": "Greg Dulcich hasn't played a meaningful role for the Dolphins as they enter a Week 5 matchup with the Bengals. After amassing seven targets in Week 3, Dulcich didn't get a look in Week 4 in a game where Miami completed only nine passes, giving him three or fewer targets in three of Miami's first four outings. While Cincinnati remains a defense that struggles against the position, allowing 67 or more yards to an opposing tight end in three straight weeks, Dulcich hasn't factored heavily enough to benefit.",
-        "7": "Greg Dulcich is facing an uphill battle for meaningful production when the Dolphins face the Jets in Week 7. Dulcich's usage has been sporadic, notching 12 targets in two games and five total in Miami's other three tilts, and he's topped 37 yards just once in five games. The Jets have been stingy against the position, allowing just one touchdown, though they have allowed 44 or more yards in three straight weeks. Miami's limited passing game further adds doubt to Dulcich's viability.",
-        "8": "Greg Dulcich has an uphill battle to maintain his ascending role in the Dolphins' passing game during a Week 8 matchup with the Patriots. He collected at least five targets in three of his last four games and is coming off a season-high 86 yards in Week 7, but New England has defended tight ends well, surrendering just 6.7 yards per target and two touchdowns. Game flow will likely favor Dulcich with the Patriots expected to jump out to a lead, though Dulcich lacking a touchdown reception tempers optimism.",
-        "9": "Greg Dulcich is an intriguing one-week option when the Dolphins face the Lions in Week 9. He has garnered at least five targets in three straight games, though he's topped 43 yards just once in that stretch. The matchup doesn't get much better, as Detroit has allowed 11 touchdown receptions to opposing tight ends through seven games and 8.6 yards per target."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 26.1,
         "id": 4688380,
         "keeperValue": 0,
@@ -3141,7 +3082,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Cam Ward had his best game of the season in Tennessee's 43-36 Week 8 loss to the Bengals, prior to a Week 9 bye. He threw for 300 yards for the first time in his career and delivered a pair of touchdown passes for his first multi-TD performance through the air all season. Ward has a chance to build on that effort in Week 10 against a Jaguars defense that has been more vulnerable through the air than on the ground. The far larger sample of subpar football from the 2025 first overall pick prior to his strong outing last game suggests Ward remains tough to trust for now, even in superflex formats. The Jaguars are giving up the 11th-most passing yards per game, though they have more interceptions (11) than touchdown passes allowed (eight).",
         "11": "Cam Ward has taken a noticeable step forward in Tennessee's last two games, even though the Titans lost both to drop to 1-8. After throwing for a career-high 304 yards and tossing multiple touchdown passes for the first time this season against the Bengals, Ward threw for 231 yards and two TDs in the Week 10 loss to Jacksonville, his second-highest passing yards total of the campaign. His four touchdown passes in that two-game stretch match Ward's total from his first seven starts of the season. The improving 2025 first overall pick has a nice opportunity to keep building momentum in Week 11 against a dreadful Dallas defense that has surrendered a 19:4 TD:INT ratio en route to allowing 28.2 points per game. Ward's underwhelming larger body of work leaves him out of the starting mix in most single-QB formats, but he's a sneaky-good Week 11 superflex option.",
@@ -3158,7 +3099,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[11]",
+      "path": "$.mRoster.teams[5].roster.entries[9]",
       "values": {
         "acquisitionDate": 1796250121787,
         "acquisitionType": "TRADE",
@@ -3170,7 +3111,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 15.600000000000001,
         "id": 4569173,
@@ -3184,7 +3125,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Rhamondre Stevenson is uncertain to suit up for the Patriots in Week 10 against the Lions due to a knee injury. New England fell into a big hole in Week 9, limiting Stevenson's carries prior to the injury, and he finished with a season-low six for the third time this season. His passing game involvement included a second touchdown reception in three weeks. If he plays, Stevenson figures to again lead the Patriots' backfield since TreVeyon Henderson will also likely be sidelined. Stevenson's rushing yard expectations can be tempered against a defense that's allowing a mere 3.9 yards per carry. Corey Kiner would be in line for lead back duties assuming both Stevenson and Henderson are sidelined.",
         "12": "Rhamondre Stevenson could see heavy volume for the Patriots in Week 12 against the Chargers, with Tommy DeVito unlikely to spark the passing game. Emerging from a Week 11 bye, Stevenson can hopefully avoid an injury designation after a knee issue limited him to 36 yards on 12 carries over his last two outings. Facing a stacked front, Stevenson will rely on volume to beat a defense that's allowing 4.1 yards per carry and 10 touchdowns to backs in as many games, landing him in RB2/flex territory.",
@@ -3201,7 +3142,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 10.600000000000001,
         "id": 4372016,
@@ -3215,7 +3156,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry.player",
+      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 3,
@@ -3227,14 +3168,14 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Waddle",
         "lastNewsDate": 1796614823000,
-        "lastVideoDate": 1795553282000,
+        "lastVideoDate": 1796828210000,
         "proTeamId": 7,
         "seasonOutlook": "Waddle was traded to Denver after spending his first five seasons in Miami. The 2021 first-round pick was solid during his Dolphins tenure, finishing in the top 30 among receivers in fantasy PPG four times, though never reaching the top 10 while often playing second fiddle to Tyreek Hill. Although he has been a reliable target and has missed only seven games in five years, Waddle hasn't finished a season higher than 20th in targets or catches since 2021. In Denver, the 27-year-old Waddle will compete with Courtland Sutton for the team lead in targets in a scheme that likes to spread the ball around. Not utilized near the goal line much at 5-foot-10 and 180 pounds (he's yet to clear seven end zone targets in a season), Waddle is likely to max out as a back-end WR2 in Denver.",
         "universeId": 1
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Jaylen Waddle sustained a concussion in the Broncos' final game before their bye, winding up with just a 22-yard reception on his only target. The former Dolphin has struggled to adjust to his new offense, and through nine games this season he's produced a 30-337-2 line on 52 targets, putting him on pace for a career low in receiving yards. Assuming he clears the concussion protocol in time to suit up in Week 11, he'll be facing a Raiders secondary that ranks 24th in fantasy points per game allowed to WRs.",
         "12": "Jaylen Waddle continues to struggle to make a big difference in the Broncos' passing game. In a Week 11 win over the Raiders, the former Dolphin caught three of six targets for 61 yards, his highest yardage total since Week 2. Waddle is on pace to record fewer than 700 receiving yards in a season for the first time, and with the Denver offense leaning more heavily on rookie running back Jonah Coleman, Bo Nix hasn't had to air it out much. Waddle seems unlikely to break out in Week 12 against a Steelers secondary that ranks 12th in fantasy points per game allowed to WRs.",
@@ -3251,7 +3192,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4571557,
@@ -3265,7 +3206,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Spencer Shrader leads the league in field goals made and attempted, even with his volume and effectiveness dropping off in recent weeks as the 2-7 Colts continue to struggle as a team. He's 22-for-24 this season but just 4-for-6 over the past three games. Indianapolis faces a Dolphins defense in Week 10 that has allowed 15 made field goals in eight games and 25.0 points per game. If you have Shrader on your roster, you may as well keep starting him.",
         "11": "Spencer Shrader has made no more than one field goal in three of the last four games. His recent downturn has knocked Shrader out of first place in field goals made and attempted, though he's still top-three in both categories thanks to a torrid start that has the Colts' kicker at 23-for-25 through 10 games. That strong start included a 4-for-4 Week 3 performance against the Texans, whom Shrader will face again in Week 11. The Colts' offense has been depleted by a few trades and will likely struggle to generate consistent kicking opportunities moving forward, but Shrader is viable in Week 11 since Houston ranks in the middle of the pack with 24.3 points allowed per game and 18 made field goals against. If you see an enticing alternative on your league's waiver wire, it may be time to move on from Shrader.",
@@ -3282,9 +3223,168 @@
       }
     },
     {
+      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 22.9,
+        "id": 15818,
+        "keeperValue": 12,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Keenan Allen led the Colts with 40 catches on 58 targets, and his 351 receiving yards were just three shy of Josh Downs' team-leading total, with Allen having played one fewer game. Both players were shipped out of Indianapolis at the trade deadline however, with Allen landing with a San Francisco team in dire need of wide receiver depth. If the veteran gets up to speed on Kyle Shanahan's playbook quickly, he could find himself as Brock Purdy's No. 1 WR in Week 10 against a Cowboys secondary that is tied for 25th in fantasy points were game allowed to wideouts, although Allen could also be as low as No. 3 on the chart chart if Mike Evans and Deebo Samuel are both able to return from their respective injuries.",
+        "11": "Keenan Allen is coming off an impactful 49ers debut heading into a Week 11 matchup versus Minnesota. After being acquired by San Francisco at the trade deadline, Allen caught five of seven targets for 61 yards this past Sunday in a win over Dallas. Despite having a relatively short amount of time to learn his new team's offense, Allen looked to have good chemistry with QB Brock Purdy, which is an encouraging sign for his production moving forward. His work as a possession receiver could be especially useful against the Vikings, who own the highest blitz rate in the NFL.",
+        "12": "Keenan Allen has served as a steadying presence in the 49ers' wideout corps ahead of a key NFC West clash against Seattle in Week 12. In his two games since joining San Francisco, Allen has caught eight passes for 99 yards on 11 targets, with seven of those catches resulting in a first down. The veteran wideout is one of many pass-catching mouths for QB Brock Purdy to feed, along with fellow vets Mike Evans, Deebo Samuel and George Kittle. The team's WR corps will have to battle a tested Seahawks defense that has given up the second-fewest receptions per game (9.0) to wideouts this season.",
+        "13": "Keenan Allen may be San Francisco's healthiest wideout heading into the team's Week 13 clash against the Giants. Mike Evans continues to work through an Achilles injury, while Deebo Samuel hurt his shoulder late in Week 12 and Jordan Watkins didn't suit up due to a groin injury. Allen ended up with two catches for 13 yards on three targets -- all low marks so far during his 49ers tenure -- but could be more involved against New York, especially if Samuel is unable to suit up. The Giants have allowed just a 54.5% catch rate to wideouts this season, third-best in the NFL, but have also allowed 12 receiving touchdowns to the position, tied for seventh-worst.",
+        "14": "Keenan Allen is coming off his best game as a member of the 49ers as he prepares for a Week 14 clash against the Rams. Allen recorded a 7-99-1 receiving line this past Sunday in a win over the Giants, with the yardage total establishing a new season-best mark. The touchdown was the first for Allen since Week 3 and his first since joining San Francisco via trade ahead of Week 10. Allen could be challenged by the Rams' defense, though, as Los Angeles has given up the fourth-fewest receiving yards per game to wideouts this season.",
+        "2": "Keenan Allen can still get open on short passes, but the 34-year-old WR's lack of big-play potential limits his fantasy relevance to deeper formats heading into the Colts' Week 2 road game against the Chiefs. Allen caught all six of his targets in his Colts debut, leading the team in receptions, but he totaled just 32 receiving yards. Expect him to post plenty of similar stat lines this season after averaging a career-low 9.6 yards per catch with the Chargers last year.",
+        "3": "Keenan Allen should get plenty of playing time in Week 3 against the Texans with the Colts' banged-up WR room, but the 34-year-old wideout may not have enough gas in the tank to make much of the opportunity. Allen has exceeded 44 yards just once and failed to score a TD in his last 12 games. Despite that lack of recent production, he's a viable deep-league dart throw, as Indianapolis will be without Alec Pierce (heel) and possibly Ashton Dulin (ankle), leaving Allen as the top option for snaps at WR alongside Josh Downs.",
+        "4": "Keenan Allen turned back the clock in the Colts' Week 3 win over the Texans, catching six of nine targets for 63 yards and his first TD since Week 7 of the previous season. The 34-year-old WR is poised to maintain an expanded role in Week 4 against Washington's weak secondary as the Colts continue to play without starting WR Alec Pierce (heel), who is on IR. A repeat effort may be too much to ask from Allen, who averaged just 32 yards per game during his 12-game touchdown drought, but he's a viable flex option considering the Commanders have allowed league-high totals in catches and touchdowns to WRs, with 46 and six, respectively.",
+        "5": "Keenan Allen missed the Colts' Week 4 win over the Commanders due to a groin injury. If the 34-year-old WR is cleared to return in Week 5, he could play a prominent role opposite Josh Downs in a Colts WR room that remains without Alec Pierce (heel), who is on IR. Concerns about Allen's injury and performance limit his viability to deeper formats, even against a Steelers secondary that's giving up 149 receiving yards per game to wide receivers. Allen snapped a 12-game touchdown drought in the Colts' Week 3 win over Houston.",
+        "6": "Keenan Allen has caught 11 of 18 targets for 108 yards and a TD in his last two outings for the Colts, sandwiched around a Week 4 absence due to a groin injury. The 34-year-old wideout has stepped up in the absence of WR Alec Pierce (heel), who remains on injured reserve ahead of a Week 6 home game against the Titans. Allen lacks Pierce's ability to stretch the field, but a steady diet of short targets should put Allen back into the flex mix in Week 6 against a Titans defense that ranks among the 10 most generous units in terms of catches and yards allowed to WRs.",
+        "7": "Keenan Allen has turned back the clock over his past three appearances for the Colts, securing 19 of 29 targets for 190 yards and a TD over that span while drawing at least nine targets in every game. The 34-year-old wideout should continue to fill a high-volume role in a Colts WR room that lacks appealing alternatives in the continued absence of Alec Pierce (heel). Allen is a high-floor fantasy WR3 in Week 7 against the Vikings, who are allowing 10 catches for 133 yards per game to WRs. Minnesota's aggressive blitz packages will likely force the Colts into plenty of the quick and short throws on which Allen thrives.",
+        "8": "Keenan Allen is averaging over seven targets per game and has operated as the Colts' co-No. 1 WR alongside Josh Downs since Alec Pierce went down with a heel injury. Pierce remains on injured reserve ahead of a Week 8 trip to Jacksonville. Allen will be a high-floor flex candidate against a Jaguars defense that's giving up a league-high 210 yards per game to wide receivers. He's averaging 55 receiving yards per game over the past four and has scored one TD this season.",
+        "9": "Keenan Allen has recorded at least six receptions in four of seven appearances for the Colts this season and is likely to maintain a prominent role in Week 9 against a Dallas defense that's giving up 11.9 catches, as well as 164.1 receiving yards and 1.0 TD per game to WRs. Allen leads the Colts with 34 catches despite missing a game, and his 325 receiving yards are just five shy of Josh Downs' team-leading total. However, the 34-year-old Allen has scored just one TD in his last 17 regular-season games, dating back to last season with the Chargers. He remains a rock-solid, high-floor flex play for Week 9."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 0.0,
+        "id": 3121023,
+        "keeperValue": 13,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 4,
+        "droppable": true,
+        "firstName": "Dallas",
+        "fullName": "Dallas Goedert",
+        "id": 3121023,
+        "injured": false,
+        "injuryStatus": "QUESTIONABLE",
+        "lastName": "Goedert",
+        "lastNewsDate": 1796420235000,
+        "lastVideoDate": 1793642002000,
+        "proTeamId": 21,
+        "seasonOutlook": "Goedert enters the 2026 season as the poster boy for inevitable touchdown regression to the mean. After scoring 24 touchdowns in his first seven seasons (3.4 per year), Goedert inexplicably leaped to 11 scores in 15 games in 2025. Goedert's expected TD total was 5.1, and he saw only five end zone targets (12 tight ends saw more). Goedert is a solid fantasy tight end -- he has finished 12th or better in PPG each of the past seven seasons -- but he often misses games (at least two in each of the past six years) and has never finished in the top eight at the position in targets or catches. The 31-year-old is likely to deliver fringe-TE1 numbers in 2026.",
+        "universeId": 2
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "11": "Dallas Goedert collected five catches last game for Philadelphia, and continues to operate as a steady safety valve no matter who lines up under center. Goedert has at least four catches in all but one game played in 2026. In Week 11, Goedert will have a tasty matchup against a surprisingly porous Pittsburgh pass defense. The Steelers are surrendering 242.2 passing yards per clash, which is 30th in the NFL.",
+        "12": "Dallas Goedert had a rather quiet output for the Eagles with the return of DeVonta Smith. While Smith managed a healthy 12 targets in the 19-16 win over the Steelers, Goedert had just one look for the entire game. However, said target did gain 38 yards through the air.  Brighter days could be ahead for Goedert, though, as the Eagles face a porous Dallas Cowboys defense in Week 12. Dallas is allowing 237.9 passing yards per tilt, which is 28th in the league. \"America's Team\" has also given up 21 passing scores in 2026, which is tied for 29th in the NFL.",
+        "13": "Dallas Goedert injured his right shoulder last game in the Eagles win over the Cowboys. Goedert recorded one reception for nine yards prior to getting hurt. Goedert was seen in a sling following the contest, leaving his status for Week 13 versus Arizona very much in question. Johnny Mundt, Zach Ertz and rookie Eli Stowers could see increased action if Goedert cannot suit up against a Cardinals pass defense allowing 220.3 yards per clash through the air, which is 12th in the NFL.",
+        "14": "Dallas Goedert tried his best to play last game for the Eagles, but a shoulder ailment forced him early from the loss to the Cardinals. Goedert would now seemingly be unlikely to play in Week 14 versus the Colts. Indy is allowing 222.5 passing yards per tilt, which is 17th in the league. Likewise, the Colts have surrendered 21 passing scores in 2026, which is tied for 24th in the NFL. The combination of Zach Ertz, Grant Calcaterra and Johnny Mundt should split Goedert's usual workload.",
+        "2": "Dallas Goedert was the leading receiver for the Eagles in Week 1. Goedert snagged four passes for 77 yards and two touchdowns in the 24-22 win over Washington. Goedert was targeted five times. With A.J. Brown no longer in the fold, Goedert could see even more touches in the red zone. In Week 2, the Eagles will face the Tennessee Titans.  Tennessee was a tad frisky against the pass in Week 1, allowing just 215 yards passing to the Jets.  In addition, the Titans did not allow a passing touchdown for the game.",
+        "3": "Dallas Goedert suffered a knee injury last game for Philadelphia and did not return, leaving his status in question for Week 3 versus Chicago. Goedert is set to undergo testing to determine the nature and extent of the issue. Johnny Mundt caught two apsses in Goedert's place, and would be the next man up if Goedert cannot suit up. In Week 3, Philadelphia will face a Bears defense allowing 240 passing yards per tilt thus far this season, which is 25th in the NFL.",
+        "4": "Dallas Goedert did not suit up last game for the Eagles due to a knee injury, and his status remains very much in question for Week 4 versus the Rams. In his place, Zach Ertz and Johnny Mundt combined for just two catches for 13 yards. Even if Goedert can suit up, the Rams have been rather stingy against the pass so far in 2026. Los Angeles is allowing just 171.2 passing yards per contest, which is fourth in the NFL.",
+        "5": "Dallas Goedert missed last game for the Eagles with a knee issue, and his status is very much up in the air for Week 5 versus the Jags. Philadelphia's passing offense struggled mightily without Goedert and No. 1 wideout DeVonta Smith, and the early departure of Saquon Barkley due to an injury of his own did not help matters. If Goedert misses additional time, Zach Ertz would be the next man up.  An intriguing matchup lurks in Week 5 versus the Jags. Jacksonville has surrendered 280.3 passing yards per game this season, which is second-to-last in the league. In an odd twist, though, the Jags have yielded just three passing scores, which is tied for first in the NFL.",
+        "6": "Dallas Goedert led the Eagles in targets and receptions last game. Returning from a two-game absence due to a knee injury, Goedert responded with six catches on nine targets. Unfortunately, Goedert gained just 38 yards, and the Eagles lost by a score of 19-17. If both DeVonta Smith and Saquon Barkley continue to be sidelined due to their respective hamstring injuries, though, Goedert should see plenty of looks, including in Week 6 versus Carolina. The Panthers are allowing 230.8 passing yards per tilt, which is 22nd in the league.",
+        "7": "Dallas Goedert caught six passes for 61 yards last game for the Eagles. Goedert was second on the team in targets behind DeVonta Smith. Even with Tanner McKee at quarterback for the foreseeable future, Goedert should still have more than ample opportunities. In Week 7, the Eagles will face a Dallas defense that has struggled to defend the pass in 2026. The Cowboys are allowing 232.7 passing yards per game, which is 23rd in the NFL. In addition, Dallas has surrendered 11 passing touchdowns, which is tied for 24th in the league.",
+        "8": "Dallas Goedert finished second on the Eagles last game in receptions, receiving yards and targets. Goedert caught five passes on seven looks for 48 yards in the 38-21 loss to the Cowboys. Goedert has at least seven targets in three-straight outings. If DeVonta Smith and/or Dontayvion Wicks are unable to suit up in Week 8 versus the Commanders, Goedert should remain a focal point of the passing attack, even with backup quarterback Tanner McKee under center. Washington is allowing 254 passing yards per game, which is 28th in the NFL. In addition, the Commanders have surrendered 15 passing scores, which is tied for 28th in the league.",
+        "9": "Dallas Goedert has caught at least four passes in four-straight games for the Eagles. He has amassed 28 targets over that span. Unfortunately, Goedert is averaging less than 45 yards receiving per contest during that time period. He has also been held out of the end zone. With backup quarterback Tanner McKee under center, Goedert's prospects may not be getting any better. In Week 9, the Eagles will face a Giants defense allowing just 184.9 passing yards per tilt, which us third in the NFL."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 1.5,
+        "id": -16030,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 16,
+        "droppable": true,
+        "firstName": "Jaguars",
+        "fullName": "Jaguars D/ST",
+        "id": -16030,
+        "injured": false,
+        "lastName": "D/ST",
+        "proTeamId": 30,
+        "seasonOutlook": "Anthony Campanile's defense was one of the most surprisingly productive of 2025, finishing fifth in fantasy points, and the team was fortunate to get him back for this year. That said, the team had modest sack and fumble recovery numbers, and it did lose LB Devin Lloyd and CB Greg Newsome over the offseason. Fantasy managers can still freely select this defense, knowing it has one of the best opening-week matchups by hosting the Browns, but they'll likely need to swap them out for Weeks 2 through 6 (@DEN, NE, @CIN, PHI, HOU).",
+        "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 31.5,
+        "id": 4600981,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 8,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 3,
+        "droppable": true,
+        "firstName": "Pat",
+        "fullName": "Pat Bryant",
+        "id": 4600981,
+        "injured": false,
+        "injuryStatus": "ACTIVE",
+        "lastName": "Bryant",
+        "lastNewsDate": 1796610528000,
+        "lastVideoDate": 1796598208000,
+        "proTeamId": 7,
+        "seasonOutlook": "A 2025 third-round pick, Bryant played a situational role throughout his rookie season and is likely to do the same in 2026 after Denver added Jaylen Waddle as a running mate for Courtland Sutton. Bryant will battle the likes of Troy Franklin, Marvin Mims Jr. and Lil'Jordan Humphrey for No. 3 duties. During his rookie campaign, Bryant barely saw the field early on, but eventually passed Franklin on the depth chart and earned more work down the stretch. That led to more snaps but not much fantasy production, as he failed to clear 13.2 fantasy points in a single game and found the end zone once. The 23-year-old isn't on the fantasy radar right now, but he makes for a fine dynasty stash.",
+        "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "11": "Pat Bryant returned from a four-game absence due to an ankle injury in the Broncos' final game before their Week 10 bye, catching four of five targets for 56 yards and a touchdown. It was his most productive outing of the season, but it also came as Jaylen Waddle left the contest early with a concussion. Bryant has shown some chemistry with Bo Nix, but assuming Waddle doesn't miss additional time, his target volume figures to remain limited. Bryant will try to return to the end zone in Week 11 against a Raiders secondary that ranks 24th in fantasy points per game allowed to WRs.",
+        "12": "Pat Bryant posted modest numbers over two games since returning from an ankle injury, catching seven of nine targets for 88 yards and a touchdown. The Broncos' passing game has been sluggish all year, and with the offense leaning more heavily on rookie running back Jonah Coleman, Bo Nix hasn't been required to do too much through the air. Bryant seems to have good chemistry with the quarterback, giving him a stable floor even if his ceiling is TD-dependent. Bryant will try to stay busy in Week 12 against a Steelers secondary that ranks 12th in fantasy points per game allowed to WRs.",
+        "13": "Pat Bryant has arguably been the most consistent pass catcher for the Broncos over the last month. The second-year wideout has caught at least three passes in three straight games sandwiched around a bye, posting an 11-130-1 line on 16 targets during that span. Bryant will look to keep rolling in Week 13 against a Dolphins secondary that ranks fifth in fantasy points per game allowed to WRs.",
+        "14": "Pat Bryant is coming off a career-best performance in the Broncos' Week 13 rout of the Dolphins, catching all eight of his targets for 115 yards and two touchdowns. The second-year wideout appears to be Bo Nix's favorite downfield option, and over four games since returning from an ankle injury, Bryant has amassed a 19-245-3 line on 24 targets. He'll look to keep rolling in a tough Week 14 matchup against a Jets secondary that ranks fifth in fantasy points per game allowed to WRs.",
+        "2": "Pat Bryant was the Broncos' surprise target leader in their season-opening loss to Kansas City, catching four of six targets for 42 yards. Jaylen Waddle and Courtland Sutton were both taken out of the equation by the Chiefs secondary, forcing Bo Nix to look underneath for options like Bryant and tight end Evan Engram. Bryant had a solid finish to his rookie season in 2025, posting a 26-332-1 line on 39 targets over his final eight regular-season games, and his snap count and production suggest he's moved past Marvin Mims and Troy Franklin to take over the No. 3 wideout role for Denver. Bryant will look to stay involved in Week 2 against a Jaguars defense that was tied for 17th last season in points per game allowed to WRs.",
+        "3": "Pat Bryant fell back to earth after a promising season opener, failing to catch his only target in the Broncos' Week 2 win over the Jaguars. Quarterback Bo Nix made it a priority to get Jaylen Waddle going, and there wasn't much volume available for anyone else. Bryant gained 16 rushing yards on his only carry, but the No. 3 role in the Denver passing game doesn't figure to offer consistent production, and Bryant could face a challenge for the job once Marvin Mims overcomes a foot injury. Bryant will face a Rams secondary in Week 3 that's allowed just 19 receptions to WRs through two weeks, tied for seventh in the NFL, but three of them have gone for touchdowns.",
+        "4": "Pat Bryant scored his first touchdown of the season in the Broncos' Week 3 win over the Rams, connecting with Bo Nix for a five-yard strike in the third quarter. It was one of just two catches on the night for the second-year wide receiver. Through three games, he's produced a 6-86-1 line on nine targets while adding a 16-yard gain on one carry. Bryant is well behind Jaylen Waddle and Courtland Sutton in the pecking order, but he seems to have secured the No. 3 role ahead of Troy Franklin. Bryant will look to build some momentum in Week 4 against a 49ers secondary that ranks ninth in fantasy points per game allowed to WRs.",
+        "5": "Pat Bryant caught all three of his targets for 47 yards in the Broncos' Week 4 loss to the 49ers, but an ankle sprain knocked him out of the contest early. The second-year wide receiver is expected to miss multiple weeks, but Denver hasn't placed him on IR yet. In Bryant's absence, Marvin Mims and Troy Franklin will get more work behind Jaylen Waddle and Courtland Sutton, beginning with a Week 5 matchup against a Chargers secondary that ranks 18th in fantasy points per game allowed to WRs.",
+        "9": "Pat Bryant has missed the last four games for the Broncos due to an ankle injury, but his time on IR could be coming to an end. Prior to the injury, the second-year wideout had put together a 9-133-1 line on 12 targets over his first four contests of the season, serving as a reliable possession receiver for Bo Nix. If Bryant is cleared to suit up in Week 9, he'll be facing a Panthers team that just fired its defensive coordinator and is tied for 15th in fantasy points per game allowed to WRs."
+      }
+    },
+    {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 113.15999999999998,
+        "appliedStatTotal": 125.16,
         "tradeReservedEntries": 0
       }
     },
@@ -3704,9 +3804,37 @@
       }
     },
     {
+      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 17.6,
+        "id": 4568490,
+        "keeperValue": 7,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 11,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "13": "RJ Harvey will be eligible to come off injured reserve in Week 13, having missed the Broncos' last four games due to a knee injury. In his absence, however, rookie Jonah Coleman has seized a three-down role in the backfield and may not cede much usage on passing downs once Harvey is healthy. If Harvey does get activated this week, he'll face a Dolphins defense that ranks 25th in fantasy points per game allowed to RBs and has allowed an NFL-worst five receiving TDs to the position.",
+        "14": "RJ Harvey returned to the Broncos' backfield after a four-game absence in Week 13's rout of the Dolphins, gaining just 17 yards on the ground on four carries but posting a 5-49-1 line on five targets. Rookie Jonah Coleman is the clear No. 1 option for Denver, but Harvey appears to be the preferred pass-catching back of the two, giving him a path to consistent usage. Harvey will look to make an impact again in Week 14 against a Jets defense that ranks 24th in fantasy points per game allowed to RBs but tied for sixth in receptions allowed to the position.",
+        "2": "RJ Harvey's workload was limited in the Broncos' season-opening loss to Kansas City. He gained 18 rushing yards on three carries and caught all four of his targets for 23 yards. That volume was comparable to J.K. Dobbins, who got eight touches-all carries-to Harvey's seven. Turnovers and game flow played a part in limiting their opportunities. Harvey's role as the primary pass-catching back still bodes well for his production in his second NFL season after posting a 47-356-5 line on 58 targets over 17 regular-season games in 2025. He'll get a potentially tough matchup in Week 2 against a Jaguars defense that ranked third in points per game allowed to RBs in 2025.",
+        "3": "RJ Harvey wasn't able to suit up in Week 2's win over the Jaguars due to a hamstring strain, putting his availability for a Week 3 matchup against the Rams in question. The second-year back was expected to be the pass-catching complement to J.K. Dobbins for the Broncos, but rookie Jonah Coleman handled that role and didn't look out of place. If Harvey misses too much time, Coleman could take his job, but Dobbins' own checkered injury history could leave Denver patching together a backfield from whoever is healthy.",
+        "4": "RJ Harvey returned from a one-game absence due to a hamstring strain in Week 2 to contribute to the Broncos' Week 3 win over the Rams, gaining just six rushing yards on two carries but producing a 6-41-0 line on seven targets. The second-year back is secure in his role as Denver's top pass-catcher out of the backfield while J.K. Dobbins is the main option on early downs. Rookie Jonah Coleman could challenge both once he's back from IR. Harvey will look to make a bigger impact in Week 4 against a 49ers defense that's already given up 17 catches to RBs this season, 28th in the league.",
+        "5": "RJ Harvey is coming off the best performance of his career as a pass catcher, posting a 10-68-0 line on 10 targets while adding 25 rushing yards on seven carries in the Broncos' Week 4 loss to the 49ers. Denver trailed most of the game, which helped boost the second-year back's usage, but J.K. Dobbins' struggles in the early-down role are also opening the door for Harvey to log more touches in general, as his seven carries were also a season high. The eventual return of rookie Jonah Coleman from a high-ankle sprain could shake up the backfield further, but until then Harvey's arrow appears to be pointed up. He'll look to build on last week's effort in Week 5 against a Chargers defense that ranks 22nd in fantasy points per game allowed to RBs..",
+        "6": "RJ Harvey all but vanished from the Broncos' game plan in Week 5, gaining seven yards on three carries and failing to catch his only target as Sean Payton returned to play-calling duties. His usage as a pass-catcher was especially disappointing after the second-year back was fed 17 targets over the prior two weeks, turning that volume into a 16-109-0 line. J.K. Dobbins is the preferred early-down option in the backfield, and Harvey's value could become very dependent on game flow as a result. He might see more work in Week 6 if Denver falls behind early against a Seattle team that's in the bottom seven in the league in receptions per game allowed to RBs.",
+        "7": "RJ Harvey found the end zone for the first time in 2026 during the Broncos' overtime win over the Seahawks in Week 6. The second-year running back managed just 56 scrimmage yards on nine touches as he continues to work behind J.K. Dobbins in the backfield. Harvey's target volume has declined since Sean Payton took back play-calling duties, notching only five targets the last two weeks while producing a 3-31-0 line through the air. Harvey will try to reclaim a more consistent role in Week 7 against a Cardinals defense that ranks 17th in fantasy points per game allowed to RBs.",
+        "8": "RJ Harvey logged just five touches in the Broncos' Week 7 win over the Cardinals, but he turned one of them into a 52-yard TD reception in the third quarter to salvage his day. The second-year back finished third in the backfield in workload behind rookie Jonah Coleman (11 touches) and veteran J.K. Dobbins (six touches), but Harvey seems to have a steady role as a passing-down option for Bo Nix. Even if Sean Payton continues to roll with a committee approach to his ground game, Harvey's floor should be relatively secure, even if his ceiling is limited to occasional big plays. He's unlikely to make a splash in Week 8 against a Kansas City defense that ranks seventh in fantasy points per game allowed to RBs."
+      }
+    },
+    {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 129.38,
+        "appliedStatTotal": 136.88,
         "tradeReservedEntries": 0
       }
     },
@@ -4068,7 +4196,7 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Marks",
-        "lastNewsDate": 1796619147000,
+        "lastNewsDate": 1796839120000,
         "lastVideoDate": 1791997386000,
         "proTeamId": 34,
         "seasonOutlook": "Marks, a fourth-round NFL draft pick in 2025, played a substantial role as a rookie, soaking up 220 touches (22nd among RBs), but he struggled with efficiency (his 3.59 yards per carry and 1.61 yards after contact both ranked near the basement) and found the end zone only five times. The result was 9.4 fantasy points per game and one top-10 fantasy outing. Marks appears ticketed for a lesser role in 2026 now that David Montgomery was brought in to serve as the likely leader of a backfield committee. Especially in an offense that doesn't use backs in the passing game very much, Marks is no more than a bench/insurance stash.",
@@ -4175,20 +4303,6 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 1.0,
-        "id": -16017,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 12,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 4.0,
         "id": -16034,
         "keeperValue": 0,
@@ -4201,7 +4315,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 6.300000000000001,
         "id": 4710855,
@@ -4215,7 +4329,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Konata Mumpfield may need to step up for the Rams in Week 10 against the Cardinals. Mumpfield has been quiet of late, logging no more than two catches and 20 yards over his past six games. However, with Davante Adams (hamstring) on IR and Puka Nacua (knee) expected to join him there, Los Angeles is likely going to need some of its other wideouts to start being more productive. Mumpfield has a good matchup against Arizona, as the Cardinals have given up 11 receiving TDs to wideouts, tied for second-most in the NFL.",
         "12": "Konata Mumpfield appears set for at least one more game as the Rams' de facto No. 1 wideout in Week 12 against Green Bay. Puka Nacua (knee/toe) is expected to miss the rest of the season, and Davante Adams (hamstring) is slated to remain on IR this week, leaving Los Angeles' WR corps in the hands of Mumpfield, CJ Daniels, Tutu Atwell and Xavier Smith. Mumpfield was the most productive of the group in Week 10 against Arizona, posting three catches for 81 yards on four targets. He'll look to build more momentum against the Packers, who rank 23rd in the league with 22.1 fantasy points per game allowed to wideouts.",
@@ -4230,9 +4344,39 @@
       }
     },
     {
+      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 11.5,
+        "id": -16005,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 12,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry.player",
+      "values": {
+        "active": true,
+        "defaultPositionId": 16,
+        "droppable": true,
+        "firstName": "Browns",
+        "fullName": "Browns D/ST",
+        "id": -16005,
+        "injured": false,
+        "lastName": "D/ST",
+        "proTeamId": 5,
+        "seasonOutlook": "The June trade of Myles Garrett quashed much of the enthusiasm surrounding the Browns' D/ST, though the team still has a trio of strong front-line defenders in Mason Graham, Jared Verse (the big return in the Garrett deal) and Carson Schwesinger and finished fourth at the position in fantasy points in 2025. Don't underestimate this unit, which has one of the softer early-season schedules, especially over the first five weeks (@JAX, @TB, CAR, PIT, @NYJ).",
+        "universeId": 1
+      }
+    },
+    {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 96.0,
+        "appliedStatTotal": 104.19999999999999,
         "tradeReservedEntries": 0
       }
     },
@@ -4651,7 +4795,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 145.14,
+        "appliedStatTotal": 146.34,
         "tradeReservedEntries": 0
       }
     },
@@ -5030,21 +5174,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 5.1,
-        "id": 4870795,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 14,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[9].roster.entries[14]",
+      "path": "$.mRoster.teams[9].roster.entries[13]",
       "values": {
         "acquisitionDate": 1796250121787,
         "acquisitionType": "TRADE",
@@ -5056,7 +5186,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 6.0,
         "id": 4832955,
@@ -5070,7 +5200,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[9].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Emmett Johnson took advantage of his opportunities again in Kansas City's Week 9 win over the Jets, scoring his first career rushing touchdown while gaining 34 yards on six carries. Kenneth Walker, who found the end zone three times in the victory, remains firmly on top of the depth chart, but Johnson is beginning to earn a steady workload as the No. 2 option in the backfield. The rookie is averaging a tidy 4.3 yards per carry on the ground, while adding a 14-237-1 line on 16 targets over eight games. Johnson could make an impact on limited touches again in Week 10 against a Falcons defense that's tied for 29th in fantasy points per game allowed to RBs.",
         "11": "Emmett Johnson was incredible in his first career NFL start in Week 10 against the Falcons, leading Kansas City to a big win with 171 scrimmage yards and two receiving touchdowns. The opportunity came with Kenneth Walker sidelined by a groin injury, but the issue isn't expected to keep the former Seahawk sidelined for long. Johnson's performance does make a case for him to take on a bigger workload as the No. 2 option in the backfield once Walker is back. Johnson will look to exploit what volume he gets in Week 11 against a Cardinals defense that's tied for 18th in fantasy points per game allowed to RBs.",
@@ -5086,6 +5216,36 @@
       }
     },
     {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 13.6,
+        "id": 2576925,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 14,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Darren Waller will look to continue building on his stellar performance in the Panthers' Week 10 matchup against the Saints. Waller is coming off his best game of the season in the Week 9 loss to the Broncos, catching eight of 10 targets for 90 yards and a touchdown. He's clearly established himself as Carolina's top receiving tight end, leading the team's TE corps in targets (34), receptions (23), yards (299) and touchdowns (four) through eight games. Additionally, Waller is in for a great Week 10 matchup against a New Orleans defense that's allowed 16.1 fantasy points per game to opposing TEs this year.",
+        "11": "Darren Waller is expected to remain the Panthers' top receiving option at tight end during the Week 11 matchup against the Ravens. Despite Waller leading Carolina's tight end corps in receptions (25), targets (38) and receiving yards (323) through nine games this year, he's been super inconsistent as of late. The veteran has logged two-or-fewer receptions in four of his last five games, with the exception coming in the Week 9 loss to the Broncos, in which he caught eight of 10 targets for 90 yards and a touchdown. Waller is likely too inconsistent to start right now, despite a strong Week 11 matchup against a Ravens defense that's allowed six touchdowns to opposing TEs through nine contests this season.",
+        "12": "Darren Waller is expected to remain the Panthers' top pass-catching tight end during the Week 12 matchup against the Buccaneers. Despite being overshadowed by Mitchell Evans (5-44-1) during the Week 11 win over the Ravens, Waller remains first amongst Panthers tight ends in targets (41), receptions (28) and yards (365). In his first game against the Buccaneers this season, Waller was targeted just twice but caught a 50-yard touchdown to salvage his fantasy day. He could thrive in Week 12, as Tampa Bay's defense has given up 15.0 fantasy points per game to opposing tight ends this season.",
+        "13": "Darren Waller is expected to remain the Panthers' top receiving tight end during the Week 13 matchup against the Vikings. Waller has been relatively unproductive over Carolina's last three games, catching six of 10 targets for 80 yards. Additionally, Mitchell Evans has emerged as a valuable portion of the Panthers' offense over the last two weeks, catching eight of nine targets for 63 yards and two touchdowns. This makes Waller hard to trust for fantasy purposes going forward, as he's competing with both Evans and Tommy Tremble for targets at the tight end position. Waller is in for a tough Week 13 matchup as well, facing as Vikings defense that's given up just 9.8 fantasy points per game to opposing TEs this season.",
+        "14": "Darren Waller is expected to remain one of the Panthers' top pass-catching tight ends during the Week 14 matchup against the Saints. Waller caught all three of his targets for 31 yards and a touchdown during the Week 13 loss to the Vikings, while teammate Tommy Tremble led the Panthers' tight end corps with four receptions for 40 yards. With both Tremble and Waller being valuable contributors to this Panthers offense, it's tough to trust either as a fantasy starter going forward. Despite this, Waller is in for a favorable Week 14 matchup against a New Orleans defense that's given up 14.3 fantasy points per game to opposing TEs this season.",
+        "3": "Darren Waller could remain a valuable part of the Panthers' offense in the Week 3 matchup against the Browns. Through two games, Waller appears to be the Panthers' top receiving option at tight end, leading the TE room in yards (66), receptions (five) and touchdowns (two). However, having only received five targets through two weeks, Waller is likely a touchdown-or-bust streaming option going forward. He's in for a tough Week 3 matchup against a Browns defense that's given up just 10.5 PPR fantasy points per game to the position this season.",
+        "4": "Darren Waller continues to emerge as a major part of the Panthers' passing attack ahead of the Week 4 matchup against the Lions. Waller had his most productive outing of the 2026 campaign in the Week 3 loss to the Browns, catching five of eight targets for 51 yards. He's taken over as Carolina's top receiving option at TE and could continue receiving more opportunities if Jalen Coker (hamstring) or Xavier Legette (knee) remain sidelined for Week 4. Regardless, Waller is in for a phenomenal Week 4 matchup against a Detroit defense that's allowed a whopping six receiving touchdowns to tight ends in three games this season.",
+        "6": "Darren Waller is expected to remain Carolina's top receiving tight end during the Week 6 matchup against the Eagles. Despite signing with the Panthers in early August, Waller ranks first amongst the team's tight end corps in targets (19), receptions (13), yards (148) and touchdowns (two) through four games. Waller could receive fewer opportunities in Week 6, however, with Jalen Coker (quadriceps) expected to return from injury. Regardless, Waller is in for a difficult matchup against an Eagles defense that's allowed just 9.9 fantasy points per game to opposing TEs this season.",
+        "7": "Darren Waller is expected to remain the Panthers' primary pass-catching tight end in the Week 7 matchup against the Buccaneers. Despite going with a catch in Carolina's Week 6 win over the Eagles, Waller still leads the TE corps in targets (18) and yards (148) through five contests. However, Waller will likely see less opportunities to score with Jalen Coker back from injury. Regardless, Waller is in for a favorable Week 7 matchup against a Tampa Bay defense that's already allowed four receiving touchdowns to TEs this year.",
+        "8": "Darren Waller is expected to remain Carolina's top receiving option at tight end in the Week 8 matchup against the Packers. Despite the Panthers' poor offensive performance in the Week 7 loss to the Buccaneers, Waller was productive, catching one of two targets for 50 yards and a touchdown. On the season, Waller has paced Carolina's tight-end corps in touchdowns (three), targets (22) and yards (198). However, he could struggle against a strong Packers defense in Week 8 that's allowed just 9.0 fantasy points per game to opposing TEs this season, the second-fewest in the NFL.",
+        "9": "Darren Waller will look to bounce back from another poor performance in Carolina's Week 9 matchup against the Broncos. Waller has underwhelmed over the last two weeks, catching just two of four targets for 61 yards and a touchdown. Despite this, he still ranks first amongst Panthers tight ends in targets (24), yards (209) and touchdown (three), though he still likely isn't reliable enough to be a weekly starter. Waller could have success against Denver in Week 9, however, as its defense has allowed 16.9 fantasy points per game to tight ends this season, the sixth-most in the NFL."
+      }
+    },
+    {
       "path": "$.kona_player_info.players[0]",
       "values": {
         "draftAuctionValue": 0,
@@ -5096,9 +5256,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5112,9 +5271,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5128,9 +5286,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5199,9 +5356,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5215,9 +5371,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5231,9 +5386,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5247,9 +5401,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5279,9 +5432,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5295,9 +5447,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5311,9 +5462,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5327,9 +5477,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5343,9 +5492,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5359,9 +5507,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5375,9 +5522,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5391,9 +5537,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5443,9 +5588,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5459,9 +5603,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5484,9 +5627,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5532,9 +5674,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5546,11 +5687,10 @@
         "keeperValue": 12,
         "keeperValueFuture": 0,
         "lineupLocked": false,
-        "onTeamId": 0,
+        "onTeamId": 8,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "ONTEAM",
+        "tradeLocked": false
       }
     },
     {
@@ -5582,9 +5722,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5598,9 +5737,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5664,9 +5802,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5716,9 +5853,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5732,9 +5868,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5748,9 +5883,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5764,9 +5898,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5811,9 +5944,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5827,9 +5959,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5849,9 +5980,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5882,9 +6012,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5898,9 +6027,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5914,9 +6042,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5930,9 +6057,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5946,9 +6072,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5971,9 +6096,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -5987,9 +6111,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -6050,9 +6173,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -6098,9 +6220,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -6150,9 +6271,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     },
     {
@@ -6166,9 +6286,8 @@
         "lineupLocked": false,
         "onTeamId": 0,
         "rosterLocked": false,
-        "status": "WAIVERS",
-        "tradeLocked": false,
-        "waiverProcessDate": 1796803200000
+        "status": "FREEAGENT",
+        "tradeLocked": false
       }
     }
   ],
