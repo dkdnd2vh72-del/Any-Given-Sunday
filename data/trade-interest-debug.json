@@ -284,10 +284,10 @@
       "path": "$.mTeam.teams[1].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 110,
-        "acquisitions": 39,
-        "drops": 40,
+        "acquisitions": 41,
+        "drops": 42,
         "misc": 0,
-        "moveToActive": 93,
+        "moveToActive": 95,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -479,10 +479,10 @@
       "path": "$.mTeam.teams[6].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 136,
-        "acquisitions": 34,
-        "drops": 33,
+        "acquisitions": 35,
+        "drops": 34,
         "misc": 0,
-        "moveToActive": 70,
+        "moveToActive": 71,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -518,10 +518,10 @@
       "path": "$.mTeam.teams[7].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 59,
-        "acquisitions": 12,
-        "drops": 11,
+        "acquisitions": 13,
+        "drops": 12,
         "misc": 0,
-        "moveToActive": 32,
+        "moveToActive": 33,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -599,7 +599,7 @@
         "acquisitions": 17,
         "drops": 17,
         "misc": 0,
-        "moveToActive": 45,
+        "moveToActive": 46,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1197,30 +1197,6 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.800000000000001,
-        "id": 4880281,
-        "keeperValue": 0,
-        "keeperValueFuture": 8,
-        "lineupLocked": false,
-        "onTeamId": 3,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[1].roster.entries[4].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Jordyn Tyson's role in the Saints' offense is expected to continue growing during the Week 10 matchup against the Panthers. Tyson was sidelined for New Orleans' first seven games this season due to a hamstring. He was relatively underwhelming in his NFL debut, catching four of five targets for 30 yards while also losing a fumble in the Week 9 overtime win over the Browns. Despite this, Tyler Shough is tied for the league-lead in pass attempts per game (38.5) and Tyson is expected to get more involved in the Saints' offense as the season continues, so his fantasy outlook remains positive. He could find success against a depleted Carolina secondary that's given up 145.6 receiving yards per game to opposing WRs this year.",
-        "11": "Jordyn Tyson will look to build on his breakout performance in the Saints' Week 11 matchup against the Bears. Tyson was one of New Orleans' few bright spots in the Week 11 loss to the Panthers, catching 11 of 13 targets for 80 yards in his second NFL game. He's clearly established himself as one of the Saints' top two receiving options but could struggle if Chris Olave is more involved in Week 11. Tyson could thrive against a solid Bears secondary, however, as they have allowed 9.2 yards per target to opposing WRs this year.",
-        "12": "Jordyn Tyson will look to bounce back from a rough performance during the Saints' Week 12 matchup against the Bengals. After catching 11 of 13 targets for 80 yards during the Week 10 loss to the Panthers, Tyson was a non-factor in Week 11, logging one reception for six yards. He remains firmly behind Chris Olave in the team's WR corps but could still be valuable for fantasy purposes, with quarterback Tyler Shough averaging the second-most pass attempts per game (38.5) in the NFL. Tyson could struggle in Week 12, however, with Cincinnati's secondary allowing just 7.5 yards per target to opposing wideouts this year.",
-        "13": "Jordyn Tyson is expected to remain one of the Saints' top wideouts during the Week 13 matchup against the Packers. Tyson has disappointed following his breakout performance in Week 11 (11-80-0), logging just four receptions for 44 yards across New Orleans' last two games. He remains firmly behind Chris Olave in the team's wide receiver corps and will continue competing with Devaughn Vele for targets as the season progresses. Tyson is in for a very favorable Week 13 matchup, however, as Green Bay's defense has given up 10 receiving touchdowns to WRs this year.",
-        "14": "Jordyn Tyson is expected to remain one of New Orleans' top wideouts during the Week 14 matchup against the Panthers. Tyson has been ineffective across the Saints' last three games, catching just five of nine targets for 82 yards and no touchdowns. Additionally, with Spencer Rattler taking over at quarterback for the injured Tyler Shough (shoulder), Tyson will likely receive fewer scoring opportunities as the season progresses. Tyson is in for a very favorable Week 14 matchup, however, as Carolina's defense has allowed 34.6 fantasy points per game to opposing wideouts this season."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[1].roster.entries[5].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 7.82,
         "id": 2577417,
         "keeperValue": 14,
@@ -1233,7 +1209,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[5].playerPoolEntry",
       "values": {
         "appliedStatTotal": 19.0,
         "id": -16016,
@@ -1247,21 +1223,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[7].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 10.0,
-        "id": -16007,
-        "keeperValue": 12,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 3,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[1].roster.entries[8].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry",
       "values": {
         "appliedStatTotal": 16.3,
         "id": 4702555,
@@ -1275,7 +1237,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[8].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Jonah Coleman captured the No. 1 job in the Broncos' backfield prior to the team's bye. Over the team's last two games, the rookie running back amassed 192 scrimmage yards and two rushing TDs, with his yardage split almost equally between the ground and the air. Coleman's usage as a pass catcher could decline once RJ Harvey gets healthy in a couple of weeks, but he's clearly surpassed J.K. Dobbins as the preferred ball carrier in all situations, including at the goal line. Coleman will take on a Raiders defense in Week 11 that ranks 28th in fantasy points per game allowed to RBs.",
         "12": "Jonah Coleman cemented himself as the Broncos' No. 1 running back with a stunning performance in a Week 11 win over the Raiders. The fourth-round rookie romped for 129 scrimmage yards on 28 touches while scoring three rushing touchdowns, extending his streak of games with at least one score to three. Coleman appears capable of handling a bell-cow workload and a three-down role, but he could face competition for passing-down snaps once RJ Harvey is cleared to return from a knee injury. Coleman will face a Steelers defense in Week 12 that's tied for 17th in fantasy points per game allowed to RBs.",
@@ -1287,7 +1249,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[7].playerPoolEntry",
       "values": {
         "appliedStatTotal": 7.9,
         "id": 3917232,
@@ -1301,7 +1263,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[7].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Tyler Bass continues to see heavy volume in the Bills' prolific offense ahead of a Week 10 matchup with the Jets. Seemingly always assured of a handful of PATs, making at least two in every game, Bass has at least three field goals in four straight games, creating double-digit scoring upside with consistency. The Jets are allowing the ninth-fewest fantasy points per game to opposing kickers however, largely due to opponents converting drives into touchdowns, surrendering just 13 field goal attempts in nine games, which should test Bass' current form.",
         "11": "Tyler Bass faces unsettled scoring chances when the Bills host the Dolphins in Week 11. After attempting multiple field goals in five straight games, Bass tried just one in Week 10 with Buffalo coasting to a win and converting drives into touchdowns. That script seems likely to manifest again in Week 11 against an overmatched Miami defense, so while Bass will have a multi-PAT floor, his ceiling could be capped.",
@@ -1318,7 +1280,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[8].playerPoolEntry",
       "values": {
         "appliedStatTotal": 17.200000000000003,
         "id": 4612826,
@@ -1332,7 +1294,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[11]",
+      "path": "$.mRoster.teams[1].roster.entries[9]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -1344,7 +1306,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry",
       "values": {
         "appliedStatTotal": 22.8,
         "id": 4426502,
@@ -1358,7 +1320,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[9].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Drake London is expected to remain the Falcons' top pass catcher during the Week 10 matchup against the Chiefs. London has cooled down after a terrific stretch of games from Weeks 3 through 5, averaging just 4.3 receptions and 52.8 receiving yards per game over Atlanta's last four contests. He's also averaging just 7.6 targets per game this season, his lowest mark since 2023, so it appears the Falcons are struggling to get him involved. Additionally, London is in for a difficult Week 10 matchup against a Chiefs secondary that's allowed just 23.5 fantasy points per game to opposing wideouts this year.",
         "12": "Drake London is expected to remain the Falcons' top wideout during the Week 12 matchup against the Vikings. Prior to Atlanta's Week 11 bye, London had one of his best performances of the 2026 season, catching six of 12 targets for 109 yards. With Michael Penix at quarterback this year, London has averaged 5.5 receptions and 90.1 receiving yards per game, making him one of the league's most productive receivers. Despite this, London could definitely struggle against the Vikings in Week 12, as they have allowed just 27.8 fantasy points per game to opposing wideouts this year.",
@@ -1375,7 +1337,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[12]",
+      "path": "$.mRoster.teams[1].roster.entries[10]",
       "values": {
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
@@ -1387,7 +1349,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry",
       "values": {
         "appliedStatTotal": 7.6000000000000005,
         "id": 4361579,
@@ -1401,7 +1363,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry",
       "values": {
         "appliedStatTotal": 0.0,
         "id": 4038441,
@@ -1415,7 +1377,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Justice Hill and the Ravens host the winless Chargers on Monday Night Football in Week 10. He erupted for 85 yards on nine carries, including a 65-yard TD run, and caught all three of his targets for seven yards during Baltimore's Week 9 loss. With Jacoby Brissett expected to start under center, Hill and the Ravens' offense could start to become a bit more pass-friendly, but that's certainly no guarantee. He'll look to keep contributing against the Chargers' 21st-ranked defense in fantasy points allowed per game (22.8) to opposing RBs.",
         "11": "Justice Hill and the Ravens are back on the road for an interconference clash against the Panthers in Week 11. He had three carries for four yards and caught five of seven targets for 34 yards during Baltimore's Week 10 defeat. Hill set new season highs in receptions and yardage with Jacoby Brissett making his team debut, a trend that could continue. Hill will try to exploit a Carolina defense allowing 27.3 fantasy points per game (29th) to opposing RBs.",
@@ -1432,7 +1394,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 20.200000000000003,
         "id": 4685720,
@@ -1446,7 +1408,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Bryce Young is expected to continue leading the Panthers' offense during the Week 10 matchup against the Saints. Young played well despite a loss in Week 9 against the Broncos, throwing for 276 yards, three touchdowns and an interception. He remains tied for the league-lead in passing attempts per game (38.5) and fourth in passing yards per game (274.6). which are both positive signs for his outlook going forward. Additionally, Young is in for a favorable Week 10 matchup against a Saints defense that's allowed 21.2 fantasy points per game to opposing quarterbacks this year.",
         "11": "Bryce Young is expected to continue leading the Panthers' offense during the Week 11 matchup against the Ravens. Young had a relatively underwhelming performance in the Week 10 win over the Saints, completing 17 of 30 passes for 200 yards without a touchdown or interception. Despite this outing, Young ranks sixth in the NFL in pass attempts (37.6) and yards (266.3) per game, suggesting a positive fantasy outlook moving forward. However, Young could struggle against a solid Ravens defense that's given up just 20.4 fantasy points per game to opposing quarterbacks through nine games this year.",
@@ -1460,6 +1422,53 @@
         "7": "Bryce Young is expected to remain productive in the Panthers' Week 7 matchup against the Buccaneers. Through five games this season, Young has thrown for 1,549 yards and accounted for 12 touchdowns with just two interceptions, leading the league with 309.8 passing yards per game. He's emerged as one of fantasy's top quarterbacks while leading the Panthers' offense to 29.2 points per game, the fourth-best mark in the NFL. Expect Young to remain productive in Week 7 against a Buccaneers defense that's given up just 18.7 fantasy points per game to opposing QBs this season.",
         "8": "Bryce Young will look to bounce back from a poor performance in the Panthers' Week 8 matchup against the Packers. Young underwhelmed for the first time all season in the Week 7 loss to the Buccaneers, completing 14 of 27 passes for 163 yards, one touchdown and two interceptions. Despite this, Young has been one of the league's most productive quarterbacks this season, throwing for an average of 285.3 yards and 2.0 touchdowns per game. He'll look to rebound in Week 8 against a strong Packers defense that's given up just 17.8 fantasy points per game to opposing QBs this season.",
         "9": "Bryce Young will look to bounce back from a tough Week 8 performance in the Panthers' Week 9 matchup against the Broncos. Young has really struggled over Carolina's last two contests, completing just 37 of 68 pass attempts for 372 yards, two touchdowns and three interceptions. Young has been playing through a knee injury since the Week 3 loss to the Browns, which could be hindering his performance. However, he could bounce back in Week 9, as Denver's defense has given up 20.7 fantasy points per game to opposing quarterbacks this season."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 10.1,
+        "id": 5081397,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 3,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Dylan Sampson and the Browns return home to face off against Houston in Week 10. He had eight carries for 21 yards and caught three of six targets for 27 yards during Cleveland's Week 9 overtime loss. Sampson finished tied for second on the team in targets, and with the Browns' offense likely to play from behind most weeks, he could provide a boost as the preferred back on passing downs. Sampson will aim to contribute more facing a Houston defense allowing 22.4 fantasy points per game (20th) to opposing RBs.",
+        "12": "Dylan Sampson and the Browns host the Raiders on Sunday Night Football in Week 12. He rushed four times for six yards and caught four of six targets for 31 yards during Cleveland's Week 10 victory. Sampson was out-touched 13-8 by starter Quinshon Judkins, but Sampson continues to push closer to an even timeshare. Sampson will look to contribute more versus a Las Vegas defense allowing 26.9 fantasy points per game to RBs, the fifth most in the league.",
+        "13": "In Week 13, Dylan Sampson and the Browns are home for an AFC North tilt against the Bengals. He rushed three times for 11 yards and caught three of five targets for 20 yards during Cleveland's loss in Week 12. Sampson out-snapped starter Quinshon Judkins, 35-27. However, Sampson wasn't able to get much going with the additional playing time, as Judkins managed to garner more touches (14-6) by a considerable margin. Sampson figures to remain in a timeshare with Shedeur Sanders taking over at quarterback for the injured Deshaun Watson (knee).",
+        "14": "Dylan Sampson and the Browns remain home for a Week 14 matchup against the Falcons. He rushed four times for 25 yards and a 17-yard touchdown and caught one of two targets for six yards during Week 13's victory. The rushing TD was the first of Sampson's career, and although he was the only back to find the end zone, Quinshon Judkins handled 12 of the 20 carries out of the backfield for 57 yards. Sampson will remain a change-of-pace option versus an Atlanta defense allowing 27.7 fantasy points per game to RBs, which ranks 31st.",
+        "2": "Dylan Sampson and the Browns are in Tampa Bay to face the Buccaneers in Week 2. Unfortunately for the second-year pro, he's expected to miss \"significant time\" with a left knee injury sustained in Cleveland's 34-10 season-opening loss, according to ESPN's Jeremy Fowler. The severity of his injury is still being evaluated, but there's a high chance of him being placed on IR once more information comes out.",
+        "6": "Dylan Sampson and the Browns host the division-rival Ravens in Week 6. The second-year running back, who has been on injured reserve with a knee injury since September 15, could potentially return to practice ahead of their matchup with Baltimore. Head coach Todd Monken said Monday that there's a \"possibility\" Cleveland opens the 21-day practice window for Sampson this week. If he's able to get back on the field, it couldn't come at a better time for the Browns, as they're currently dealing with injuries to Quinshon Judkins (ankle) and Raheim Sanders (hip) sustained in Week 5's loss. It would be wise to monitor the practice reps for the entire backfield as they prepare for Week 6.",
+        "8": "Dylan Sampson and the Browns travel to face the division-rival Steelers in Week 8. He rushed six times for 45 yards and caught all three targets for another 32 yards during Cleveland's Week 7 win. Sampson made his first appearance since Week 1 due to a knee injury that forced him to be placed on IR. Quinshon Judkins (ankle) also returned from a one-game absence and out-touched Sampson 18-9, but it was still encouraging for Sampson to take advantage of his opportunities. He'll look to build upon this showing versus a Steelers defense allowing 20.5 fantasy points per game (T-11th) to RBs."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 21.4,
+        "id": 4699354,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 3,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "12": "Harrison Wallace is coming off a promising performance heading into the Cardinals' tilt against the Commanders in Week 12. In the first extended playing time of his career, Wallace posted team-leading marks of four catches, 57 yards and seven targets against the Chiefs this past Sunday. Arizona is desperate for pass-catching options in the wake of Michael Wilson's season-ending neck injury, so Wallace should get every opportunity to build upon his breakout game. He'll look to do so against the Commanders, who rank 22nd in the league 12.5 receptions per game allowed to wideouts.",
+        "13": "Harrison Wallace is dealing with a quad injury that has put his availability in question for Arizona's Week 13 clash against the Eagles. Wallace has seen his role increase in recent weeks in the wake of a rash of injuries to the Cardinals' wideout corps, and he's compiled seven catches for 86 yards on 12 targets over his past two contests. That suggests he'll continue to see opportunities on offense if he can overcome the quad issue to suit up in Week 13. He'd also have a good on-paper matchup, as Philadelphia has allowed the second-most receiving yards per game to wideouts this season."
       }
     },
     {
@@ -3341,7 +3350,7 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 133.95999999999998,
+        "appliedStatTotal": 122.75999999999999,
         "tradeReservedEntries": 0
       }
     },
@@ -3718,37 +3727,6 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.1,
-        "id": 3051876,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 11,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "11": "Evan Engram tied his season highs with four catches on five targets in Week 9, the Broncos' last game before their bye. The veteran tight end has caught one pass or fewer in five of nine games this year, and he hasn't gotten into the end zone since Week 1. With Denver's WR corps potentially fully healthy for the first time all season, Engram's role as a pass catcher could be even more limited. He'll try to make a difference in Week 11 against a Raiders defense that ranks 27th in fantasy points per game allowed to TEs.",
-        "12": "Evan Engram is coming off his most productive game of the season in the Broncos' Week 11 win over the Raiders. The veteran tight end set new season highs in catches, targets, and receiving yards with a 6-74-0 line on eight looks from Bo Nix. However, Engram missed his chance to score his first touchdown since Week 1 when Adam Trautman vultured a one-yard TD on his only catch. Engram had managed just seven catches for 48 yards over his prior four games combined. He'll remain a volatile option in Week 12 against a Steelers defense that ranks 14th in fantasy points per game allowed to TEs.",
-        "13": "Evan Engram took another step back in the Broncos' Week 12 loss to the Steelers, failing to catch a pass after posting a 10-107-0 line on 13 targets over the prior two contests. The veteran tight end has more games this season with one or fewer grabs (six) than he does with multiple catches (five), and his last trip to the end zone came back in Week 1. Engram will at least get a favorable matchup in Week 13 against a Dolphins defense that ranks 27th in fantasy points per game allowed to TEs.",
-        "14": "Evan Engram didn't see a target in the Broncos' Week 13 rout of the Dolphins, but he did get into the end zone for the first time since Week 1 on a one-yard run. The veteran tight end's production has been erratic this year, and while he's caught four or more passes in four games, he's brought in one or fewer in seven contests. Engram will be a risky dart throw in Week 14 against a Jets defense that ranks 21st in fantasy points per game allowed to TEs.",
-        "2": "Evan Engram was on the receiving end of Bo Nix's only touchdown pass in the Broncos' season-opening loss to Kansas City. The veteran tight end also led the team in receiving yards with a 4-43-1 line on five targets, as top wideouts Jaylen Waddle and Courtland Sutton were neutralized. Engram's first season in Denver was a disappointment, as his 461 receiving yards last year were his lowest total for a full season since 2021, but more experience in Sean Payton's scheme and a new play-caller in Davis Webb could lead to better numbers. Engram is set for a potential revenge game in Week 2 against a Jaguars defense that ranked 23rd in points per game allowed to TEs last season.",
-        "3": "Evan Engram had a minimal role in the Broncos' Week 2 win over the Jaguars, catching his only target for 17 yards. The veteran tight end has notched just six targets through two games, and while he did get into the end zone in the season opener, the reduced volume he saw in 2025, his first year in Denver, doesn't look like it will improve in 2026. Engram will take on a Rams defense in Week 3 that's allowed just 64 receiving yards to TEs so far, sixth in the league, and has yet to allow one to score a touchdown.",
-        "4": "Evan Engram failed to catch a pass in the Broncos' Week 3 win over the Rams, as he remains stuck in a peripheral role in the passing game. The veteran TE has notched just eight targets through three games, catching five for 60 yards and a touchdown. His workload is unlikely to significantly increase if Jaylen Waddle and Courtland Sutton are dominating looks from Bo Nix. Engram will face a 49ers defense in Week 4 that has yet to allow a TD to a tight end this season.",
-        "5": "Evan Engram tied his season high with five targets in the Broncos' Week 4 loss to the 49ers, but the additional volume didn't lead to much production as he caught only one of them for six yards. Over the last three games, the veteran tight end has a meager 2-23-0 line on eight targets, remaining an afterthought in the offense. No. 3 wide receiver Pat Bryant left the loss to San Francisco with an ankle sprain, which could result in more volume for Engram, but that may not be enough to make him relevant again. Engram will try to take advantage of his opportunities in Week 5 against a Chargers defense that's tied for 11th in fantasy points per game allowed to TEs.",
-        "6": "Evan Engram is coming off his most productive game of the season in terms of receiving yards in the Broncos' Week 5 win over the Chargers. With Sean Payton calling plays again, the veteran tight end caught all four of his targets for 55 yards. Engram remains a secondary option in the passing game behind Jaylen Waddle and Courtland Sutton, but he could get more consistent volume with Payton at the helm. Engram will face a Seahawks defense in Week 6 that is tied for 10th in fantasy points per game allowed to TEs.",
-        "7": "Evan Engram continues to see little usage in the Broncos' offense. Despite quarterback Bo Nix's struggles to attack downfield, Engram isn't getting much volume as a check-down option, failing to see more than five targets in any game this season and amassing a 12-134-1 line on 19 targets through six contests. Even if Nix picks up the pace, Engram likely won't be much of a factor. The veteran tight end does get a favorable matchup in Week 7 against a Cardinals defense that ranks 28th in fantasy points per game allowed to the position.",
-        "8": "Evan Engram remains an afterthought in the Broncos' offense. He's caught two or fewer passes for under 20 yards in five of seven games this season, and his only touchdown came back in Week 1. Denver's passing game in general has been stagnant, leaving little volume for secondary options like Engram. However, he could be in position to break out in Week 8 against a Kansas City defense that's been stingy against other positions but ranks 28th in fantasy points per game allowed to TEs.",
-        "9": "Evan Engram failed to catch a pass in the Broncos' Week 8 win over Kansas City, as his role as a receiver continues to dwindle. The veteran tight end has been targeted multiple times in seven of eight games so far in 2026, but that steady volume has resulted in just a 13-136-1 line on 25 targets. The potential return of possession receiver Pat Bryant from an ankle injury would also cut into Engram's limited usage. He'll try to make a splash in Week 9 against a Panthers team that just fired its defensive coordinator and that is tied for 17th in fantasy points per game allowed to TEs."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 22.5,
         "id": 4360569,
         "keeperValue": 0,
@@ -3761,7 +3739,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 17.6,
         "id": 4568490,
@@ -3775,7 +3753,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "13": "RJ Harvey will be eligible to come off injured reserve in Week 13, having missed the Broncos' last four games due to a knee injury. In his absence, however, rookie Jonah Coleman has seized a three-down role in the backfield and may not cede much usage on passing downs once Harvey is healthy. If Harvey does get activated this week, he'll face a Dolphins defense that ranks 25th in fantasy points per game allowed to RBs and has allowed an NFL-worst five receiving TDs to the position.",
         "14": "RJ Harvey returned to the Broncos' backfield after a four-game absence in Week 13's rout of the Dolphins, gaining just 17 yards on the ground on four carries but posting a 5-49-1 line on five targets. Rookie Jonah Coleman is the clear No. 1 option for Denver, but Harvey appears to be the preferred pass-catching back of the two, giving him a path to consistent usage. Harvey will look to make an impact again in Week 14 against a Jets defense that ranks 24th in fantasy points per game allowed to RBs but tied for sixth in receptions allowed to the position.",
@@ -3789,9 +3767,39 @@
       }
     },
     {
+      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 6.4,
+        "id": 4912274,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 11,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Sione Vaki will remain Detroit's secondary option at running back in Week 10 against New England. After a high-volume Week 8 performance against the Vikings, Vaki was quieter in Week 9 with three rushes for 14 yards and two catches for seven yards in Miami. The third-year ball carrier hasn't had the most elegant RB2 campaign behind Jahmyr Gibbs, but he has made the most of his opportunities. The Patriots have ranked a tough fifth in fantasy points allowed to running backs this season.",
+        "11": "Sione Vaki will aim to make the most of his touches as the Lions play the Buccaneers in Week 11. Vaki recorded six carries for 28 yards and tacked on a 17-yard catch in a Week 10 win over the Patriots. The RB2 is still far below Jahmyr Gibbs in the backfield totem pole, but he's been efficient when the ball's in his hands, especially in the last four weeks. Unfortunately, he'll face a Tampa Bay defense that's allowed the fewest fantasy points per game to RBs.",
+        "12": "Sione Vaki will look to get more touches as the Lions play the Bears in Week 12. Vaki recorded some of his lowest usage of the season in a Week 11 win over Tampa Bay, rushing the ball once for negative-one yard and bringing in one target for seven yards. The third-year ball carrier has still logged five or more touches in three of his last four games, so hopefully he'll stay involved in the weeks to come. He'll face a Chicago defense that's ranked relatively middle-of-the-pack versus fantasy RBs this season.",
+        "13": "Sione Vaki will seek to make the most of his touches again in Week 13 as the Lions travel to Atlanta. Vaki logged six rushes for 19 yards and caught two passes for minus-4 yards in a Week 12 loss to the Bears. The third-year ball carrier has done the most with his limited usage so far this season, which is especially impressive given how dominant Jahmyr Gibbs has been. He'll face a Falcons defense that's been terrible against the run as of late, ranking 31st in fantasy points per game allowed to RBs in the last four weeks.",
+        "14": "Sione Vaki could be in line for an elevated role as the Lions play the Titans in Week 14. Vaki rushed nine times for 50 yards and caught one pass for four yards in a Week 13 win over the Falcons. The backup's boost in usage was due to Jahmyr Gibbs suffering a low-ankle sprain, and he's currently day-to-day. If Gibbs ends up missing one week, Vaki could see a much bigger role alongside the possible return of Isiah Pacheco (back). Tennessee's defense has ranked 25th in fantasy points per game allowed to RBs in the last four weeks.",
+        "2": "Sione Vaki is poised to serve as Detroit's supplementary running back once again in Week 2 at Buffalo. While the Lions were planning to use a committee approach at RB2 this season, Vaki was the only other player at the position who saw the field behind star Jahmyr Gibbs. The third-year ball carrier recorded two rushes for seven yards and brought in his sole target for 11 yards. This makes it likely he'll be the main option behind Gibbs at least in the short term. Vaki will face a Bills defense that allowed 33.9 PPR fantasy points to RBs in Week 1.",
+        "3": "Sione Vaki should remain Detroit's low-usage RB2 in Week 3 against the Jets. Vaki logged one carry for seven yards and caught one pass for 13 yards against the Bills in Week 2, showcasing that the secondary running back for the Lions is a graveyard role this year. The third-year ball carrier is still on pace to log career-high numbers given his small role so far in his career, but he's nothing more than a depth option with Jahmyr Gibbs healthy.",
+        "4": "Sione Vaki will remain Detroit's secondary running back option in Week 4 at Carolina. Vaki hasn't been able to carve out much of a role behind phenom Jahmyr Gibbs so far this season, but he did register a season-high six carries for 26 yards, along with another catch for 11 yards in Week 3. The third-year running back remains a depth option given the usage of Gibbs so far this season, so it won't matter much that the Panthers defense has allowed the third-most fantasy points per game (30.5) to RBs this season.",
+        "5": "Sione Vaki will remain Detroit's second running back option in Week 5 at Arizona. Vaki hasn't been able to produce much behind phenom Jahmyr Gibbs so far this season, but he did record his fourth straight game with a catch against the Panthers in Week 4. The third-year running back remains a depth option given the usage of Gibbs so far this season, and he'll face a Cardinals defense that's ranked top five against fantasy RBs.",
+        "7": "Sione Vaki will look to do the most with his opportunities as the Lions play the Packers in Week 7. Vaki's ceiling is relatively low with Jahmyr Gibbs ahead of him, but blowout wins have allowed the third-year rusher to stay involved this season. Vaki has now totaled 15 carries for 51 yards and four catches for 52 yards across five games this season. He'll face a Green Bay defense that's ranked 29th in fantasy points allowed to RBs.",
+        "8": "Sione Vaki should remain a low-usage second option as the Lions play the Vikings in Week 8. Vaki was on the field for a season-low 12 percent of offensive snaps against the Packers in Week 7, and he logged just one carry for five yards. While the third-year running back is still the main option behind Jahmyr Gibbs at this point in the season, that role has proven to be minuscule. Vaki will also have to face a Minnesota defense that's ranked third in fantasy points allowed to RBs for the snaps that he is on the field."
+      }
+    },
+    {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 152.18000000000004,
+        "appliedStatTotal": 155.38000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -3940,7 +3948,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Swift",
-        "lastNewsDate": 1797017249000,
+        "lastNewsDate": 1797162281000,
         "lastVideoDate": 1795374013000,
         "proTeamId": 3,
         "seasonOutlook": "Swift is entering his seventh NFL season and third with Chicago. The veteran back was busy as both a rusher and receiver en route to clearing 1,300 scrimmage yards in each of his first two seasons with the Bears. Though he found the end zone 10 times and finished 17th among backs in fantasy points per game last season, Swift deferred substantial work to Kyle Monangai and is likely to be in even more of a timeshare in 2026. Still in his prime at age 27, Swift continues to play at a high level (4.87 yards per carry last season), but his role in the Chicago offense figures to limit him to low-ceiling RB2/flex production.",
@@ -4260,20 +4268,6 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 4.0,
-        "id": -16034,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 12,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 6.300000000000001,
         "id": 4710855,
         "keeperValue": 0,
@@ -4286,7 +4280,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[7].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Konata Mumpfield may need to step up for the Rams in Week 10 against the Cardinals. Mumpfield has been quiet of late, logging no more than two catches and 20 yards over his past six games. However, with Davante Adams (hamstring) on IR and Puka Nacua (knee) expected to join him there, Los Angeles is likely going to need some of its other wideouts to start being more productive. Mumpfield has a good matchup against Arizona, as the Cardinals have given up 11 receiving TDs to wideouts, tied for second-most in the NFL.",
         "12": "Konata Mumpfield appears set for at least one more game as the Rams' de facto No. 1 wideout in Week 12 against Green Bay. Puka Nacua (knee/toe) is expected to miss the rest of the season, and Davante Adams (hamstring) is slated to remain on IR this week, leaving Los Angeles' WR corps in the hands of Mumpfield, CJ Daniels, Tutu Atwell and Xavier Smith. Mumpfield was the most productive of the group in Week 10 against Arizona, posting three catches for 81 yards on four targets. He'll look to build more momentum against the Packers, who rank 23rd in the league with 22.1 fantasy points per game allowed to wideouts.",
@@ -4301,7 +4295,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 11.5,
         "id": -16005,
@@ -4315,7 +4309,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry.player",
+      "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 16,
@@ -4328,6 +4322,20 @@
         "proTeamId": 5,
         "seasonOutlook": "The June trade of Myles Garrett quashed much of the enthusiasm surrounding the Browns' D/ST, though the team still has a trio of strong front-line defenders in Mason Graham, Jared Verse (the big return in the Garrett deal) and Carson Schwesinger and finished fourth at the position in fantasy points in 2025. Don't underestimate this unit, which has one of the softer early-season schedules, especially over the first five weeks (@JAX, @TB, CAR, PIT, @NYJ).",
         "universeId": 1
+      }
+    },
+    {
+      "path": "$.mRoster.teams[7].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 7.1000000000000005,
+        "id": 4689936,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 12,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
       }
     },
     {
@@ -4517,7 +4525,7 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Stafford",
-        "lastNewsDate": 1796861853000,
+        "lastNewsDate": 1797165074000,
         "lastVideoDate": 1796350838000,
         "proTeamId": 14,
         "seasonOutlook": "The reigning NFL MVP, Stafford returns for his 18th NFL season and his fifth with the Rams. The 38-year-old is fresh off an elite season in which he led the NFL in passing yards and touchdowns, which allowed him nine top-10 fantasy weeks (tied for third most at the position). Stafford's third-place finish in fantasy points per game was his first top-10 finish since 2019, and some regression is likely due to a complete lack of rushing (65 or fewer rushing yards in five straight seasons and one rushing touchdown since 2017). Stafford still has receivers Puka Nacua and Davante Adams and a strong offensive line at his disposal, so another big passing season is possible. That's just enough to keep him in the fringe QB1 mix.",
@@ -4752,7 +4760,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 141.64000000000001,
+        "appliedStatTotal": 139.14000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -4906,7 +4914,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Jacobs",
-        "lastNewsDate": 1797022374000,
+        "lastNewsDate": 1797163608000,
         "lastVideoDate": 1797005639000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
@@ -6240,9 +6248,9 @@
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
-        "onTeamId": 0,
+        "onTeamId": 12,
         "rosterLocked": false,
-        "status": "FREEAGENT",
+        "status": "ONTEAM",
         "tradeLocked": false
       }
     }
