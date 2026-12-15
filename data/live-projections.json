@@ -2,61 +2,69 @@
   "leagueId": "820399",
   "matchups": [
     {
-      "home": {
-        "teamId": 7,
-        "projection": 132.07
-      },
       "away": {
-        "teamId": 4,
-        "projection": 135.68
+        "percentage": 53,
+        "projection": 136.47,
+        "teamId": 4
+      },
+      "home": {
+        "percentage": 47,
+        "projection": 131.03,
+        "teamId": 7
       }
     },
     {
-      "home": {
-        "teamId": 3,
-        "projection": 120.74
-      },
       "away": {
-        "teamId": 1,
-        "projection": 112.61
+        "percentage": 43,
+        "projection": 113.28,
+        "teamId": 1
+      },
+      "home": {
+        "percentage": 57,
+        "projection": 125.9,
+        "teamId": 3
       }
     },
     {
-      "home": {
-        "teamId": 13,
-        "projection": 129.15
-      },
       "away": {
-        "teamId": 12,
-        "projection": 125.84
+        "percentage": 49,
+        "projection": 127.26,
+        "teamId": 12
+      },
+      "home": {
+        "percentage": 51,
+        "projection": 129.41,
+        "teamId": 13
       }
     },
     {
-      "home": {
-        "teamId": 11,
-        "projection": 106.41
-      },
       "away": {
-        "teamId": 5,
-        "projection": 132.97
+        "percentage": 60,
+        "projection": 132.99,
+        "teamId": 5
+      },
+      "home": {
+        "percentage": 40,
+        "projection": 114.29,
+        "teamId": 11
       }
     }
   ],
-  "projectedMedian": 130.61,
+  "projectedMedian": 130.22,
   "projections": {
-    "14": 150.49,
-    "7": 132.07,
-    "4": 135.68,
-    "3": 120.74,
-    "1": 112.61,
-    "8": 133.95,
-    "13": 129.15,
-    "12": 125.84,
-    "11": 106.41,
-    "5": 132.97
+    "1": 113.28,
+    "11": 114.29,
+    "12": 127.26,
+    "13": 129.41,
+    "14": 150.03,
+    "3": 125.9,
+    "4": 136.47,
+    "5": 132.99,
+    "7": 131.03,
+    "8": 133.94
   },
   "scoringPeriod": 15,
   "season": 2026,
-  "updatedAt": "2026-12-15T13:09:54.450100+00:00",
+  "updatedAt": "2026-12-15T15:41:05.279871+00:00",
   "week": 15
 }
