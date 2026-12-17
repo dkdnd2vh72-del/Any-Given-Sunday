@@ -284,10 +284,10 @@
       "path": "$.mTeam.teams[1].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 123,
-        "acquisitions": 45,
-        "drops": 46,
+        "acquisitions": 46,
+        "drops": 47,
         "misc": 0,
-        "moveToActive": 104,
+        "moveToActive": 106,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1106,7 +1106,7 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 134.94,
+        "appliedStatTotal": 102.80000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -1473,9 +1473,9 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 28.240000000000002,
-        "id": 3052587,
-        "keeperValue": 7,
+        "appliedStatTotal": 0.0,
+        "id": 4699354,
+        "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
         "onTeamId": 3,
@@ -1487,16 +1487,9 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
-        "11": "Baker Mayfield (foot/ankle) is expected to lead the Buccaneers' offense if active for the Week 11 matchup against the Lions. Mayfield sustained an injury to his foot and ankle area during the Week 9 loss to the Bears, putting his availability for Sunday's contest in jeopardy. Since returning from a thumb injury in the Week 7 win over the Panthers, Mayfield has completed 25 of 46 pass attempts for 307 yards, one touchdown and two interceptions, suggesting his fantasy outlook is bleak going forward. However, he could find success against a Lions defense that's struggled this season, allowing the most fantasy points per game to opposing quarterbacks (25.0) in the NFL.",
-        "12": "Baker Mayfield is expected to continue leading Tampa Bay's offense during the Week 12 matchup against the Panthers. Mayfield battled through foot and thumb injuries during the Week 11 loss to the Lions, throwing for 187 yards and two touchdowns. The veteran quarterback has struggled this season, averaging just 158.4 passing yards per game while accounting for six total touchdowns and seven turnovers in seven games. He will likely struggle against the Panthers' defense in Week 12, as Carolina has allowed just 19.8 fantasy points per game to opposing quarterbacks this season.",
-        "13": "Baker Mayfield is expected to continue leading the Buccaneers' offense during the Week 13 matchup against the Chargers. Mayfield logged a season-high 323 passing yards during the Week 12 loss to the Panthers, with one touchdown and two interceptions. On the season, Mayfield has accounted for just seven touchdowns and nine turnovers, suggesting he's an unreliable fantasy asset going forward. Despite this, Mayfield is in for a relatively favorable Week 13 matchup against a Chargers defense that's allowed 20.3 fantasy points per game to opposing quarterbacks this season.",
-        "14": "Baker Mayfield will lead the Buccaneers' offense into the Week 14 matchup against the Ravens. Mayfield had a solid performance during the Week 13 win over the Chargers, throwing for 234 yards, one touchdown and one interception while adding 20 rushing yards and a score on seven carries. He continues to struggle with turnovers, however, as Mayfield has now accounted for nine touchdowns and 10 turnovers (seven picks, three lost fumbles) in just nine appearances this year. Mayfield is in for a relatively favorable Week 14 matchup against a Ravens defense that's allowed 20.8 fantasy points per game to opposing quarterbacks this season.",
-        "15": "Baker Mayfield will look to remain hot during the Buccaneers' Week 15 matchup against the Saints. Mayfield had his best game of the 2026 season during last week's comeback win over the Ravens, throwing for 306 yards, four touchdowns and no interceptions. Additionally, Mayfield has now attempted 46-or-more passes in two of Tampa Bay's last three games, which bodes well for his fantasy outlook going forward. Expect Mayfield to thrive against a Saints defense that just allowed Bryce Young to throw for 312 yards and four touchdowns in Week 14.",
-        "2": "Baker Mayfield will look to rebound from a tough Week 1 performance in Tampa Bay's Week 2 matchup against the Browns. Mayfield threw for 216 yards while adding a rushing touchdown last week, but he fumbled three times and struggled to finish drives. He should be in for a very favorable Week 2 matchup against a Browns defense that allowed 28.3 fantasy points to quarterbacks and four passing touchdowns in Week 1. If Mayfield isn't able to respond with a solid fantasy performance in a clear revenge game, there could be doubts about his reliability moving forward.",
-        "3": "Baker Mayfield is set for a difficult Week 3 matchup when the Buccaneers take on the Vikings, whose defense has allowed 20.6 fantasy points per game to quarterbacks this season. Mayfield has really struggled during Tampa Bay's first two contests, accounting for just two touchdowns while turning the ball over four times. He's thrown for just 184.5 passing yards per game while completing 71 percent of his passes. Additionally, he's in for a tough Week 3 matchup, with Minnesota's defense giving up just 12.5 points per game this season.",
-        "7": "Baker Mayfield (thumb) will operate as the Buccaneers' signal caller if active for the Week 7 matchup against the Panthers. Mayfield has been sidelined for Tampa Bay's last three contests, but head coach Todd Bowles told reporters he's \"supposed to practice\" Wednesday, suggesting he could return Sunday. Before the injury, Mayfield struggled in his first three games, throwing for 615 yards, two touchdowns and two interceptions while also losing three fumbles. However, he could bounce back against a Panthers defense that's allowed 22.0 fantasy points per game to opposing quarterbacks this season.",
-        "8": "Baker Mayfield is expected to lead the Buccaneers' offense into the Week 8 matchup against the Falcons. Mayfield had a very light workload in his return from injury in the Week 7 win over the Panthers, completing seven of 11 pass attempts for 64 yards and a touchdown. In his first three games this season, Mayfield threw for an average of 205 yards, 0.7 touchdowns and 0.7 interceptions per contest. He'll look to catch fire against a Falcons defense that's given up 21.2 fantasy points per game to opposing quarterbacks this season.",
-        "9": "Baker Mayfield is expected to lead the Buccaneers' passing game into the Week 9 matchup against the Bears. He was the first quarterback since 1974 to win a game without completing a single pass, doing so in a rainy Week 8 divisional matchup against the Falcons. Since returning from injury in Week 7, Mayfield has attempted just 14 total passes, partially due to last week's rainy conditions. However, offensive coordinator Zac Robinson has heavily leaned on the ground game over the last four weeks, which is a poor sign for Mayfield's fantasy outlook. Mayfield is still in for a favorable Week 9 matchup against a Bears defense that has allowed 22.3 fantasy points per game to opposing quarterbacks through seven contests."
+        "12": "Harrison Wallace is coming off a promising performance heading into the Cardinals' tilt against the Commanders in Week 12. In the first extended playing time of his career, Wallace posted team-leading marks of four catches, 57 yards and seven targets against the Chiefs this past Sunday. Arizona is desperate for pass-catching options in the wake of Michael Wilson's season-ending neck injury, so Wallace should get every opportunity to build upon his breakout game. He'll look to do so against the Commanders, who rank 22nd in the league 12.5 receptions per game allowed to wideouts.",
+        "13": "Harrison Wallace is dealing with a quad injury that has put his availability in question for Arizona's Week 13 clash against the Eagles. Wallace has seen his role increase in recent weeks in the wake of a rash of injuries to the Cardinals' wideout corps, and he's compiled seven catches for 86 yards on 12 targets over his past two contests. That suggests he'll continue to see opportunities on offense if he can overcome the quad issue to suit up in Week 13. He'd also have a good on-paper matchup, as Philadelphia has allowed the second-most receiving yards per game to wideouts this season.",
+        "15": "Harrison Wallace will look to build upon a breakout performance when Arizona faces the Jets in Week 15. Harrison exploded for 10 catches (on 10 targets) for 114 yards against Philadelphia in Week 13. The receptions and yards were not only a career high for the rookie but also added up to more catches and yardage than he had compiled over his first four contests combined. It remains to be seen if Wallace can reproduce his big performance following Arizona's Week 14 bye, and he'll be facing a tougher defense, as the Jets rank seventh in the league with 18.4 fantasy points per game allowed to wideouts this season."
       }
     },
     {
