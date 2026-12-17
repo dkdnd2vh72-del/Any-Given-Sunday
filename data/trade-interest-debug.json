@@ -362,10 +362,10 @@
       "path": "$.mTeam.teams[3].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 150,
-        "acquisitions": 28,
-        "drops": 28,
+        "acquisitions": 29,
+        "drops": 29,
         "misc": 0,
-        "moveToActive": 101,
+        "moveToActive": 102,
         "moveToIR": 6,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -443,7 +443,7 @@
         "acquisitions": 41,
         "drops": 40,
         "misc": 0,
-        "moveToActive": 78,
+        "moveToActive": 79,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1773,9 +1773,9 @@
         "fullName": "Tony Pollard",
         "id": 3916148,
         "injured": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lastName": "Pollard",
-        "lastNewsDate": 1797202507000,
+        "lastNewsDate": 1797455862000,
         "lastVideoDate": 1795102966000,
         "proTeamId": 10,
         "seasonOutlook": "Pollard has handled a hefty 67.2% of the Titans' designed rushing attempts since his arrival two seasons ago (15.2 per game) and, even with solid efficiency, he has finished 22nd and 30th in fantasy points per game. The culprits? Tennessee's struggling offense (Pollard has exactly five TDs in both seasons) and a limited receiving role when Tyjae Spears has been healthy (Pollard's targets fell from 3.5 per game in 2024 to 2.5 per game in 2025). Barring a major leap from quarterback Cam Ward, Pollard is unlikely to deliver only the second top-20 fantasy campaign (in points per game) of his career. The 29-year-old, entering his eighth NFL season (third with Tennessee), is a low-ceiling flex.",
@@ -1972,7 +1972,7 @@
     {
       "path": "$.mRoster.teams[3].roster",
       "values": {
-        "appliedStatTotal": 106.32,
+        "appliedStatTotal": 112.52,
         "tradeReservedEntries": 0
       }
     },
@@ -2312,36 +2312,6 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 2.5,
-        "id": 5082424,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 5,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "10": "Dominic Zvada rebounded last game for the Giants with four field goals. Zvada did not miss a boot, connecting from at least 48 yards on three of his four field goal tries. He also added an extra points in the 19-11 win over the Eagles. He should have plenty more opportunities to score in Week 10 versus a lackluster Washington squad. The Commanders are allowing 25.3 points per game, which is 24th in the NFL.",
-        "11": "Dominic Zvada somehow still has a job following yet another missed field goal for the Giants. Zvada missed a 33-yarder in the 24-21 loss to the Commanders. He has missed six field goals to date, including three from under 50 yards out. In Week 11, points will likely be difficult to come by versus the Jags. Jacksonville is allowing just 16 points per tilt, which is second in the NFL.",
-        "12": "Dominic Zvada missed yet another field goal last game for the Giants. The inconsistent rookie actually connected on three field goals from 40-plus yards out, but somehow missed a 32-yarder in the 23-18 win over the Jags. It was the seventh miss of the season for Zvada, which is tied for the league-lead. Zvada still appears to have his job heading into Week 12 versus the Colts, though. Indy is allowing 27 points per game, which is 28th in the NFL.",
-        "13": "Dominic Zvada made all of his kicks last game for the Giants. Zvada connected on two short field goals as well as four extra points in the 34-30 win over the Colts. Despite some inconsistency, Zvada has now connected on multiple field goal attempts in three of the last four outings. However, points could be at a premium in Week 13 versus the 49ers. San Fran is allowing just 20.3 points per tilt, which is eighth in the league.",
-        "14": "Dominic Zvada missed yet another kick last game for the Giants. Zvada failed on an extra point attempt in the 33-23 loss to the Niners. While he did connect on one field goal and two other extra points, Zvada has now missed eight total kicks through 12 contests. One has to wonder just how long special teams guru John Harbaugh will stick with his struggling kicker. In Week 14, opportunities will also be limited against a Seahawks squad allowing just 17.7 points per tilt, which is third in the NFL.",
-        "2": "Dominic Zvada connected on all four of his kicks in Week 1 for the Giants. Zvada made all four of his PATs during the 28-20 win for the G-Men over the Dallas Cowboys. He did not attempt a field goal for the game. In Week 2, Zvada and company will face a Rams squad that was surprisingly suspect in its season opener. Los Angeles allowed 27 points to the 49ers in a losing effort last week.",
-        "3": "Dominic Zvada accounted for the only points for the Giants last game. Zvada connected on both of his field goals in the 28-6 loss to the Rams. The injury to Jaxson Dart leaves Jameis Winston under center at quarterback, which could be an ugly development in terms of opportunities for points for Zvada. In Week 3, the Giants will face a Titans squad allowing 23.5 points per tilt, which is tied for 16th in the NFL.",
-        "4": "Dominic Zvada provided all of the offense last game for the New York Giants. Zvada connected on all four of his field goal attempts in the 12-7 triumph over the Titans. Zvada has yet to miss a field goal through three games, and could see additional opportunities in Week 4 versus Arizona. The Cardinals are allowing 27 points per tilt, which is 24th in the NFL.",
-        "5": "Dominic Zvada continues to shine for the Giants as a rookie. Zvada made all three of his field goals, as well as an extra point, in the 36-24 win over the Cardinals. Two of Zvada's field goals were from 50-plus yards out. He is perfect to begin his NFL career, with five field goals already from 50-plus yards away. He could be primed for a big output in Week 5 versus a Commanders squad allowing 30.5 points per tilt, which is 31st in the NFL.",
-        "6": "Dominic Zvada had an afternoon to forget last game for the Giants. The rookie missed three kicks in the 27-27 tie with the Commanders. Coming into the game, Zvada had not missed a single boot. However, he subsequently missed three field goals from 40-plus yards out. While the conditions were rather poor and the missed attempts were long, Zvada did also hit two other  tries from 50-plus yards away, as well as all three of his extra points. Despite the rough outing, Zvada should remain the kicker in Week 6 versus the Saints. New Orleans is allowing 30.2 points per tilt, which is 31st in the league, so Zvada should get plenty of chances for redemption.",
-        "7": "Dominic Zvada rebounded from a poor performance with two field goals and an extra point last game for the Giants. Zvada connected on two field goals from inside 50 yards, as well as one PAT, in the 34-27 loss to the Saints. With essentially one bad game to his name, Zvada should continue as the primary placekicker for the G-Men. In Week 7, New York will face a Texans squad allowing 23.8 points per tilt, which is 20th in the league."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 26.0,
         "id": 4243331,
         "keeperValue": 0,
@@ -2354,7 +2324,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Cade Otton is expected to remain one of Tampa Bay's top receiving options during the Week 11 matchup against the Lions. Otton received a season-high eight targets in the Week 9 loss to the Bears, logging four receptions for 25 yards. On the season, he ranks third on the Buccaneers in targets (38) and receptions (23) while ranking fourth in receiving yards (211). Otton could really thrive in Week 11, as Detroit's defense has allowed a whopping 22.9 fantasy points per game to opposing tight ends this season, the most in the NFL.",
         "12": "Cade Otton is expected to remain Tampa Bay's top tight end during the Week 12 matchup against the Panthers. Otton was underwhelming during the Week 11 loss to the Lions, catching just one of three targets for eight yards. He's tallied one-or-fewer receptions in four of the Buccaneers' last five games, making him almost impossible to trust for fantasy purposes going forward. Additionally, Otton is in for a tough Week 12 matchup against a Panthers defense that's allowed just 12.1 fantasy points per game to opposing tight ends this season.",
@@ -2372,7 +2342,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 4.0,
         "id": -16012,
@@ -2386,7 +2356,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry.player",
+      "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry.player",
       "values": {
         "active": true,
         "defaultPositionId": 16,
@@ -2402,7 +2372,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 2.4000000000000004,
         "id": 4430871,
@@ -2416,12 +2386,42 @@
       }
     },
     {
-      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "13": "Sean Tucker will operate as the Buccaneers' No. 2 running back if Kenny Gainwell (shoulder) is sidelined for the Week 13 matchup against the Chargers. Tucker saw more playing time (eight offensive snaps) once Gainwell exited during the Week 12 loss to the Panthers, catching his lone target for nine yards. Even with this increased volume, it's unlikely Tucker makes a fantasy impact while playing behind a red-hot Bucky Irving. Tucker is in for a very favorable Week 13 matchup, however, as the Chargers' defense has given up 4.2 yards per carry and 13 rushing touchdowns to opposing RBs this year.",
         "14": "Sean Tucker will likely play a minimal role on Tampa Bay's offense during the Week 14 matchup against the Ravens. Tucker was expected to operate as the Buccaneers' No. 2 running back with Kenny Gainwell (shoulder) out injured in Week 13. However, Tucker received no offensive snaps while practice-squad call-up Josh Williams (19 offensive snaps) played behind Bucky Irving. Thus, Tucker will likely struggle in Week 14 against a good Ravens defense that's given up just 3.7 yards per carry this season.",
         "15": "Sean Tucker could find himself firmly on the fantasy radar in Week 15 as starter Bucky Irving's status is uncertain. If Irving is unavailable, Tucker and Josh Williams are projected to carry the load in Tampa Bay's backfield against the Saints' league-worst run defense. New Orleans is giving up 28.2 fantasy points per game to running backs this season. Tucker has just 19 carries for 104 yards and two touchdowns this season, as well as a nine-yard catch, but he racked up 192 scrimmage yards and two touchdowns on 17 touches against the Saints back in Week 6 of the 2024 season.",
         "5": "Sean Tucker is expected to play a depth role in the Buccaneers' backfield in the Week 5 matchup against the Cowboys. Tucker logged his first three carries of the 2026 season in the Week 4 loss to the Packers, rushing for 10 yards and a touchdown. Following offensive coordinator Zac Robinson's comments about getting Tucker more involved in the offense early in October, he appears to have established himself as the team's top goal-line option at running back. Despite this, Tucker will likely struggle remaining fantasy relevant without another touchdown in the Week 5 matchup against a Cowboys defense that's given up five total touchdowns to RBs this year."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 8.700000000000001,
+        "id": 5081335,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 5,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Drew Stevens connected on two field goals as well as an extra point last game for the Commanders. Stevens has connected on multiple field goals in six of the last seven outings for Washington.  He has six made field goals in his last two games alone. In Week 10, Stevens will take on a Giants squad allowing 21.5 points per tilt, which is 12th in the NFL.",
+        "11": "Drew Stevens managed just one field goal last game for Washington. It was just the third time this season that the kicker for the Commanders failed to boot multiple field goals in a game. However, he did nail all three of his extra-points in the 24-21 win over the Giants. In Week 11, Stevens will face a Bengals squad allowing 21.4 points per tilt, which is 10th in the NFL.",
+        "12": "Drew Stevens had a banner day for Washington in the stunning 22-20 win over the Bengals.  Stevens connected on five field goals, including the game-winner. It was the third time in four games that Stevens connected on multiple field goals. The rookie has made 22 of 25 three-pointers in all this season. With the Washington offense looking better behind a healthy Jayden Daniels, Stevens could be primed for another outstanding output in Week 12 versus the Cardinals. Arizona is allowing 29.4 points per tilt, which is 31st in the league.",
+        "13": "Drew Stevens hit two more field goals last game for the Commanders. Stevens has made multiple field goals in four of the last five contests.  After a rough start in regard to extra points, Stevens has not missed a PAT in eight-straight outings. In Week 13, a favorable matchup lurks against the Titans. Tennessee is allowing the most points per game in the NFL to date this season.",
+        "14": "Drew Stevens booted two more field goals last game for the Commanders. Stevens successfully made two field goals and two extra points in the 27-20 loss to the Titans. Stevens has made multiple field goals in all but three contests in 2026. In Week 14, Stevens will face a Texans squad allowing 21.5 points per tilt, which is 13th in the NFL.",
+        "2": "Drew Stevens missed a field goal and an extra point in Week 1 for Washington. The Commanders lost by two points, making the misses all the more glaring. Stevens will have a chance to rebound in Week 2, though, as Washington faces a Dallas squad that allowed the most points in the NFL last season, and looked no better in their season opener versus the Giants. Dallas lost an ugly 28-20 affair to the G-Men.",
+        "3": "Drew Stevens missed his second field goal of the season last game for Washington. Stevens did make two other field goals as well as both of his PATs, but the Commanders offense is not a pretty option for a fairly shaky kicker heading into a brutal Week 3 matchup versus Seattle. The Seahawks are allowing just 8.5 points per contest thus far this season, which is second in the NFL. In addition, starting quarterback Jayden Daniels is unlikely to play for the Commanders after dislocating his elbow.",
+        "4": "Drew Stevens connected on an impressive 57-yard field goal in Washington's 33-31 win over the Seahawks last game. However, Stevens also missed an extra point, and has now missed four kicks through three outings. Stevens has a big leg but could be on thin ice with a few more misses. He should have ample opportunities in Week 4 versus the Colts, though. Indianapolis is allowing 30.3 points per tilt, which is 30th in the league.",
+        "5": "Drew Stevens has made at least two field goals in three-straight games for the Commanders. Stevens connected on two field goals, as well as an extra point, in Washington's 30-13 loss to the Colts in London. In Week 5, Washington will face the first-place New York Giants. New York's defense has been much-improved in 2026, allowing just 19.8 points per tilt, which is eighth in the NFL.",
+        "6": "Drew Stevens missed an extra point last game for Washington. With the contest resulting in a 27-27 tie, Stevens could have been viewed as the goat. However, late-game clock mismanagement by the offense failed to allow Stevens a chance at redemption, as the Commanders could not get off a game-winning field goal attempt as time expired in overtime. Stevens did hit two other field goals as well as another extra point in the contest. His job should still be safe heading into Week 6 versus the 49ers. However, his opportunities could be limited, as San Fran is yielding just 18.6 points per tilt, which is third in the NFL.",
+        "8": "Drew Stevens has made at least two field goals in four of six games this season for Washington. However, he has made just 10 field goals the entire year overall, while missing three extra points. In Week 8, the Commanders face the Eagles. Philadelphia is allowing 22.8 points per contest, which is 17th in the league."
       }
     },
     {
@@ -2899,7 +2899,7 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 119.18,
+        "appliedStatTotal": 118.68,
         "tradeReservedEntries": 0
       }
     },
@@ -4589,7 +4589,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Stafford",
         "lastNewsDate": 1797261523000,
-        "lastVideoDate": 1796350838000,
+        "lastVideoDate": 1797455158000,
         "proTeamId": 14,
         "seasonOutlook": "The reigning NFL MVP, Stafford returns for his 18th NFL season and his fifth with the Rams. The 38-year-old is fresh off an elite season in which he led the NFL in passing yards and touchdowns, which allowed him nine top-10 fantasy weeks (tied for third most at the position). Stafford's third-place finish in fantasy points per game was his first top-10 finish since 2019, and some regression is likely due to a complete lack of rushing (65 or fewer rushing yards in five straight seasons and one rushing touchdown since 2017). Stafford still has receivers Puka Nacua and Davante Adams and a strong offensive line at his disposal, so another big passing season is possible. That's just enough to keep him in the fringe QB1 mix.",
         "universeId": 2
@@ -5003,9 +5003,9 @@
         "fullName": "Josh Jacobs",
         "id": 4047365,
         "injured": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lastName": "Jacobs",
-        "lastNewsDate": 1797225877000,
+        "lastNewsDate": 1797458374000,
         "lastVideoDate": 1797005639000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
@@ -6308,10 +6308,10 @@
         "fullName": "Rashod Bateman",
         "id": 4360939,
         "injured": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "jersey": "7",
         "lastName": "Bateman",
-        "lastNewsDate": 1797285725000,
+        "lastNewsDate": 1797459258000,
         "lastVideoDate": 1790001549000,
         "proTeamId": 33,
         "seasonOutlook": "Bateman is entering his sixth season in Baltimore following an injury-plagued 2025 campaign in which he was limited to a career-low 224 receiving yards in 13 games. After scoring nine touchdowns on only 45 receptions in 2024, Bateman had \"regression\" written all over him entering last season, but it was worse than expected. The 2021 first-round pick saw his target share fall from 15.4% to a career-low 11.4% and his only double-digit fantasy effort came in Week 3. The 26-year-old remains second on Baltimore's depth chart behind Zay Flowers, but even in a new scheme and with a healthy Lamar Jackson under center, he's unlikely to produce his first top-35 fantasy campaign. Bateman isn't the most appealing late-round draft pick."
