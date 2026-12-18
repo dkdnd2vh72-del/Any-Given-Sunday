@@ -245,10 +245,10 @@
       "path": "$.mTeam.teams[0].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 75,
-        "acquisitions": 19,
-        "drops": 18,
+        "acquisitions": 20,
+        "drops": 19,
         "misc": 0,
-        "moveToActive": 27,
+        "moveToActive": 30,
         "moveToIR": 6,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -287,7 +287,7 @@
         "acquisitions": 46,
         "drops": 47,
         "misc": 0,
-        "moveToActive": 106,
+        "moveToActive": 107,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -323,8 +323,8 @@
       "path": "$.mTeam.teams[2].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 1,
-        "acquisitions": 15,
-        "drops": 15,
+        "acquisitions": 16,
+        "drops": 16,
         "misc": 0,
         "moveToActive": 43,
         "moveToIR": 5,
@@ -443,7 +443,7 @@
         "acquisitions": 41,
         "drops": 40,
         "misc": 0,
-        "moveToActive": 79,
+        "moveToActive": 81,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -609,7 +609,7 @@
     {
       "path": "$.mRoster.teams[0].roster",
       "values": {
-        "appliedStatTotal": 137.96,
+        "appliedStatTotal": 150.95999999999998,
         "tradeReservedEntries": 0
       }
     },
@@ -1048,32 +1048,6 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.2,
-        "id": 4887558,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 1,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[0].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
-      "values": {
-        "14": "Emanuel Wilson appears to have captured Seattle's No. 2 RB role ahead of a Week 14 clash against the Giants. With Jadarian Price (knee) and George Holani (knee) out this past Monday in a win over Dallas, Wilson stepped up as Zach Charbonnet's backup and gained 102 yards on 15 touches. It was the third time this season that Wilson has gone over 100 total yards in a game, so there's reason to believe he can continue to succeed if given enough touches. He'll draw another favorable matchup in Week 14, as the Giants rank 15th in the NFL with 17.2 fantasy points per game allowed to running backs.",
-        "3": "Emanuel Wilson will look to build upon a big performance when Seattle faces Washington in Week 3. With Jadarian Price suffering a shoulder injury against Arizona on Sunday, Wilson stepped up and led the Seahawks with 21 rushes for 92 yards. Price's injury isn't considered serious, but it's not certain that he'll be able to return to action in Week 3. Whoever leads Seattle's backfield will be looking to score the first rushing touchdown against the Commanders this season.",
-        "4": "Emanuel Wilson may be moving into a timeshare at running back for Seattle heading into a Week 4 matchup against the Chargers. An early fumble by rookie Jadarian Price was partly responsible for Wilson leading the Seahawks with nine carries in a Week 3 win over Washington, with Price logging just five totes and George Holani three. With that said, Wilson managed a paltry 14 yards on his carries, so he didn't exactly make a loud statement in a bid for more work. The Chargers just gave up 154 rushing yards to Buffalo's James Cook in Week 3, so they could be vulnerable on the ground.",
-        "5": "Emanuel Wilson will look to build upon a big Week 4 performance when Seattle faces San Francisco in Week 5. Wilson led his team's backfield this past Sunday against the Chargers, posting a 21-81-1 line on the ground. Equally promising was his 3-39-1 line as a pass catcher after he logged zero receptions over the first three weeks of the campaign. With Jadarian Price (chest) on IR, Wilson figures to continue to work as Seattle's No. 1 RB, though the eventual return of Zach Charbonnet (knee) could shake up the backfield. Charbonnet isn't expected to be ready for Week 5, however, so Wilson will likely get plenty of work against the 49ers, who are middle-of-the-pack so far in giving up 17.4 fantasy points per game to running backs.",
-        "6": "Emanuel Wilson will look to get into the end zone for a third straight game when the Seahawks travel to Denver in Week 6. Wilson has emerged as Seattle's clear top RB over the past two weeks, registering 41 carries for 142 yards and two touchdowns on the ground along with five catches for 50 yards and another score through the air in that span. He figures to continue working as the team's No. 1 RB at least until one or both of Zach Charbonnet (knee) or Jadarian Price (chest) is able to return, but that won't happen in Week 6. The Broncos have been vulnerable against the run this season, surrendering 4.51 yards per carry to running backs (eighth-worst in the league).",
-        "7": "Emanuel Wilson and the Seahawks play host to the Chiefs for a Week 7 clash on Sunday Night Football. He had 14 carries for 52 yards and failed to catch his only target during Seattle's 17-14 overtime loss in Week 6. It was an underwhelming performance for Wilson, who had scored three touchdowns over his previous two outings. With Zach Charbonnet (knee) practicing and likely to make his 2026 season debut in Week 7, it's probably best to avoid the Seahawks backfield versus Kansas City's defense that's tied for ninth in fantasy points allowed per game (19.0) to RBs.",
-        "8": "Emanuel Wilson's role for Week 8 against the Bears could depend on whether Zach Charbonnet (knee) and/or Jadarian Price (chest) is ready to rejoin Seattle's backfield. As the Seahawks' lead RB in Week 7 against Kansas City, Wilson racked up 100 yards and a touchdown on a hearty 24 carries and added one catch for 15 yards. It was the third time over his past four contests that Wilson logged 20 or more totes, but should Charbonnet and/or Price be ready to return to the fold, Wilson will likely handle a reduced workload. Either way, he could find room to run against a Chicago defense that ranks 25th in the league with 4.33 yards per carry allowed to running backs."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[0].roster.entries[15].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 19.700000000000003,
         "id": 4428718,
         "keeperValue": 0,
@@ -1086,7 +1060,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[0].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[0].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Tre Tucker caught at least four passes for the seventh time in the last eight games during the Raiders' Week 9 loss to the 49ers, hauling in four of eight targets for 55 yards. The fourth-year wide receiver has been a boom-or-bust option throughout his career, and 2026 is no exception. In his three best performances, he's amassed a 15-319-4 line on 26 targets, but he hasn't reached 60 receiving yards or found the end zone in any of his other six contests. Tucker isn't likely to deliver a ceiling game in Week 10 against a Seahawks secondary that ranks first in the league in fantasy points per game allowed to WRs.",
         "11": "Tre Tucker didn't show much chemistry with Fernando Mendoza in the rookie quarterback's first NFL start, catching just one of two targets for nine yards in the Raiders' Week 10 loss to the Seahawks. He remains the team's top wide receiver, and with Brock Bowers now dealing with an ankle injury, there could be less competition for targets in the short term. Tucker produced a 34-538-4 line on 58 targets through the first nine games of the year, mainly with Kirk Cousins under center. He'll try to establish that kind of rapport with Mendoza in Week 11 against a Broncos secondary that ranks sixth in fantasy points per game allowed to WRs.",
@@ -1104,9 +1078,23 @@
       }
     },
     {
+      "path": "$.mRoster.teams[0].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 22.700000000000003,
+        "id": 4601080,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 1,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 102.80000000000001,
+        "appliedStatTotal": 130.98000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -1292,7 +1280,7 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.0,
+        "appliedStatTotal": 22.3,
         "id": 4612826,
         "keeperValue": 4,
         "keeperValueFuture": 0,
@@ -1495,14 +1483,14 @@
     {
       "path": "$.mRoster.teams[2].roster",
       "values": {
-        "appliedStatTotal": 161.45999999999998,
+        "appliedStatTotal": 177.26,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[2].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.0,
+        "appliedStatTotal": 41.800000000000004,
         "id": 3117251,
         "keeperValue": 1,
         "keeperValueFuture": 1,
@@ -1873,20 +1861,6 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 25.84,
-        "id": 3046779,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 4,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[2].roster.entries[12].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 12.200000000000001,
         "id": 17372,
         "keeperValue": 15,
@@ -1899,7 +1873,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[2].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[2].roster.entries[11].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Chris Boswell and the Steelers are on the road for a Week 10 AFC North showdown against the Bengals. In Week 8, he went 2-for-3 on field goal attempts and connected on all three of his PATs to help Pittsburgh win its fourth straight game. Boswell misfired on a 57-yarder to end their first offensive possession, as the 35-year-old is now 4-for-7 on kicks from 50-plus yards out in 2026. However, he's had three or more FGAs in three consecutive outings, a trend that is likely to continue versus a Cincinnati team scoring the second-most points per game (30.0).",
         "11": "In Week 11, Chris Boswell and the Steelers are back on the road to face the 2-7 Eagles. He connected on his only field goal attempt and lone PAT during Pittsburgh's 38-18 loss in Week 10. The Steelers offense struggled mightily to gain any traction until the game was well out of reach, leaving Boswell on the sidelines while his team opted to go for two on their final touchdown. He'll look to get more involved against a Philadelphia defense giving up 24.6 points per game this season.",
@@ -1917,7 +1891,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry",
+      "path": "$.mRoster.teams[2].roster.entries[12].playerPoolEntry",
       "values": {
         "appliedStatTotal": 4.0,
         "id": -16020,
@@ -1931,7 +1905,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry",
+      "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry",
       "values": {
         "appliedStatTotal": 29.36,
         "id": 3912547,
@@ -1945,7 +1919,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Sam Darnold is slated to miss Seattle's Week 10 matchup against Las Vegas due to a quadriceps injury. Drew Lock is dealing with an oblique issue but is expected to be able to start at quarterback for a second straight week.",
         "12": "Sam Darnold (quad/ribs) is expected to return as Seattle's starting QB for the team's Week 12 matchup against San Francisco. Darnold missed the Seahawks' past two games due to the pair of injuries, but he's line to return following the club's Week 11 bye. If that does indeed happen, Drew Lock is likely to return to the backup role despite playing well during Darnold's absence. Whoever ultimately starts will face a 49ers defense that has given up an 89.1 QB rating this season to rank 15th in the NFL in that category.",
@@ -1960,6 +1934,20 @@
         "7": "Sam Darnold and the Seahawks host the Chiefs for Sunday Night Football in Week 7. He completed 27 of 51 pass attempts for 278 yards with no TDs and two INTs while rushing twice for 19 yards. Darnold has now thrown four interceptions over his last two outings while taking five sacks in each, giving him seven INTs in five games this season. It could be another rough night for Darnold in Week 7 against Kansas City's third-ranked defense in fantasy points allowed per game (16.3) to QBs.",
         "8": "Sam Darnold has thrown at least one pickoff in five straight games heading into Seattle's matchup against Chicago in Week 8. Darnold's eight total pickoffs are tied for most in the league despite the fact that he played only five snaps Week 1 and missed Week 2 altogether. The veteran quarterback hasn't recently been offsetting the interceptions with scores -- over his past three games, he's tossed just two total touchdowns. The Bears have given up 11 passing TDs this season, tied for eighth-most in the league, and have picked off just four passes, so perhaps Darnold can begin a turnaround.",
         "9": "Sam Darnold has struggled to avoid turnovers this season heading into Seattle's Week 9 matchup versus Arizona. Darnold tossed a pickoff against Chicago in Week 8, giving him at least one interception in each of the six games he's completed so far in 2026. Darnold did throw two touchdowns in the loss, but he also completed just half of his 34 pass attempts. He has an opportunity to get right against the Cardinals, who are allowing a 110.4 QB rating on the season, second-worst in the NFL."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 5.0,
+        "id": -16034,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 4,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
       }
     },
     {
@@ -2892,7 +2880,7 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 125.44,
+        "appliedStatTotal": 141.26,
         "tradeReservedEntries": 0
       }
     },
@@ -3103,7 +3091,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.240000000000002,
+        "appliedStatTotal": 42.06,
         "id": 4361741,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3402,7 +3390,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.600000000000001,
+        "appliedStatTotal": 21.5,
         "id": 4685382,
         "keeperValue": 3,
         "keeperValueFuture": 2,
@@ -3839,7 +3827,7 @@
     {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 123.14,
+        "appliedStatTotal": 138.94,
         "tradeReservedEntries": 0
       }
     },
@@ -4123,7 +4111,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.5,
+        "appliedStatTotal": 28.3,
         "id": 3040151,
         "keeperValue": 0,
         "keeperValueFuture": 9,
@@ -4394,7 +4382,7 @@
     {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 97.84,
+        "appliedStatTotal": 111.03999999999999,
         "tradeReservedEntries": 0
       }
     },
@@ -4526,7 +4514,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[5].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.7,
+        "appliedStatTotal": 18.400000000000002,
         "id": 16737,
         "keeperValue": 5,
         "keeperValueFuture": 9,
@@ -4641,7 +4629,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.5,
+        "appliedStatTotal": 20.0,
         "id": -16025,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4840,7 +4828,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 118.88,
+        "appliedStatTotal": 128.38,
         "tradeReservedEntries": 0
       }
     },
@@ -5035,7 +5023,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.2,
+        "appliedStatTotal": 23.7,
         "id": 3126486,
         "keeperValue": 8,
         "keeperValueFuture": 13,
