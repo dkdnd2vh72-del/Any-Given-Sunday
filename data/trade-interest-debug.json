@@ -609,7 +609,7 @@
     {
       "path": "$.mRoster.teams[0].roster",
       "values": {
-        "appliedStatTotal": 173.57999999999998,
+        "appliedStatTotal": 207.20000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -630,13 +630,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 2.3,
         "id": 4241389,
         "keeperValue": 1,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -644,13 +644,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.5,
+        "appliedStatTotal": 5.3,
         "id": 4430737,
         "keeperValue": 3,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -708,7 +708,7 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.8,
+        "appliedStatTotal": 29.5,
         "id": 4360248,
         "keeperValue": 13,
         "keeperValueFuture": 6,
@@ -854,13 +854,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 17.16,
+        "appliedStatTotal": 18.12,
         "id": 4426338,
         "keeperValue": 8,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -922,9 +922,9 @@
         "id": 4372016,
         "keeperValue": 8,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -969,7 +969,7 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 22.5,
+        "appliedStatTotal": 23.5,
         "id": -16033,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -983,13 +983,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.6,
+        "appliedStatTotal": 22.8,
         "id": 3124679,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1015,7 +1015,7 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 27.28,
+        "appliedStatTotal": 42.900000000000006,
         "id": 4429084,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1039,7 +1039,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Richardson Sr.",
         "lastNewsDate": 1797197615000,
-        "lastVideoDate": 1797213849000,
+        "lastVideoDate": 1797799053000,
         "proTeamId": 11,
         "seasonOutlook": "Richardson enters his fourth NFL season as a backup to Daniel Jones. Last season, Richardson played just 14 snaps off the bench and missed most of the season with an eye injury. If ever called on to start, Richardson will be an interesting fantasy wild card. On one hand, the 2023 fourth-overall pick has a ton of upside; he ranked no lower than sixth among QBs in carries, rushing yards and rush TDs in 2024 despite only playing 10 full games, while also pacing the position in average depth of throw and yards per completion. That led to four 20-plus fantasy point games. On the other hand, Richardson's poor passing may lead to many duds. He had fewer than 15 fantasy points in his other six outings, threw 12 INTs on the season (fourth most) and his 48% completion percentage ranked last. In total, he averaged 15.8 fantasy PPG in the 10 games, which would've ranked 15th over the full season. Richardson's elite rushing ability and aggressive passing style are the only reason to keep him stashed in deep dynasty leagues.",
         "universeId": 1
@@ -1052,9 +1052,9 @@
         "id": 4428718,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1080,7 +1080,7 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 25.200000000000003,
+        "appliedStatTotal": 34.900000000000006,
         "id": 4601080,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1094,7 +1094,7 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 193.32,
+        "appliedStatTotal": 244.68,
         "tradeReservedEntries": 0
       }
     },
@@ -1179,7 +1179,7 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.7,
+        "appliedStatTotal": 41.4,
         "id": 5083076,
         "keeperValue": 0,
         "keeperValueFuture": 7,
@@ -1193,13 +1193,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 1.1800000000000002,
         "id": 2577417,
         "keeperValue": 14,
         "keeperValueFuture": 9,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1221,13 +1221,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 10.9,
+        "appliedStatTotal": 17.700000000000003,
         "id": 4702555,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1350,13 +1350,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 2.6,
         "id": 4361579,
         "keeperValue": 11,
         "keeperValueFuture": 10,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1364,7 +1364,7 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 41.42,
+        "appliedStatTotal": 58.68,
         "id": 4685720,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1396,13 +1396,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.0,
+        "appliedStatTotal": 13.0,
         "id": -16007,
         "keeperValue": 12,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1410,13 +1410,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.3,
+        "appliedStatTotal": 11.3,
         "id": 4685247,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1461,13 +1461,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 1.2,
         "id": 4699354,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1483,7 +1483,7 @@
     {
       "path": "$.mRoster.teams[2].roster",
       "values": {
-        "appliedStatTotal": 198.8,
+        "appliedStatTotal": 265.29999999999995,
         "tradeReservedEntries": 0
       }
     },
@@ -1522,7 +1522,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 9.9,
+        "appliedStatTotal": 22.0,
         "id": 3043078,
         "keeperValue": 2,
         "keeperValueFuture": 2,
@@ -1558,9 +1558,9 @@
         "id": 4426354,
         "keeperValue": 5,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1586,7 +1586,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.100000000000001,
+        "appliedStatTotal": 24.4,
         "id": 4431459,
         "keeperValue": 7,
         "keeperValueFuture": 4,
@@ -1642,7 +1642,7 @@
         "injuryStatus": "ACTIVE",
         "lastName": "Moore",
         "lastNewsDate": 1797745059000,
-        "lastVideoDate": 1795392604000,
+        "lastVideoDate": 1797794693000,
         "proTeamId": 2,
         "seasonOutlook": "Moore was traded to Buffalo after spending his first eight NFL seasons with Carolina and Chicago. A featured target throughout most of his career, Moore was reduced to a 16% target share in 2025 -- his lowest since his rookie year in 2018. The result was a 35th-place finish in fantasy points, which ended a streak of six consecutive top 25s. Moore now heads to Buffalo with Khalil Shakir as his only roadblock to emerging as Josh Allen's No. 1 target in Buffalo's high-scoring offense. Still in his prime at age 29, Moore has the look of a fantasy WR3 with upside for more.",
         "universeId": 1
@@ -1669,7 +1669,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[5].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 16.92,
+        "appliedStatTotal": 28.44,
         "id": 4426348,
         "keeperValue": 0,
         "keeperValueFuture": 7,
@@ -1733,7 +1733,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 29.3,
+        "appliedStatTotal": 42.6,
         "id": 3916148,
         "keeperValue": 0,
         "keeperValueFuture": 9,
@@ -1784,7 +1784,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.0,
+        "appliedStatTotal": 33.8,
         "id": 4701936,
         "keeperValue": 0,
         "keeperValueFuture": 10,
@@ -1829,7 +1829,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.8,
+        "appliedStatTotal": 21.200000000000003,
         "id": 2976212,
         "keeperValue": 0,
         "keeperValueFuture": 13,
@@ -1861,13 +1861,13 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 4.0,
+        "appliedStatTotal": 17.0,
         "id": -16020,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1907,7 +1907,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.0,
+        "appliedStatTotal": 11.5,
         "id": -16034,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1921,7 +1921,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.300000000000001,
+        "appliedStatTotal": 9.3,
         "id": 4869461,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1952,7 +1952,7 @@
     {
       "path": "$.mRoster.teams[3].roster",
       "values": {
-        "appliedStatTotal": 142.12,
+        "appliedStatTotal": 188.92000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -1963,9 +1963,9 @@
         "id": 4432665,
         "keeperValue": 2,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1991,13 +1991,13 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.600000000000001,
+        "appliedStatTotal": 12.600000000000001,
         "id": 4427366,
         "keeperValue": 5,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 5,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2023,7 +2023,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.9,
+        "appliedStatTotal": 13.0,
         "id": 4567750,
         "keeperValue": 7,
         "keeperValueFuture": 4,
@@ -2055,7 +2055,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.400000000000002,
+        "appliedStatTotal": 29.200000000000003,
         "id": 4239993,
         "keeperValue": 3,
         "keeperValueFuture": 5,
@@ -2087,7 +2087,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.899999999999999,
+        "appliedStatTotal": 24.799999999999997,
         "id": 4047650,
         "keeperValue": 4,
         "keeperValueFuture": 8,
@@ -2133,7 +2133,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.5,
+        "appliedStatTotal": 14.5,
         "id": -16023,
         "keeperValue": 0,
         "keeperValueFuture": 14,
@@ -2159,7 +2159,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 23.7,
+        "appliedStatTotal": 33.1,
         "id": 4242335,
         "keeperValue": 2,
         "keeperValueFuture": 1,
@@ -2222,7 +2222,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.0,
+        "appliedStatTotal": 29.200000000000003,
         "id": 4429615,
         "keeperValue": 6,
         "keeperValueFuture": 5,
@@ -2264,7 +2264,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.6,
+        "appliedStatTotal": 15.8,
         "id": 4575131,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2292,7 +2292,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.0,
+        "appliedStatTotal": 32.2,
         "id": 4243331,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2354,7 +2354,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.300000000000001,
+        "appliedStatTotal": 23.700000000000003,
         "id": 4430871,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2377,7 +2377,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.700000000000001,
+        "appliedStatTotal": 10.700000000000001,
         "id": 5081335,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2407,7 +2407,7 @@
     {
       "path": "$.mRoster.teams[4].roster",
       "values": {
-        "appliedStatTotal": 183.79999999999995,
+        "appliedStatTotal": 222.95999999999998,
         "tradeReservedEntries": 0
       }
     },
@@ -2450,9 +2450,9 @@
         "id": 4870808,
         "keeperValue": 0,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2474,13 +2474,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.5,
+        "appliedStatTotal": 13.5,
         "id": 4890973,
         "keeperValue": 2,
         "keeperValueFuture": 3,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2508,9 +2508,9 @@
         "id": 4569618,
         "keeperValue": 0,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2596,7 +2596,7 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 40.4,
+        "appliedStatTotal": 65.5,
         "id": 4241416,
         "keeperValue": 0,
         "keeperValueFuture": 10,
@@ -2628,7 +2628,7 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 23.1,
+        "appliedStatTotal": 28.1,
         "id": 4361050,
         "keeperValue": 0,
         "keeperValueFuture": 11,
@@ -2679,13 +2679,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.5,
+        "appliedStatTotal": 10.5,
         "id": -16014,
         "keeperValue": 0,
         "keeperValueFuture": 12,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2756,7 +2756,7 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.1,
+        "appliedStatTotal": 22.16,
         "id": 4432577,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2792,9 +2792,9 @@
         "id": 3128429,
         "keeperValue": 5,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2834,7 +2834,7 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.2,
+        "appliedStatTotal": 5.800000000000001,
         "id": 4832800,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2865,13 +2865,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 1.0,
+        "appliedStatTotal": 10.0,
         "id": -16013,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2879,14 +2879,14 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 164.76000000000002,
+        "appliedStatTotal": 208.66000000000003,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[5].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.5,
+        "appliedStatTotal": 25.9,
         "id": 4430807,
         "keeperValue": 1,
         "keeperValueFuture": 1,
@@ -2918,7 +2918,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.3,
+        "appliedStatTotal": 24.0,
         "id": 4258173,
         "keeperValue": 2,
         "keeperValueFuture": 3,
@@ -2982,7 +2982,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.100000000000001,
+        "appliedStatTotal": 27.8,
         "id": 4882093,
         "keeperValue": 0,
         "keeperValueFuture": 5,
@@ -3012,7 +3012,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.900000000000002,
+        "appliedStatTotal": 34.400000000000006,
         "id": 4248528,
         "keeperValue": 0,
         "keeperValueFuture": 6,
@@ -3026,13 +3026,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[5].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.100000000000001,
+        "appliedStatTotal": 18.700000000000003,
         "id": 4429096,
         "keeperValue": 0,
         "keeperValueFuture": 10,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3122,7 +3122,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 34.84,
+        "appliedStatTotal": 40.3,
         "id": 4688380,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3198,7 +3198,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.9,
+        "appliedStatTotal": 8.9,
         "id": 4571557,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3230,7 +3230,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.5,
+        "appliedStatTotal": 24.0,
         "id": -16030,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3260,13 +3260,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 17.9,
+        "appliedStatTotal": 22.5,
         "id": 4600981,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3308,7 +3308,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 22.0,
+        "appliedStatTotal": 15.0,
         "id": -16027,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3322,7 +3322,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 30.900000000000002,
+        "appliedStatTotal": 48.2,
         "id": 4372780,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3354,7 +3354,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 16.0,
+        "appliedStatTotal": 30.5,
         "id": 3929645,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3386,14 +3386,14 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 104.58000000000001,
+        "appliedStatTotal": 192.18,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[6].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 19.7,
+        "appliedStatTotal": 42.1,
         "id": 4362628,
         "keeperValue": 1,
         "keeperValueFuture": 1,
@@ -3439,7 +3439,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 13.600000000000001,
+        "appliedStatTotal": 35.0,
         "id": 4595348,
         "keeperValue": 0,
         "keeperValueFuture": 3,
@@ -3504,7 +3504,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.4,
+        "appliedStatTotal": 21.8,
         "id": 4695883,
         "keeperValue": 0,
         "keeperValueFuture": 11,
@@ -3585,7 +3585,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 2.0,
+        "appliedStatTotal": 12.4,
         "id": 3150744,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3648,7 +3648,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 33.980000000000004,
+        "appliedStatTotal": 56.58,
         "id": 4036378,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3694,13 +3694,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 2.9000000000000004,
         "id": 4373626,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3740,7 +3740,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.4,
+        "appliedStatTotal": 16.0,
         "id": 4869645,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3785,13 +3785,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.100000000000001,
+        "appliedStatTotal": 19.6,
         "id": 4568490,
         "keeperValue": 7,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3844,7 +3844,7 @@
     {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 193.28000000000003,
+        "appliedStatTotal": 225.38000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -3915,7 +3915,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[2].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 16.799999999999997,
+        "appliedStatTotal": 29.299999999999997,
         "id": 4239996,
         "keeperValue": 12,
         "keeperValueFuture": 3,
@@ -4025,7 +4025,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[5].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 8.3,
         "id": 4432620,
         "keeperValue": 0,
         "keeperValueFuture": 6,
@@ -4096,7 +4096,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 30.700000000000003,
+        "appliedStatTotal": 47.0,
         "id": 4361370,
         "keeperValue": 9,
         "keeperValueFuture": 8,
@@ -4192,7 +4192,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 10.5,
+        "appliedStatTotal": 13.1,
         "id": 4429059,
         "keeperValue": 0,
         "keeperValueFuture": 11,
@@ -4247,9 +4247,9 @@
         "id": 3953687,
         "keeperValue": 12,
         "keeperValueFuture": 12,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4325,13 +4325,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 9.7,
+        "appliedStatTotal": 15.7,
         "id": 4710855,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4355,7 +4355,7 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.0,
+        "appliedStatTotal": 13.0,
         "id": -16005,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4399,7 +4399,7 @@
     {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 121.44000000000001,
+        "appliedStatTotal": 146.52,
         "tradeReservedEntries": 0
       }
     },
@@ -4420,7 +4420,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 26.5,
+        "appliedStatTotal": 32.1,
         "id": 4362238,
         "keeperValue": 3,
         "keeperValueFuture": 2,
@@ -4470,9 +4470,9 @@
         "id": 16800,
         "keeperValue": 5,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4480,7 +4480,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 9.6,
+        "appliedStatTotal": 14.3,
         "id": 4569987,
         "keeperValue": 10,
         "keeperValueFuture": 6,
@@ -4563,13 +4563,13 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.039999999999999,
+        "appliedStatTotal": 6.719999999999999,
         "id": 12483,
         "keeperValue": 0,
         "keeperValueFuture": 14,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4660,7 +4660,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 16.9,
+        "appliedStatTotal": 22.5,
         "id": 4870653,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4674,7 +4674,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.7,
+        "appliedStatTotal": 20.200000000000003,
         "id": 4686361,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4706,7 +4706,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 13.0,
+        "appliedStatTotal": 23.1,
         "id": 4361411,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4738,7 +4738,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 0.0,
+        "appliedStatTotal": 1.5,
         "id": 4682648,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4816,7 +4816,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 1.8,
+        "appliedStatTotal": 13.4,
         "id": 4567156,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -4845,7 +4845,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 186.38,
+        "appliedStatTotal": 224.26,
         "tradeReservedEntries": 0
       }
     },
@@ -4856,9 +4856,9 @@
         "id": 4361307,
         "keeperValue": 2,
         "keeperValueFuture": 2,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 14,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4948,7 +4948,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 21.48,
+        "appliedStatTotal": 30.86,
         "id": 3915511,
         "keeperValue": 0,
         "keeperValueFuture": 7,
@@ -4980,7 +4980,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 22.0,
+        "appliedStatTotal": 35.6,
         "id": 4047365,
         "keeperValue": 2,
         "keeperValueFuture": 9,
@@ -5001,10 +5001,10 @@
         "fullName": "Josh Jacobs",
         "id": 4047365,
         "injured": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "lastName": "Jacobs",
         "lastNewsDate": 1797628758000,
-        "lastVideoDate": 1797005639000,
+        "lastVideoDate": 1797799665000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
         "universeId": 2
@@ -5072,7 +5072,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 15.0,
+        "appliedStatTotal": 21.9,
         "id": 2971573,
         "keeperValue": 0,
         "keeperValueFuture": 14,
@@ -5189,7 +5189,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 44.2,
+        "appliedStatTotal": 52.2,
         "id": 4685472,
         "keeperValue": 6,
         "keeperValueFuture": 3,
@@ -5296,7 +5296,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.7,
+        "appliedStatTotal": 15.899999999999999,
         "id": 4568024,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -5315,11 +5315,12 @@
         "id": 4429202,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798012800000
       }
     },
     {
@@ -5370,9 +5371,9 @@
         "id": 16800,
         "keeperValue": 5,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 13,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5418,11 +5419,12 @@
         "id": 4383440,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798012800000
       }
     },
     {
@@ -5603,9 +5605,9 @@
         "id": 4685247,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5694,11 +5696,12 @@
         "id": 4426553,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798012800000
       }
     },
     {
@@ -5827,10 +5830,10 @@
         "fullName": "LeQuint Allen Jr.",
         "id": 4911851,
         "injured": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "jersey": "5",
         "lastName": "Allen Jr.",
-        "lastNewsDate": 1797393338000,
+        "lastNewsDate": 1797798498000,
         "proTeamId": 30,
         "seasonOutlook": "A 2025 seventh-round pick, Allen is set to compete with fellow second-year back Bhayshul Tuten and newcomer Chris Rodriguez Jr. for work in the Jacksonville backfield. As a rookie, Allen played 22% of the Jaguars' offensive snaps (82% of which were pass plays), but was limited to just 33 touches and failed to find the end zone or reach 4.0 fantasy points in a single game. It's likely that Tuten will operate as the Jaguars' primary back, with Rodriguez busy on early downs and short-yardage situations, and Allen used as a passing-down specialist, same as in 2025. That said, none of the three are established as lead backs, so there's an opportunity for Allen to force his way into a larger role. The 22-year-old is worth no more than a late-round flier."
       }
@@ -5843,9 +5846,9 @@
         "id": 4373626,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5976,11 +5979,12 @@
         "id": 4360797,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798012800000
       }
     },
     {
@@ -5991,9 +5995,9 @@
         "id": 3953687,
         "keeperValue": 12,
         "keeperValueFuture": 12,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -6139,11 +6143,12 @@
         "id": 4362748,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798012800000
       }
     },
     {
