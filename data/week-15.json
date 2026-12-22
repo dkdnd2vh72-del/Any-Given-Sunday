@@ -1,0 +1,1266 @@
+{
+  "week": 15,
+  "final": true,
+  "matchups": [
+    {
+      "home": {
+        "teamId": 7,
+        "teamName": "Gett'n Saucy",
+        "score": 124.3,
+        "projection": 124.3
+      },
+      "away": {
+        "teamId": 4,
+        "teamName": "Champagne Step-Papi",
+        "score": 120.14,
+        "projection": 120.14
+      }
+    },
+    {
+      "home": {
+        "teamId": 3,
+        "teamName": "Burden Of Victory IIIx",
+        "score": 127.3,
+        "projection": 127.3
+      },
+      "away": {
+        "teamId": 1,
+        "teamName": "Big Blue",
+        "score": 86.1,
+        "projection": 86.1
+      }
+    },
+    {
+      "home": {
+        "teamId": 13,
+        "teamName": "Pollard Express",
+        "score": 121.8,
+        "projection": 121.8
+      },
+      "away": {
+        "teamId": 12,
+        "teamName": "Injured Reserve",
+        "score": 137.14,
+        "projection": 137.14
+      }
+    },
+    {
+      "home": {
+        "teamId": 11,
+        "teamName": "More Wins Than PSI",
+        "score": 125.6,
+        "projection": 125.6
+      },
+      "away": {
+        "teamId": 5,
+        "teamName": "The Bowers Rangers",
+        "score": 113.56,
+        "projection": 113.56
+      }
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Big Blue",
+      "record": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4374302",
+          "name": "Amon-Ra St. Brown",
+          "slot": "WR",
+          "actual": 6.4,
+          "projection": 17.55
+        },
+        {
+          "id": "4241389",
+          "name": "CeeDee Lamb",
+          "slot": "WR",
+          "actual": 4.1,
+          "projection": 20.52
+        },
+        {
+          "id": "4430737",
+          "name": "Kyren Williams",
+          "slot": "RB",
+          "actual": 13.9,
+          "projection": 14.34
+        },
+        {
+          "id": "4685702",
+          "name": "Quinshon Judkins",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4360248",
+          "name": "Kyle Pitts Sr.",
+          "slot": "Bench",
+          "actual": 20.7,
+          "projection": 9.45
+        },
+        {
+          "id": "15847",
+          "name": "Travis Kelce",
+          "slot": "TE",
+          "actual": 13.7,
+          "projection": 13.61
+        },
+        {
+          "id": "3916433",
+          "name": "Jakobi Meyers",
+          "slot": "FLEX",
+          "actual": 0.0,
+          "projection": 9.28
+        },
+        {
+          "id": "4371733",
+          "name": "Kenny Gainwell",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4426338",
+          "name": "Bo Nix",
+          "slot": "Bench",
+          "actual": 21.04,
+          "projection": 18.91
+        },
+        {
+          "id": "4429205",
+          "name": "Jordan Addison",
+          "slot": "Bench",
+          "actual": 23.6,
+          "projection": 9.13
+        },
+        {
+          "id": "4372016",
+          "name": "Jaylen Waddle",
+          "slot": "Bench",
+          "actual": 10.4,
+          "projection": 9.24
+        },
+        {
+          "id": "-16033",
+          "name": "Ravens D/ST",
+          "slot": "D/ST",
+          "actual": 11.0,
+          "projection": 5.61
+        },
+        {
+          "id": "3124679",
+          "name": "Jason Sanders",
+          "slot": "K",
+          "actual": 8.4,
+          "projection": 13.76
+        },
+        {
+          "id": "4429084",
+          "name": "Anthony Richardson Sr.",
+          "slot": "QB",
+          "actual": 16.4,
+          "projection": 19.91
+        },
+        {
+          "id": "4428718",
+          "name": "Tre Tucker",
+          "slot": "Bench",
+          "actual": 9.5,
+          "projection": 7.31
+        },
+        {
+          "id": "4601080",
+          "name": "Raheim Sanders",
+          "slot": "RB",
+          "actual": 12.2,
+          "projection": 12.39
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Burden Of Victory IIIx",
+      "record": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4379399",
+          "name": "James Cook III",
+          "slot": "RB",
+          "actual": 11.5,
+          "projection": 17.85
+        },
+        {
+          "id": "4685278",
+          "name": "Luther Burden III",
+          "slot": "WR",
+          "actual": 21.2,
+          "projection": 12.36
+        },
+        {
+          "id": "4426388",
+          "name": "Jameson Williams",
+          "slot": "Bench",
+          "actual": 13.8,
+          "projection": 12.23
+        },
+        {
+          "id": "5083076",
+          "name": "Harold Fannin Jr.",
+          "slot": "TE",
+          "actual": 21.9,
+          "projection": 14.28
+        },
+        {
+          "id": "2577417",
+          "name": "Dak Prescott",
+          "slot": "Bench",
+          "actual": 28.04,
+          "projection": 16.56
+        },
+        {
+          "id": "-16016",
+          "name": "Vikings D/ST",
+          "slot": "Bench",
+          "actual": 3.0,
+          "projection": 5.18
+        },
+        {
+          "id": "4702555",
+          "name": "Jonah Coleman",
+          "slot": "RB",
+          "actual": 18.2,
+          "projection": 18.25
+        },
+        {
+          "id": "3917232",
+          "name": "Tyler Bass",
+          "slot": "K",
+          "actual": 9.2,
+          "projection": 9.77
+        },
+        {
+          "id": "4612826",
+          "name": "Ladd McConkey",
+          "slot": "Bench",
+          "actual": 4.3,
+          "projection": 12.79
+        },
+        {
+          "id": "4426502",
+          "name": "Drake London",
+          "slot": "WR",
+          "actual": 0.0,
+          "projection": 14.98
+        },
+        {
+          "id": "4361579",
+          "name": "Javonte Williams",
+          "slot": "FLEX",
+          "actual": 9.8,
+          "projection": 15.51
+        },
+        {
+          "id": "4685720",
+          "name": "Bryce Young",
+          "slot": "QB",
+          "actual": 30.5,
+          "projection": 16.99
+        },
+        {
+          "id": "-16007",
+          "name": "Broncos D/ST",
+          "slot": "D/ST",
+          "actual": 5.0,
+          "projection": 7.89
+        },
+        {
+          "id": "4685247",
+          "name": "Braelon Allen",
+          "slot": "Bench",
+          "actual": 20.6,
+          "projection": 11.01
+        },
+        {
+          "id": "4699354",
+          "name": "Harrison Wallace III",
+          "slot": "Bench",
+          "actual": 19.4,
+          "projection": 9.28
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Champagne Step-Papi",
+      "record": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "3117251",
+          "name": "Christian McCaffrey",
+          "slot": "RB",
+          "actual": 28.2,
+          "projection": 21.43
+        },
+        {
+          "id": "3043078",
+          "name": "Derrick Henry",
+          "slot": "FLEX",
+          "actual": 13.4,
+          "projection": 13.39
+        },
+        {
+          "id": "4426354",
+          "name": "George Pickens",
+          "slot": "Bench",
+          "actual": 14.0,
+          "projection": 14.09
+        },
+        {
+          "id": "4431459",
+          "name": "Tyler Warren",
+          "slot": "TE",
+          "actual": 16.5,
+          "projection": 12.22
+        },
+        {
+          "id": "3915416",
+          "name": "DJ Moore",
+          "slot": "Bench",
+          "actual": 29.3,
+          "projection": 13.0
+        },
+        {
+          "id": "4426348",
+          "name": "Jayden Daniels",
+          "slot": "Bench",
+          "actual": 13.78,
+          "projection": 18.89
+        },
+        {
+          "id": "4871023",
+          "name": "Carnell Tate",
+          "slot": "WR",
+          "actual": 5.1,
+          "projection": 16.84
+        },
+        {
+          "id": "3916148",
+          "name": "Tony Pollard",
+          "slot": "RB",
+          "actual": 17.8,
+          "projection": 19.95
+        },
+        {
+          "id": "4701936",
+          "name": "Matthew Golden",
+          "slot": "WR",
+          "actual": 8.4,
+          "projection": 18.02
+        },
+        {
+          "id": "4431611",
+          "name": "Caleb Williams",
+          "slot": "Bench",
+          "actual": 32.54,
+          "projection": 16.8
+        },
+        {
+          "id": "2976212",
+          "name": "Stefon Diggs",
+          "slot": "Bench",
+          "actual": 12.4,
+          "projection": 11.18
+        },
+        {
+          "id": "-16020",
+          "name": "Jets D/ST",
+          "slot": "D/ST",
+          "actual": 10.0,
+          "projection": 7.98
+        },
+        {
+          "id": "3912547",
+          "name": "Sam Darnold",
+          "slot": "QB",
+          "actual": 16.74,
+          "projection": 15.12
+        },
+        {
+          "id": "-16034",
+          "name": "Texans D/ST",
+          "slot": "Bench",
+          "actual": 6.5,
+          "projection": 6.47
+        },
+        {
+          "id": "4869461",
+          "name": "Trey Smack",
+          "slot": "K",
+          "actual": 4.0,
+          "projection": 9.81
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "The Bowers Rangers",
+      "record": {
+        "wins": 3,
+        "losses": 11,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4432665",
+          "name": "Brock Bowers",
+          "slot": "TE",
+          "actual": 24.5,
+          "projection": 15.82
+        },
+        {
+          "id": "4427366",
+          "name": "Breece Hall",
+          "slot": "Bench",
+          "actual": 5.9,
+          "projection": 13.81
+        },
+        {
+          "id": "4567750",
+          "name": "Emeka Egbuka",
+          "slot": "Bench",
+          "actual": 4.1,
+          "projection": 11.86
+        },
+        {
+          "id": "4239993",
+          "name": "Tee Higgins",
+          "slot": "WR",
+          "actual": 21.6,
+          "projection": 15.02
+        },
+        {
+          "id": "4047650",
+          "name": "DK Metcalf",
+          "slot": "Bench",
+          "actual": 12.7,
+          "projection": 11.47
+        },
+        {
+          "id": "3139477",
+          "name": "Patrick Mahomes",
+          "slot": "QB",
+          "actual": 6.46,
+          "projection": 18.19
+        },
+        {
+          "id": "-16023",
+          "name": "Steelers D/ST",
+          "slot": "D/ST",
+          "actual": 10.0,
+          "projection": 7.91
+        },
+        {
+          "id": "4242335",
+          "name": "Jonathan Taylor",
+          "slot": "RB",
+          "actual": 9.6,
+          "projection": 20.14
+        },
+        {
+          "id": "4429615",
+          "name": "Zay Flowers",
+          "slot": "WR",
+          "actual": 10.4,
+          "projection": 13.98
+        },
+        {
+          "id": "4426385",
+          "name": "Zach Charbonnet",
+          "slot": "RB",
+          "actual": 7.7,
+          "projection": 19.77
+        },
+        {
+          "id": "4575131",
+          "name": "Jacory Croskey-Merritt",
+          "slot": "Bench",
+          "actual": 1.4,
+          "projection": 13.62
+        },
+        {
+          "id": "4243331",
+          "name": "Cade Otton",
+          "slot": "Bench",
+          "actual": 6.2,
+          "projection": 10.95
+        },
+        {
+          "id": "-16012",
+          "name": "Chiefs D/ST",
+          "slot": "Bench",
+          "actual": 6.0,
+          "projection": 8.61
+        },
+        {
+          "id": "4430871",
+          "name": "Sean Tucker",
+          "slot": "FLEX",
+          "actual": 21.3,
+          "projection": 15.53
+        },
+        {
+          "id": "5081335",
+          "name": "Drew Stevens",
+          "slot": "K",
+          "actual": 2.0,
+          "projection": 11.23
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Gett'n Saucy",
+      "record": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4430878",
+          "name": "Jaxon Smith-Njigba",
+          "slot": "WR",
+          "actual": 17.5,
+          "projection": 21.07
+        },
+        {
+          "id": "4870808",
+          "name": "Jeremiyah Love",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4890973",
+          "name": "Ashton Jeanty",
+          "slot": "RB",
+          "actual": 22.5,
+          "projection": 15.12
+        },
+        {
+          "id": "4569618",
+          "name": "Garrett Wilson",
+          "slot": "WR",
+          "actual": 17.7,
+          "projection": 13.26
+        },
+        {
+          "id": "3916387",
+          "name": "Lamar Jackson",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4430027",
+          "name": "Sam LaPorta",
+          "slot": "FLEX",
+          "actual": 8.8,
+          "projection": 11.43
+        },
+        {
+          "id": "4241416",
+          "name": "Chuba Hubbard",
+          "slot": "RB",
+          "actual": 26.0,
+          "projection": 21.97
+        },
+        {
+          "id": "4361050",
+          "name": "Isaiah Likely",
+          "slot": "TE",
+          "actual": 5.0,
+          "projection": 14.86
+        },
+        {
+          "id": "-16014",
+          "name": "Rams D/ST",
+          "slot": "Bench",
+          "actual": 8.0,
+          "projection": 5.81
+        },
+        {
+          "id": "4567104",
+          "name": "Will Reichard",
+          "slot": "K",
+          "actual": 7.9,
+          "projection": 10.65
+        },
+        {
+          "id": "14880",
+          "name": "Kirk Cousins",
+          "slot": "Bench",
+          "actual": 18.78,
+          "projection": 14.36
+        },
+        {
+          "id": "4432577",
+          "name": "C.J. Stroud",
+          "slot": "QB",
+          "actual": 8.9,
+          "projection": 15.24
+        },
+        {
+          "id": "3128429",
+          "name": "Courtland Sutton",
+          "slot": "Bench",
+          "actual": 3.6,
+          "projection": 8.17
+        },
+        {
+          "id": "-16009",
+          "name": "Packers D/ST",
+          "slot": "D/ST",
+          "actual": 10.0,
+          "projection": 7.45
+        },
+        {
+          "id": "4832800",
+          "name": "Denzel Boston",
+          "slot": "Bench",
+          "actual": 2.6,
+          "projection": 10.71
+        },
+        {
+          "id": "-16013",
+          "name": "Raiders D/ST",
+          "slot": "Bench",
+          "actual": 2.0,
+          "projection": 3.81
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "King Johnson",
+      "record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4430807",
+          "name": "Bijan Robinson",
+          "slot": "RB",
+          "actual": 11.5,
+          "projection": 18.87
+        },
+        {
+          "id": "4258173",
+          "name": "Nico Collins",
+          "slot": "WR",
+          "actual": 8.7,
+          "projection": 12.69
+        },
+        {
+          "id": "4723086",
+          "name": "Colston Loveland",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4882093",
+          "name": "Bhayshul Tuten",
+          "slot": "RB",
+          "actual": 13.9,
+          "projection": 14.71
+        },
+        {
+          "id": "4248528",
+          "name": "Christian Watson",
+          "slot": "WR",
+          "actual": 17.6,
+          "projection": 16.62
+        },
+        {
+          "id": "4429096",
+          "name": "Blake Corum",
+          "slot": "FLEX",
+          "actual": 23.4,
+          "projection": 19.46
+        },
+        {
+          "id": "4385690",
+          "name": "Dalton Kincaid",
+          "slot": "TE",
+          "actual": 2.1,
+          "projection": 9.27
+        },
+        {
+          "id": "4361741",
+          "name": "Brock Purdy",
+          "slot": "QB",
+          "actual": 22.58,
+          "projection": 22.99
+        },
+        {
+          "id": "4688380",
+          "name": "Cam Ward",
+          "slot": "Bench",
+          "actual": 18.76,
+          "projection": 18.09
+        },
+        {
+          "id": "4569173",
+          "name": "Rhamondre Stevenson",
+          "slot": "Bench",
+          "actual": 16.4,
+          "projection": 13.57
+        },
+        {
+          "id": "4571557",
+          "name": "Spencer Shrader",
+          "slot": "K",
+          "actual": 2.0,
+          "projection": 11.98
+        },
+        {
+          "id": "-16030",
+          "name": "Jaguars D/ST",
+          "slot": "Bench",
+          "actual": 13.5,
+          "projection": 6.83
+        },
+        {
+          "id": "4600981",
+          "name": "Pat Bryant",
+          "slot": "Bench",
+          "actual": 21.4,
+          "projection": 11.7
+        },
+        {
+          "id": "-16027",
+          "name": "Buccaneers D/ST",
+          "slot": "D/ST",
+          "actual": 5.0,
+          "projection": 8.08
+        },
+        {
+          "id": "4372780",
+          "name": "Tommy Tremble",
+          "slot": "Bench",
+          "actual": 20.0,
+          "projection": 10.66
+        },
+        {
+          "id": "3929645",
+          "name": "Juwan Johnson",
+          "slot": "Bench",
+          "actual": 14.5,
+          "projection": 8.01
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "More Wins Than PSI",
+      "record": {
+        "wins": 6,
+        "losses": 8,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4362628",
+          "name": "Ja'Marr Chase",
+          "slot": "WR",
+          "actual": 27.1,
+          "projection": 21.53
+        },
+        {
+          "id": "4685382",
+          "name": "Omarion Hampton",
+          "slot": "Bench",
+          "actual": 8.6,
+          "projection": 11.62
+        },
+        {
+          "id": "4595348",
+          "name": "Malik Nabers",
+          "slot": "WR",
+          "actual": 21.4,
+          "projection": 13.67
+        },
+        {
+          "id": "4241478",
+          "name": "DeVonta Smith",
+          "slot": "Bench",
+          "actual": 19.9,
+          "projection": 14.73
+        },
+        {
+          "id": "4695883",
+          "name": "Jalen Coker",
+          "slot": "FLEX",
+          "actual": 4.8,
+          "projection": 12.8
+        },
+        {
+          "id": "4360689",
+          "name": "Tyler Shough",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "3150744",
+          "name": "Chase McLaughlin",
+          "slot": "K",
+          "actual": 10.4,
+          "projection": 8.66
+        },
+        {
+          "id": "4711533",
+          "name": "Ollie Gordon II",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4036378",
+          "name": "Jordan Love",
+          "slot": "QB",
+          "actual": 27.3,
+          "projection": 20.28
+        },
+        {
+          "id": "3046439",
+          "name": "Hunter Henry",
+          "slot": "TE",
+          "actual": 17.5,
+          "projection": 8.67
+        },
+        {
+          "id": "4373626",
+          "name": "Tyler Allgeier",
+          "slot": "RB",
+          "actual": 6.4,
+          "projection": 11.58
+        },
+        {
+          "id": "-16002",
+          "name": "Bills D/ST",
+          "slot": "D/ST",
+          "actual": -1.0,
+          "projection": 5.27
+        },
+        {
+          "id": "4869645",
+          "name": "Caleb Douglas",
+          "slot": "Bench",
+          "actual": 3.6,
+          "projection": 10.79
+        },
+        {
+          "id": "4360569",
+          "name": "Jordan Mason",
+          "slot": "Bench",
+          "actual": 3.8,
+          "projection": 9.0
+        },
+        {
+          "id": "4568490",
+          "name": "RJ Harvey",
+          "slot": "RB",
+          "actual": 11.7,
+          "projection": 12.07
+        },
+        {
+          "id": "4912274",
+          "name": "Sione Vaki",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Injured Reserve",
+      "record": {
+        "wins": 7,
+        "losses": 7,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4262921",
+          "name": "Justin Jefferson",
+          "slot": "WR",
+          "actual": 19.4,
+          "projection": 20.29
+        },
+        {
+          "id": "3929630",
+          "name": "Saquon Barkley",
+          "slot": "Bench",
+          "actual": 7.6,
+          "projection": 8.35
+        },
+        {
+          "id": "4239996",
+          "name": "Travis Etienne Jr.",
+          "slot": "RB",
+          "actual": 14.4,
+          "projection": 12.66
+        },
+        {
+          "id": "3918298",
+          "name": "Josh Allen",
+          "slot": "QB",
+          "actual": 32.54,
+          "projection": 21.49
+        },
+        {
+          "id": "4259545",
+          "name": "D'Andre Swift",
+          "slot": "RB",
+          "actual": 16.5,
+          "projection": 14.22
+        },
+        {
+          "id": "4432620",
+          "name": "Parker Washington",
+          "slot": "FLEX",
+          "actual": 8.3,
+          "projection": 13.56
+        },
+        {
+          "id": "4710714",
+          "name": "De'Zhaun Stribling",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4361370",
+          "name": "Chris Olave",
+          "slot": "WR",
+          "actual": 19.4,
+          "projection": 14.66
+        },
+        {
+          "id": "3040151",
+          "name": "George Kittle",
+          "slot": "TE",
+          "actual": 15.8,
+          "projection": 16.31
+        },
+        {
+          "id": "4572680",
+          "name": "Tucker Kraft",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4429059",
+          "name": "Woody Marks",
+          "slot": "Bench",
+          "actual": 4.6,
+          "projection": 9.11
+        },
+        {
+          "id": "3953687",
+          "name": "Brandon Aubrey",
+          "slot": "K",
+          "actual": 5.8,
+          "projection": 9.37
+        },
+        {
+          "id": "3042519",
+          "name": "Aaron Jones Sr.",
+          "slot": "Bench",
+          "actual": 9.3,
+          "projection": 10.36
+        },
+        {
+          "id": "4710855",
+          "name": "Konata Mumpfield",
+          "slot": "Bench",
+          "actual": 16.9,
+          "projection": 10.67
+        },
+        {
+          "id": "-16005",
+          "name": "Browns D/ST",
+          "slot": "D/ST",
+          "actual": 5.0,
+          "projection": 7.73
+        },
+        {
+          "id": "4689936",
+          "name": "Jake Bates",
+          "slot": "Bench",
+          "actual": 11.9,
+          "projection": 8.85
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Pollard Express",
+      "record": {
+        "wins": 8,
+        "losses": 6,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4429795",
+          "name": "Jahmyr Gibbs",
+          "slot": "RB",
+          "actual": 30.2,
+          "projection": 22.92
+        },
+        {
+          "id": "4362238",
+          "name": "Chase Brown",
+          "slot": "FLEX",
+          "actual": 11.1,
+          "projection": 15.39
+        },
+        {
+          "id": "4428331",
+          "name": "Rashee Rice",
+          "slot": "Bench",
+          "actual": 2.7,
+          "projection": 9.55
+        },
+        {
+          "id": "16800",
+          "name": "Davante Adams",
+          "slot": "IR",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4569987",
+          "name": "Jaylen Warren",
+          "slot": "RB",
+          "actual": 4.9,
+          "projection": 15.56
+        },
+        {
+          "id": "16737",
+          "name": "Mike Evans",
+          "slot": "WR",
+          "actual": 15.6,
+          "projection": 14.39
+        },
+        {
+          "id": "12483",
+          "name": "Matthew Stafford",
+          "slot": "QB",
+          "actual": 15.0,
+          "projection": 15.63
+        },
+        {
+          "id": "4036133",
+          "name": "T.J. Hockenson",
+          "slot": "TE",
+          "actual": 18.2,
+          "projection": 14.33
+        },
+        {
+          "id": "-16025",
+          "name": "49ers D/ST",
+          "slot": "D/ST",
+          "actual": 9.0,
+          "projection": 9.24
+        },
+        {
+          "id": "4870653",
+          "name": "KC Concepcion",
+          "slot": "WR",
+          "actual": 5.6,
+          "projection": 12.72
+        },
+        {
+          "id": "4686361",
+          "name": "Cam Little",
+          "slot": "K",
+          "actual": 12.2,
+          "projection": 10.15
+        },
+        {
+          "id": "4361411",
+          "name": "Pat Freiermuth",
+          "slot": "Bench",
+          "actual": 11.9,
+          "projection": 9.07
+        },
+        {
+          "id": "4682648",
+          "name": "Malachi Fields",
+          "slot": "Bench",
+          "actual": 1.5,
+          "projection": 8.86
+        },
+        {
+          "id": "4360698",
+          "name": "Joe Milton III",
+          "slot": "Bench",
+          "actual": 22.8,
+          "projection": 10.86
+        },
+        {
+          "id": "4608686",
+          "name": "Kyle Monangai",
+          "slot": "Bench",
+          "actual": 12.9,
+          "projection": 9.61
+        },
+        {
+          "id": "4567156",
+          "name": "Treylon Burks",
+          "slot": "Bench",
+          "actual": 13.4,
+          "projection": 5.57
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Chance make champions",
+      "record": {
+        "wins": 9,
+        "losses": 5,
+        "ties": 0
+      },
+      "roster": [
+        {
+          "id": "4361307",
+          "name": "Trey McBride",
+          "slot": "TE",
+          "actual": 16.1,
+          "projection": 18.37
+        },
+        {
+          "id": "4596448",
+          "name": "Bucky Irving",
+          "slot": "Bench",
+          "actual": 0.0,
+          "projection": 0.0
+        },
+        {
+          "id": "4431299",
+          "name": "Rome Odunze",
+          "slot": "WR",
+          "actual": 15.2,
+          "projection": 12.81
+        },
+        {
+          "id": "3915511",
+          "name": "Joe Burrow",
+          "slot": "QB",
+          "actual": 16.18,
+          "projection": 21.88
+        },
+        {
+          "id": "4047365",
+          "name": "Josh Jacobs",
+          "slot": "RB",
+          "actual": 17.5,
+          "projection": 17.71
+        },
+        {
+          "id": "-16026",
+          "name": "Seahawks D/ST",
+          "slot": "D/ST",
+          "actual": 6.0,
+          "projection": 9.44
+        },
+        {
+          "id": "3126486",
+          "name": "Deebo Samuel Sr.",
+          "slot": "FLEX",
+          "actual": 9.5,
+          "projection": 14.32
+        },
+        {
+          "id": "2971573",
+          "name": "Ka'imi Fairbairn",
+          "slot": "K",
+          "actual": 6.9,
+          "projection": 10.74
+        },
+        {
+          "id": "4688813",
+          "name": "Josh Downs",
+          "slot": "Bench",
+          "actual": 1.6,
+          "projection": 9.74
+        },
+        {
+          "id": "-16003",
+          "name": "Bears D/ST",
+          "slot": "Bench",
+          "actual": 1.0,
+          "projection": 4.41
+        },
+        {
+          "id": "4567048",
+          "name": "Kenneth Walker III",
+          "slot": "RB",
+          "actual": 24.8,
+          "projection": 22.58
+        },
+        {
+          "id": "4685472",
+          "name": "Tetairoa McMillan",
+          "slot": "WR",
+          "actual": 34.1,
+          "projection": 14.74
+        },
+        {
+          "id": "4373678",
+          "name": "Khalil Shakir",
+          "slot": "Bench",
+          "actual": 25.0,
+          "projection": 11.52
+        },
+        {
+          "id": "4832955",
+          "name": "Emmett Johnson",
+          "slot": "Bench",
+          "actual": 1.9,
+          "projection": 6.1
+        },
+        {
+          "id": "4568024",
+          "name": "Josh Williams",
+          "slot": "Bench",
+          "actual": 8.2,
+          "projection": 9.5
+        }
+      ]
+    }
+  ]
+}
