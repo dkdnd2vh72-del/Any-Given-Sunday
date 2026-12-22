@@ -2,10 +2,20 @@
 var games = data.matchups || [];
 games.forEach(function (match, index) {
   var game = card(match, map, String(rw) + '-' + index, done);
-  if (rw === 15) {
+  if (rw === 15 || rw === 16) {
     var label = document.createElement('div');
     label.className = 'matchup-roster-title';
-    label.textContent = Number(map[String(match.home.teamId)].playoffSeed || (live.teams.find(function (team) { return team.id === match.home.teamId; }) || {}).playoffSeed) <= 6 ? 'Playoffs' : 'Consolation';
+    var seeds = [match.home, match.away].map(function (side) {
+      var team = live.teams.find(function (entry) { return entry.id === side.teamId; });
+      return team && team.playoffSeed;
+    });
+    if (rw === 15) {
+      label.textContent = seeds.every(seed => seed <= 6) ? 'Playoffs' : 'Consolation';
+    } else if (seeds.some(seed => seed <= 2)) {
+      label.textContent = 'Semifinal';
+    } else {
+      label.textContent = 'Consolation';
+    }
     game.prepend(label);
   }
   c.appendChild(game);
