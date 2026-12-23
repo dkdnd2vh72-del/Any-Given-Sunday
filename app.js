@@ -280,9 +280,17 @@ document.addEventListener("DOMContentLoaded", function () {
   async function renderTransactionData() {
     if (currentPage !== "home" && currentPage !== "transactions") return;
     try {
-      var response = await fetch("data/transactions.json?ts=" + Date.now(), { cache:"no-store" });
-      if (!response.ok) return;
-      var data = await response.json();
+      var snapshot = currentPage === "transactions" && document.getElementById("regular-season-adds");
+      var data;
+      if (snapshot) {
+        var counts = JSON.parse(snapshot.textContent);
+        data = { teamCounters: counts, dollarsPerAdd: 1,
+          leagueTotal: Object.values(counts).reduce(function (sum, n) { return sum + n; }, 0) };
+      } else {
+        var response = await fetch("data/transactions.json?ts=" + Date.now(), { cache:"no-store" });
+        if (!response.ok) return;
+        data = await response.json();
+      }
       var totalEl = document.getElementById("league-transaction-total");
       if (totalEl) totalEl.textContent = "$" + Number(data.leagueTotal || 0).toFixed(0);
       if (currentPage === "transactions") {
