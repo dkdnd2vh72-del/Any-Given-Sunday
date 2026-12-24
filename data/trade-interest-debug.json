@@ -287,7 +287,7 @@
         "acquisitions": 49,
         "drops": 50,
         "misc": 0,
-        "moveToActive": 119,
+        "moveToActive": 121,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -326,7 +326,7 @@
         "acquisitions": 17,
         "drops": 17,
         "misc": 0,
-        "moveToActive": 44,
+        "moveToActive": 46,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -557,10 +557,10 @@
       "path": "$.mTeam.teams[8].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 80,
-        "acquisitions": 31,
-        "drops": 30,
+        "acquisitions": 32,
+        "drops": 31,
         "misc": 0,
-        "moveToActive": 69,
+        "moveToActive": 70,
         "moveToIR": 2,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -596,8 +596,8 @@
       "path": "$.mTeam.teams[9].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 35,
-        "acquisitions": 18,
-        "drops": 18,
+        "acquisitions": 19,
+        "drops": 19,
         "misc": 0,
         "moveToActive": 51,
         "moveToIR": 3,
@@ -1122,7 +1122,7 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 110.34,
+        "appliedStatTotal": 141.04,
         "tradeReservedEntries": 0
       }
     },
@@ -1315,7 +1315,7 @@
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
         "injuryStatus": "NORMAL",
-        "lineupSlotId": 4,
+        "lineupSlotId": 20,
         "pendingTransactionIds": null,
         "playerId": 4426502,
         "status": "NORMAL"
@@ -1537,7 +1537,7 @@
     {
       "path": "$.mRoster.teams[2].roster",
       "values": {
-        "appliedStatTotal": 120.14000000000001,
+        "appliedStatTotal": 125.53999999999999,
         "tradeReservedEntries": 0
       }
     },
@@ -4366,7 +4366,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Jones Sr.",
-        "lastNewsDate": 1797976882000,
+        "lastNewsDate": 1798064005000,
         "lastVideoDate": 1796960580000,
         "proTeamId": 16,
         "seasonOutlook": "Jones is back for a third season in Minnesota after an injury-plagued 2025 campaign limited him to 747 yards (his fewest since his rookie season in 2017) and three touchdowns in 12 games. Jones remained fairly busy (11.0 carries and 3.4 targets per game) but didn't perform well, ranking dead last among 65 backs with 50-plus carries in forced missed tackle rate and elusive rating, per PFF. Jones failed to record a single top-10 fantasy outing. Now 31 years old, Jones remains a starter and will get some run, but he's well past his prime and unlikely to return to consistent fantasy output. Jones is best valued as a bench player with occasional flex appeal.",
@@ -4470,7 +4470,7 @@
     {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 121.80000000000001,
+        "appliedStatTotal": 106.8,
         "tradeReservedEntries": 0
       }
     },
@@ -4863,20 +4863,6 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 22.8,
-        "id": 4360698,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 13,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[8].roster.entries[14].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 12.9,
         "id": 4608686,
         "keeperValue": 0,
@@ -4889,7 +4875,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[8].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[8].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "11": "Kyle Monangai will look to make a return as the Bears play the Saints in Week 11. Monangai has sat out five straight games as he works back from a turf-toe injury. The second-year ball carrier's status is very likely correlated with his ability to practice, so this week should reveal his expected return timeline. He accrued 324 rushing yards and three touchdowns off 60 carries in the first four games of the season. If he returns, Monangai will face a New Orleans defense that's ranked 31st in fantasy points allowed to RBs this season.",
         "12": "Kyle Monangai will look to get more opportunities as the Bears play the Lions in Week 12. Monangai was quiet in his return from a five-game absence due to turf toe, carrying the ball eight times for just 18 yards. The second-year ball carrier could be in line for a ramped up role in the upcoming away matchup, but D'Andre Swift currently looks to have the RB1 role in his grasp. Detroit's defense has ranked fifth in fantasy points allowed to running backs this season.",
@@ -4908,7 +4894,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[8].roster.entries[15].playerPoolEntry",
+      "path": "$.mRoster.teams[8].roster.entries[14].playerPoolEntry",
       "values": {
         "appliedStatTotal": 13.4,
         "id": 4567156,
@@ -4922,7 +4908,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[8].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[8].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Treylon Burks did not play last game for the Commanders due to a foot injury. In his place, Van Jefferson was the surprise leading receiver, snagging a team-high 58 yards and a touchdown in the 20-13 loss to Washington. Even if Burks can return in Week 10, he will face a difficult test in the form of the New York Giants. New York is allowing just 177.8 passing yards per tilt, which is third in the NFL.",
         "11": "Treylon Burks returned from a foot injury following a one-game absence for Washington. He managed two catches for 27 yards in the 24-21 win over the Giants. Burks had three targets for the game. However, in Week 11, he will be facing a Bengals defense allowing just 216.2 passing yards per tilt, which is 11th in the league. In addition, Cincy has yielded only 11 passing scores, which is tied for fifth in the NFL.",
@@ -4935,6 +4921,39 @@
         "6": "Treylon Burks was second on the team in targets last game. Burks had a season-high five looks in the 27-27 tie with the Giants. Unfortunately, he corralled just two of those balls for 26 yards, and had a two-game scoring streak snapped. In Week 6, the Commanders face the undefeated San Francisco 49ers. The Niners are allowing just 199.6 passing yards per tilt, which is eighth in the league. In addition, San Fran has given up just five passing touchdowns, which is tied for fourth in the NFL.",
         "8": "Treylon Burks could see an uptick in targets for the remainder of the season, as No. 1 wideout Terry McLaurin will miss the rest of the 2026 campaign for the Commanders due to a knee injury. Burks posted season highs in targets, receptions and receiving yardage in Washington's last game before the bye.  In Week 8, Washington will face division rival Philadelphia. The reeling Eagles have been suspect in defending the pass this season.  Philadelphia is giving up 244.5 passing yards per tilt, which is 27th in the league.",
         "9": "Treylon Burks led the Commanders in receiving last game. Burks caught three passes for 81 yards in the 27-10 win over the Eagles. Burks has at least five targets in three-straight tilts. However, in Week 9, Burks will face a superb Rams pass defense. Los Angeles is allowing just 191.9 passing yards per game, which is fourth in the NFL. In addition, the Rams have yielded just 10 passing scores this season, which is tied for eighth in the league."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[8].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 0.0,
+        "id": 4360310,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 13,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[8].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Trevor Lawrence has thrown 18 touchdown passes, leading the Jaguars to a 6-2 record heading into a Week 10 trip to Tennessee. However, he has just three touchdown passes in three road games. Jacksonville has won its last two games by a 75-17 margin, so Lawrence has been afforded the luxury of taking his foot off the gas. This has limited his production after back-to-back 300-yard passing performances in a pair of competitive games in London. Another lopsided win is likely to materialize against the 1-7 Titans, but Lawrence is capable of producing elite numbers while the game is still up for grabs. He has top-five fantasy QB upside against a Tennessee secondary that is giving up the second-most passing yards per game, but it wouldn't be surprising if he finished outside the top 15 in Week 10, either.",
+        "11": "Trevor Lawrence has thrown at least three touchdown passes in three of his last four starts and topped 300 passing yards in three of his last five, firmly placing him in the fantasy QB1 range for a Week 11 road game against the Giants. The 7-2 Jaguars and 5-3-1 Giants both lead their respective divisions, but Jacksonville's plus-125 point differential is far more impressive than the Giants' plus-7 mark. Pass defense has been a strength for the Giants, as they allow the third-fewest yards per game through the air (184). However, Lawrence maintains an elite ceiling regardless of opponent and could actually benefit statistically if this game remains close throughout, forcing the Jaguars to keep their foot on the gas. This season, he has thrown for 1,430 passing yards and 13 touchdowns in first halves, compared to 854 passing yards and eight touchdowns in second halves, with Jacksonville nursing large second-half leads on multiple occasions.",
+        "12": "Trevor Lawrence was held to a 1:2 TD:INT ratio in Jacksonville's Week 11 road loss to the Giants, but he has been sensational at home, with a 10:1 TD:INT ratio in three games at EverBank Stadium. He's a set-and-forget fantasy starter for Week 12 with No. 1 overall QB upside against Tennessee's generous secondary. The Titans have allowed 12 touchdown passes over their last three games, three of which were thrown by Lawrence in Jacksonville's 40-23 Week 10 win at Tennessee. Lawrence should have little trouble carving up Tennessee's secondary like a Thanksgiving turkey as long as the game stays competitive; however, Jacksonville's high-powered offense could throttle down late if the heavily favored Jaguars build a comfortable lead.",
+        "13": "Trevor Lawrence leads the Jaguars into a Week 13 battle between apex predators against Caleb Williams and the Bears. Both teams are led by former first overall picks at QB and sit atop their respective divisions. Lawrence is averaging a career-best 8.4 yards per pass attempt after hovering between 7.0 and 7.2 in each of the previous four seasons, and he boasts a 22:7 TD:INT, unchanged from the previous week. All four of Jacksonville's touchdowns in the Week 12 win over the Titans came on the ground, including Lawrence's first rushing TD of the season. Chicago ranks in the middle of the pack against the pass, so Lawrence remains a viable fantasy starter for this clash of contenders, even though he's rarely asked to play in cold conditions and may be without top WR Parker Washington (shoulder) and TE Brenton Strange (concussion).",
+        "14": "Trevor Lawrence has averaged 249.3 passing yards per game while posting a 22-to-10 touchdown-to-interception ratio, adding another 160 yards and two touchdowns on the ground through 12 appearances this season. The Jacksonville quarterback faces a challenging Week 14 matchup against the Steelers, and potential absences among his receiving options could further compromise his fantasy ceiling. The Steelers have surrendered just 12.4 fantasy points per game to quarterbacks, the fourth-lowest mark in the NFL, making Lawrence a riskier starting option than usual.",
+        "15": "Trevor Lawrence has established himself as a starter-level fantasy QB, especially with the Jaguars set to get top WR Parker Washington (shoulder) back for Week 15 at Houston. The Texans have tightened things up defensively but still rank in the middle of the pack against the pass. Lawrence struggled during Washington's absence, throwing just one touchdown pass over those three games, but the star QB has a 22:7 TD:INT ratio in 10 games playing with Washington. If Lawrence clears concussion protocol in time to suit up, deploy him as you normally would.",
+        "16": "Trevor Lawrence missed Jacksonville's Week 15 win over the Texans while in concussion protocol. If Lawrence clears protocol in time to face Dallas on SNF in Week 16, he would return to a highly favorable matchup against a Cowboys defense that has surrendered a 26:5 TD:INT ratio. Lawrence can confidently be started if he suits up. Should Lawrence sit again, backup QB Quinn Ewers could be a sneaky-good fantasy play given Dallas' ineptitude on defense, though Ewers threw for just 80 yards against Houston.",
+        "2": "Trevor Lawrence threw four touchdown passes in the first 33 minutes of Jacksonville's lopsided Week 1 win over the Browns before the Jaguars took their foot off the gas. He has 22 touchdown passes in his last eight starts, but the surging QB could face a stiffer test in a Week 2 road game against the Broncos. They boasted the NFL's third-stingiest scoring defense last season but just gave up 31 points to the Chiefs in Week 1. Lawrence has been effective enough recently to warrant starting in fantasy despite the daunting matchup, but he's unlikely to give managers a top-five performance in Week 2.",
+        "3": "Trevor Lawrence crashed back down to earth with 189 passing yards and no TDs in the Jaguars' Week 2 loss at Denver after tossing four touchdown passes in the season-opening win over Cleveland. Lawrence and the Jaguars return home for a Week 3 showdown with the Patriots, who have allowed just 16 total points in two games. The daunting matchup drops Lawrence to the QB1/QB2 borderline, so this could be the week to plug in an alternative option if available. Lawrence threw 22 touchdown passes in the eight starts preceding his Week 2 dud, so the 2021 first-overall pick maintains elite upside.",
+        "4": "Trevor Lawrence has thrown at least three touchdown passes in two of three games this season but is averaging just 205 passing yards per game. He'll maintain an elite ceiling in Jacksonville's Week 4 road game against the Bengals, who have allowed the third-most passing yards. Cincinnati just gave up three passing TDs to Aaron Rodgers in Week 3 but hadn't allowed a touchdown pass prior to that game this season. Lawrence has been a fantasy QB1 more often than not since Parker Washington emerged as his go-to receiver in the second half of last season, and that looks unlikely to change in Week 4.",
+        "5": "Trevor Lawrence is off to an inconsistent start this season, with seven touchdown passes in two home games but just one touchdown pass in two road games. The Jaguars are the nominal home team in Week 5 against the Eagles, but the game will be played in London at Tottenham Hotspur Stadium rather than in Jacksonville. Given Lawrence's struggles away from home coupled with a matchup against an Eagles defense that has allowed just four touchdown passes in as many games, this could be a week to look elsewhere at QB if a viable alternative is available on your bench or waiver wire. Jacksonville's passing game has enough upside for Lawrence to deliver a starter-level performance, but his floor is well below that.",
+        "6": "Trevor Lawrence threw for a season-high 331 yards against the Eagles as the Jaguars improved to 4-1 with a Week 5 win. He brings a 10:3 TD:INT into a Week 6 matchup against the Texans, which will be the Jaguars' second consecutive game in London. Houston has surprisingly been one of the league's most generous pass defenses, allowing QBs to throw for 256 yards per game, though the Texans have allowed only six TDs through the air. Lawrence produced just 380 passing yards with a 1:2 TD:INT in two meetings with the AFC South rival Texans in 2025, but since Houston's defense has taken a step back this season, Lawrence can continue to be deployed as a starting fantasy QB for Week 6.",
+        "8": "Trevor Lawrence profiles as a strong Week 8 fantasy starter as the Jaguars return home to host the Colts following their Week 7 bye. In two previous starts at EverBank Stadium this season, Lawrence has thrown seven touchdown passes. He has a 14:4 TD:INT through six outings, the last two of which came in London. Back stateside, Lawrence should keep rolling at home against a Colts secondary that has allowed an 11:2 TD:INT and could remain without top CB Sauce Gardner (calf).",
+        "9": "Trevor Lawrence has thrown seven touchdown passes across Jacksonville's last two games, so he remains a top-10 fantasy QB option ahead of a Week 9 road game against the Ravens. He has just one touchdown pass across two road games this season, but Jacksonville's offense should get plenty of opportunities with the Ravens unlikely to sustain drives in the expected absence of Baltimore's top two QBs, Lamar Jackson (thumb) and Tyler Huntley (toe). Baltimore's defense has allowed an 11:4 TD:INT ratio while ranking in the middle of the pack against the pass. Despite his lackluster road production, Lawrence has thrown touchdown passes on a league-high 8.6% of his passes this season en route to a 17:4 TD:INT overall."
       }
     },
     {
@@ -5402,8 +5421,8 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.2,
-        "id": 4568024,
+        "appliedStatTotal": 11.600000000000001,
+        "id": 4887558,
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
@@ -5411,6 +5430,19 @@
         "rosterLocked": false,
         "status": "ONTEAM",
         "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[9].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "14": "Emanuel Wilson appears to have captured Seattle's No. 2 RB role ahead of a Week 14 clash against the Giants. With Jadarian Price (knee) and George Holani (knee) out this past Monday in a win over Dallas, Wilson stepped up as Zach Charbonnet's backup and gained 102 yards on 15 touches. It was the third time this season that Wilson has gone over 100 total yards in a game, so there's reason to believe he can continue to succeed if given enough touches. He'll draw another favorable matchup in Week 14, as the Giants rank 15th in the NFL with 17.2 fantasy points per game allowed to running backs.",
+        "16": "Emanuel Wilson may take over as Seattle's lead RB in Week 16 against the Rams. Zach Charbonnet began the week in concussion protocol and may not be able to suit up versus Los Angeles. If that's the case, Wilson should get a heavy workload, and he's been playing well of late with at least 72 total yards in each of the past four games in which he's logged an offensive snap. However, the Seahawks' ground game will face a tough challenge against a Rams defense that has allowed the fourth-fewest fantasy points per game (13.9) to running backs this season.",
+        "3": "Emanuel Wilson will look to build upon a big performance when Seattle faces Washington in Week 3. With Jadarian Price suffering a shoulder injury against Arizona on Sunday, Wilson stepped up and led the Seahawks with 21 rushes for 92 yards. Price's injury isn't considered serious, but it's not certain that he'll be able to return to action in Week 3. Whoever leads Seattle's backfield will be looking to score the first rushing touchdown against the Commanders this season.",
+        "4": "Emanuel Wilson may be moving into a timeshare at running back for Seattle heading into a Week 4 matchup against the Chargers. An early fumble by rookie Jadarian Price was partly responsible for Wilson leading the Seahawks with nine carries in a Week 3 win over Washington, with Price logging just five totes and George Holani three. With that said, Wilson managed a paltry 14 yards on his carries, so he didn't exactly make a loud statement in a bid for more work. The Chargers just gave up 154 rushing yards to Buffalo's James Cook in Week 3, so they could be vulnerable on the ground.",
+        "5": "Emanuel Wilson will look to build upon a big Week 4 performance when Seattle faces San Francisco in Week 5. Wilson led his team's backfield this past Sunday against the Chargers, posting a 21-81-1 line on the ground. Equally promising was his 3-39-1 line as a pass catcher after he logged zero receptions over the first three weeks of the campaign. With Jadarian Price (chest) on IR, Wilson figures to continue to work as Seattle's No. 1 RB, though the eventual return of Zach Charbonnet (knee) could shake up the backfield. Charbonnet isn't expected to be ready for Week 5, however, so Wilson will likely get plenty of work against the 49ers, who are middle-of-the-pack so far in giving up 17.4 fantasy points per game to running backs.",
+        "6": "Emanuel Wilson will look to get into the end zone for a third straight game when the Seahawks travel to Denver in Week 6. Wilson has emerged as Seattle's clear top RB over the past two weeks, registering 41 carries for 142 yards and two touchdowns on the ground along with five catches for 50 yards and another score through the air in that span. He figures to continue working as the team's No. 1 RB at least until one or both of Zach Charbonnet (knee) or Jadarian Price (chest) is able to return, but that won't happen in Week 6. The Broncos have been vulnerable against the run this season, surrendering 4.51 yards per carry to running backs (eighth-worst in the league).",
+        "7": "Emanuel Wilson and the Seahawks play host to the Chiefs for a Week 7 clash on Sunday Night Football. He had 14 carries for 52 yards and failed to catch his only target during Seattle's 17-14 overtime loss in Week 6. It was an underwhelming performance for Wilson, who had scored three touchdowns over his previous two outings. With Zach Charbonnet (knee) practicing and likely to make his 2026 season debut in Week 7, it's probably best to avoid the Seahawks backfield versus Kansas City's defense that's tied for ninth in fantasy points allowed per game (19.0) to RBs.",
+        "8": "Emanuel Wilson's role for Week 8 against the Bears could depend on whether Zach Charbonnet (knee) and/or Jadarian Price (chest) is ready to rejoin Seattle's backfield. As the Seahawks' lead RB in Week 7 against Kansas City, Wilson racked up 100 yards and a touchdown on a hearty 24 carries and added one catch for 15 yards. It was the third time over his past four contests that Wilson logged 20 or more totes, but should Charbonnet and/or Price be ready to return to the fold, Wilson will likely handle a reduced workload. Either way, he could find room to run against a Chicago defense that ranks 25th in the league with 4.33 yards per carry allowed to running backs."
       }
     },
     {
@@ -5951,7 +5983,7 @@
         "injuryStatus": "QUESTIONABLE",
         "jersey": "5",
         "lastName": "Allen Jr.",
-        "lastNewsDate": 1797798498000,
+        "lastNewsDate": 1798064349000,
         "proTeamId": 30,
         "seasonOutlook": "A 2025 seventh-round pick, Allen is set to compete with fellow second-year back Bhayshul Tuten and newcomer Chris Rodriguez Jr. for work in the Jacksonville backfield. As a rookie, Allen played 22% of the Jaguars' offensive snaps (82% of which were pass plays), but was limited to just 33 touches and failed to find the end zone or reach 4.0 fantasy points in a single game. It's likely that Tuten will operate as the Jaguars' primary back, with Rodriguez busy on early downs and short-yardage situations, and Allen used as a passing-down specialist, same as in 2025. That said, none of the three are established as lead backs, so there's an opportunity for Allen to force his way into a larger role. The 22-year-old is worth no more than a late-round flier."
       }
