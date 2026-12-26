@@ -284,10 +284,10 @@
       "path": "$.mTeam.teams[1].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 130,
-        "acquisitions": 50,
-        "drops": 51,
+        "acquisitions": 51,
+        "drops": 52,
         "misc": 0,
-        "moveToActive": 124,
+        "moveToActive": 125,
         "moveToIR": 1,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -877,13 +877,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 21.04,
+        "appliedStatTotal": 39.48,
         "id": 4426338,
         "keeperValue": 8,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -943,13 +943,13 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 10.4,
+        "appliedStatTotal": 20.3,
         "id": 4372016,
         "keeperValue": 8,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 1,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1122,20 +1122,20 @@
     {
       "path": "$.mRoster.teams[1].roster",
       "values": {
-        "appliedStatTotal": 140.73999999999998,
+        "appliedStatTotal": 168.04,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[1].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 11.5,
+        "appliedStatTotal": 25.1,
         "id": 4379399,
         "keeperValue": 4,
         "keeperValueFuture": 1,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1270,13 +1270,13 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[6].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 18.200000000000003,
+        "appliedStatTotal": 26.400000000000002,
         "id": 4702555,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 3,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1360,7 +1360,7 @@
         "acquisitionDate": 1795360712518,
         "acquisitionType": "TRADE",
         "injuryStatus": "NORMAL",
-        "lineupSlotId": 20,
+        "lineupSlotId": 23,
         "pendingTransactionIds": null,
         "playerId": 4361579,
         "status": "NORMAL"
@@ -1523,8 +1523,8 @@
     {
       "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 6.58,
-        "id": 3046779,
+        "appliedStatTotal": 6.800000000000001,
+        "id": 4241474,
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
@@ -1532,6 +1532,21 @@
         "rosterLocked": false,
         "status": "ONTEAM",
         "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[1].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "15": "Brian Robinson (hamstring) is expected to serve as the Falcons' No. 2 running back if activated in time for the Week 15 matchup against the Commanders. With Robinson missing Atlanta's last seven games and playing behind bell-cow Bijan Robinson, it's unlikely he makes a fantasy impact upon return. Additionally, Robinson is in for a tough Week 15 matchup if active, as the Commanders' defense has given up just 3.6 yards per carry this season.",
+        "16": "Brian Robinson could lead the Falcons' backfield if Bijan Robinson (knee) is sidelined for the Week 16 matchup against the Buccaneers. Robinson returned from a hamstring injury during the Week 15 win over the Commanders, rushing 11 times for 36 yards while catching two of three targets for 12 yards. Despite the potential of having a larger workload in Week 16, Robinson is in for a real tough matchup against a strong Tampa Bay defense that's allowed just 4.2 yards per carry on the season.",
+        "2": "Brian Robinson is expected to operate as the Falcons' No. 2 running back in the Week 2 matchup against the Panthers. Despite playing behind Bijan Robinson, Brian Robinson could have material fantasy value this week, as Carolina's defense allowed 291 rushing yards and six touchdowns in Week 1. Additionally, Robinson received nine carries in the Week 1 loss to the Steelers, which is solid volume for a complementary role. He could find value with the Panthers giving up 52.8 PPR fantasy points to the running back position last week.",
+        "3": "Brian Robinson (ankle) will operate as the Falcons' No. 2 running back if active for the Week 3 matchup against the Packers. Robinson logged 13 touches in Atlanta's Week 2 loss to the Panthers, but eight of those came in the fourth quarter -- suggesting he's still firmly the second option at RB. The Alabama product has been efficient, however, averaging 4.1 yards per carry through two weeks. He's also in for a favorable matchup, with the Packers defense allowing 22.9 PPR fantasy per game to RBs this season.",
+        "4": "Brian Robinson is expected to continue operating as the Falcons' No. 2 running back in the Week 4 matchup against the Saints. Robinson had his best performance of the season in the Week 3 win over the Packers, rushing 10 times for 50 yards and a touchdown. Despite playing behind Bijan Robinson, Brian Robinson has managed to be extremely efficient when given opportunities, averaging 4.6 yards per touch. He's also in for a favorable Week 4 matchup against a New Orleans defense that's given up 4.8 yards per carry this season.",
+        "5": "Brian Robinson is expected to remain involved in Atlanta's offensive game plan in the Week 5 matchup against the Ravens. Robinson had his best game of the season in the Week 4 win over the Saints, accumulating 67 yards on 15 touches while scoring three touchdowns. The Alabama product has now logged double-digit carries in three straight games, suggesting that he's established himself as a valuable portion of this Falcons offense. Expect Robinson to remain Atlanta's No. 2 running back behind Bijan Robinson in a tougher Week 5 matchup against a Baltimore defense that's given up just 3.8 yards per carry to RBs this year.",
+        "6": "Brian Robinson is expected to remain the Falcons' No. 2 running back in the Week 6 matchup against the Bears. Robinson was ineffective in the Week 5 overtime loss, accumulating just 16 yards on seven carries (2.3 yards per carry). Through five contests this season, Robinson has averaged 42 rushing yards per game, with most of his value coming from touchdowns (four on the season). He could struggle in Week 6 against a Bears defense that's given up just 409 rushing yards to RBs this season.",
+        "7": "Brian Robinson is expected to remain the Falcons' No. 2 running back in the Week 7 matchup against the 49ers. Robinson was held to just three touches during the Week 6 loss to the Bears, mostly because of the Falcons large deficit early in the game. On the season, Robinson has rushed 53 times for 211 yards and four touchdowns while catching five of six targets for an additional 30 yards. He could struggle finding the end zone in Week 7, however, as San Francisco's defense has given up just three total touchdowns to RBs through five games.",
+        "8": "Brian Robinson (hamstring) will operate as Atlanta's No. 2 running back if active for the Week 8 matchup against the Buccaneers. Robinson was sidelined for the Falcons' Week 7 win over the 49ers but has been a major part of the team's offense throughout the year. Despite playing behind Bijan Robinson, Brian Robinson has tallied 211 rushing yards, 30 receiving yards and four touchdowns in six contests. Even if he returns for the Week 8 divisional matchup, Robinson could struggle against a tough Buccaneers defense that's given up just 3.6 yards per carry this season.",
+        "9": "Brian Robinson (hamstring) is expected to operate as the Falcons' No. 2 running back if active for the Week 9 matchup against the Bengals. Robinson has been sidelined for two consecutive games due to a hamstring issue. However, he's been an effective runner when healthy, averaging 4.0 yards per carry and rushing for four touchdowns in six appearances this season. Despite this, he'll likely need to find the end zone to be fantasy relevant against a Bengals defense that's given up just 19.7 fantasy points per game to opposing running backs this year."
       }
     },
     {
@@ -1676,13 +1691,13 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 29.3,
+        "appliedStatTotal": 43.3,
         "id": 3915416,
         "keeperValue": 7,
         "keeperValueFuture": 6,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 4,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -1860,7 +1875,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 40.14,
+        "appliedStatTotal": 39.94,
         "id": 4431611,
         "keeperValue": 0,
         "keeperValueFuture": 11,
@@ -2821,13 +2836,13 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 3.6,
+        "appliedStatTotal": 5.4,
         "id": 3128429,
         "keeperValue": 5,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 7,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -2914,7 +2929,7 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 154.44,
+        "appliedStatTotal": 185.44,
         "tradeReservedEntries": 0
       }
     },
@@ -3051,7 +3066,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[4].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 23.76,
+        "appliedStatTotal": 27.660000000000004,
         "id": 4248528,
         "keeperValue": 0,
         "keeperValueFuture": 6,
@@ -3239,13 +3254,13 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[10].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 21.4,
+        "appliedStatTotal": 48.5,
         "id": 4600981,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 8,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3415,7 +3430,7 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 170.32,
+        "appliedStatTotal": 190.20000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -3577,7 +3592,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Coker",
-        "lastNewsDate": 1798142653000,
+        "lastNewsDate": 1798232026000,
         "lastVideoDate": 1796399877000,
         "proTeamId": 29,
         "seasonOutlook": "After missing nearly the entire first half of 2025, Coker passed Xavier Legette and took on a larger offensive role opposite Tetairoa McMillan. From Week 8 onward (11 games, including the playoffs), Coker played 73% of the snaps and handled a 17.8% target share. The fantasy output was inconsistent (below 11.5 points in seven games), but he peaked down the stretch (more than 14 points in four of his final six, including a 9-134-1 showing against the Rams in the playoffs). Coker's strong finish is encouraging, though his rookie season went similarly (14-plus points three times, but under 11 in the other nine games). A healthy 2026 could get Coker to the next level, but flex production is his likely ceiling as long as McMillan is commanding one-quarter (if not more) of the targets in Carolina's Bryce Young-led offense.",
@@ -3701,7 +3716,7 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[8].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 35.82,
+        "appliedStatTotal": 42.5,
         "id": 4036378,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3827,13 +3842,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 11.7,
+        "appliedStatTotal": 24.9,
         "id": 4568490,
         "keeperValue": 7,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 11,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -3902,7 +3917,7 @@
     {
       "path": "$.mRoster.teams[7].roster",
       "values": {
-        "appliedStatTotal": 159.14000000000001,
+        "appliedStatTotal": 185.28000000000003,
         "tradeReservedEntries": 0
       }
     },
@@ -4003,13 +4018,13 @@
     {
       "path": "$.mRoster.teams[7].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 32.54,
+        "appliedStatTotal": 58.68,
         "id": 3918298,
         "keeperValue": 3,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -4059,8 +4074,8 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Swift",
-        "lastNewsDate": 1797744719000,
-        "lastVideoDate": 1797739789000,
+        "lastNewsDate": 1798236634000,
+        "lastVideoDate": 1798230998000,
         "proTeamId": 3,
         "seasonOutlook": "Swift is entering his seventh NFL season and third with Chicago. The veteran back was busy as both a rusher and receiver en route to clearing 1,300 scrimmage yards in each of his first two seasons with the Bears. Though he found the end zone 10 times and finished 17th among backs in fantasy points per game last season, Swift deferred substantial work to Kyle Monangai and is likely to be in even more of a timeshare in 2026. Still in his prime at age 27, Swift continues to play at a high level (4.87 yards per carry last season), but his role in the Chicago offense figures to limit him to low-ceiling RB2/flex production.",
         "universeId": 2
@@ -4959,7 +4974,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 181.18,
+        "appliedStatTotal": 204.48000000000002,
         "tradeReservedEntries": 0
       }
     },
@@ -5121,7 +5136,7 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Jacobs",
-        "lastNewsDate": 1798139152000,
+        "lastNewsDate": 1798234573000,
         "lastVideoDate": 1797799665000,
         "proTeamId": 9,
         "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
@@ -5259,7 +5274,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 12.0,
+        "appliedStatTotal": 9.0,
         "id": -16003,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -5344,13 +5359,13 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 25.0,
+        "appliedStatTotal": 48.3,
         "id": 4373678,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 14,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5569,11 +5584,12 @@
         "id": 4383440,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798617600000
       }
     },
     {
@@ -5858,9 +5874,9 @@
         "id": 3918298,
         "keeperValue": 3,
         "keeperValueFuture": 4,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 12,
-        "rosterLocked": false,
+        "rosterLocked": true,
         "status": "ONTEAM",
         "tradeLocked": false
       }
@@ -5949,11 +5965,12 @@
         "id": 3115293,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798617600000
       }
     },
     {
@@ -5980,8 +5997,8 @@
         "firstName": "LeQuint",
         "fullName": "LeQuint Allen Jr.",
         "id": 4911851,
-        "injured": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injured": true,
+        "injuryStatus": "OUT",
         "jersey": "5",
         "lastName": "Allen Jr.",
         "lastNewsDate": 1798064349000,
@@ -6292,11 +6309,12 @@
         "id": 4362748,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798617600000
       }
     },
     {
@@ -6426,11 +6444,12 @@
         "id": 3917232,
         "keeperValue": 0,
         "keeperValueFuture": 0,
-        "lineupLocked": false,
+        "lineupLocked": true,
         "onTeamId": 0,
-        "rosterLocked": false,
-        "status": "FREEAGENT",
-        "tradeLocked": false
+        "rosterLocked": true,
+        "status": "WAIVERS",
+        "tradeLocked": false,
+        "waiverProcessDate": 1798617600000
       }
     },
     {
