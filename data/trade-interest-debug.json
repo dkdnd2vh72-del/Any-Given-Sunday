@@ -401,10 +401,10 @@
       "path": "$.mTeam.teams[4].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 15,
-        "acquisitions": 15,
-        "drops": 14,
+        "acquisitions": 16,
+        "drops": 15,
         "misc": 0,
-        "moveToActive": 51,
+        "moveToActive": 52,
         "moveToIR": 3,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -479,10 +479,10 @@
       "path": "$.mTeam.teams[6].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 137,
-        "acquisitions": 36,
-        "drops": 35,
+        "acquisitions": 37,
+        "drops": 37,
         "misc": 0,
-        "moveToActive": 79,
+        "moveToActive": 80,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -1709,7 +1709,7 @@
         "injured": false,
         "injuryStatus": "QUESTIONABLE",
         "lastName": "Moore",
-        "lastNewsDate": 1798482563000,
+        "lastNewsDate": 1798651753000,
         "lastVideoDate": 1798247973000,
         "proTeamId": 2,
         "seasonOutlook": "Moore was traded to Buffalo after spending his first eight NFL seasons with Carolina and Chicago. A featured target throughout most of his career, Moore was reduced to a 16% target share in 2025 -- his lowest since his rookie year in 2018. The result was a 35th-place finish in fantasy points, which ended a streak of six consecutive top 25s. Moore now heads to Buffalo with Khalil Shakir as his only roadblock to emerging as Josh Allen's No. 1 target in Buffalo's high-scoring offense. Still in his prime at age 29, Moore has the look of a fantasy WR3 with upside for more.",
@@ -2442,7 +2442,7 @@
     {
       "path": "$.mRoster.teams[4].roster",
       "values": {
-        "appliedStatTotal": 150.86,
+        "appliedStatTotal": 149.66000000000003,
         "tradeReservedEntries": 0
       }
     },
@@ -2910,8 +2910,8 @@
     {
       "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.0,
-        "id": -16013,
+        "appliedStatTotal": 5.3,
+        "id": 3917232,
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
@@ -2919,6 +2919,25 @@
         "rosterLocked": false,
         "status": "ONTEAM",
         "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[4].roster.entries[15].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Tyler Bass continues to see heavy volume in the Bills' prolific offense ahead of a Week 10 matchup with the Jets. Seemingly always assured of a handful of PATs, making at least two in every game, Bass has at least three field goals in four straight games, creating double-digit scoring upside with consistency. The Jets are allowing the ninth-fewest fantasy points per game to opposing kickers however, largely due to opponents converting drives into touchdowns, surrendering just 13 field goal attempts in nine games, which should test Bass' current form.",
+        "11": "Tyler Bass faces unsettled scoring chances when the Bills host the Dolphins in Week 11. After attempting multiple field goals in five straight games, Bass tried just one in Week 10 with Buffalo coasting to a win and converting drives into touchdowns. That script seems likely to manifest again in Week 11 against an overmatched Miami defense, so while Bass will have a multi-PAT floor, his ceiling could be capped.",
+        "12": "Tyler Bass continues to thrive in the Bills' potent offense ahead of a Week 12 matchup with the Chiefs. He converted four of five field goal attempts and two extra points in Week 11, his fifth game in his last six with at least three field goals. While the Chiefs have allowed only 12 PATs in 10 games, they've surrendered 22 field goals, and with Buffalo likely to test that defense more than other opponents, Bass should again earn enough scoring chances to merit heavy fantasy consideration.",
+        "13": "Tyler Bass continues to be busy for the Bills ahead of a Week 13 matchup with the Patriots. He has connected on multiple field goals and multiple extra points in four of five games since Buffalo's Week 7 bye and has already made more field goals through 11 games than he did in 17 games in each of his last two seasons. New England has only allowed one field goal over the last two weeks, as teams convert drives, and Bass' eight points against them in Week 4 are right in line with the 7.5 points the Patriots are surrendering to kickers, keeping Bass' Week 13 expectations modest.",
+        "14": "Tyler Bass may struggle for big scoring opportunities in Week 14 when the Bills face the Packers. Bass attempted only one field goal in Week 13, the fourth time that's occurred in 12 outings, and while he's collected multiple PATs in 11 of 12, that only creates a low floor and ceiling. Green Bay is allowing the fifth-fewest points to kickers thanks to just 17 made field goals in 12 games against 26 extra points, and while this game may be high-scoring, Bass would need massive touchdowns to be a top option Sunday night.",
+        "15": "Tyler Bass will require some field goal attempts if he's to have a ceiling or floor when the Bills face the Bears in Week 15. Bass didn't attempt a field goal for just the second time all season in Week 14, while also uncharacteristically struggling with his PATs, doubling his miss total to four, his first misses since Week 5. Chicago has allowed the fourth-fewest fantasy points per game to opposing kickers, and while Buffalo's offense remains prolific in creating scoring chances, Saturday does not profile as a high-volume outing for Bass.",
+        "16": "Tyler Bass will get a mile-high altitude boost when the Bills face the Broncos in Week 16. Bass has been a touch quiet of late with Buffalo converting drives into touchdowns, making just five field goals in his last four games after 11 in his previous four, though his scoring floor remains stable with nine PATs in his last three. Denver has allowed 33 field goal attempts to date, 18 of which have come from 40+ yards, possibly giving Bass some distance bonuses to go with a few extra points.",
+        "2": "Tyler Bass continues to be busy for the high-scoring Bills' offense as they enter a Week 2 matchup with the Lions. In Week 1, Bass made three extra points and three field goals, though none were 50-plus yards. Detroit's defense, particularly the secondary, was suspect a week ago, and the Bills should score plenty, making Bass appealing.",
+        "3": "Tyler Bass will attempt to bounce back from his first miss of the season when the Bills host the Chargers in Week 3. Bass wasn't afforded a field goal try in Week 2, with Buffalo's offense finding the end zone with ease, but still provided a reasonable floor, hitting five of six extra points. The Bills' offensive efficiency could cap Bass' scoring potential, but historically, the highest-scoring kickers come from the highest-scoring teams.",
+        "4": "Tyler Bass' opportunities have been limited ahead of a Week 4 matchup between the Bills and Patriots. Through three weeks, Bass has attempted only four field goals, though Buffalo's high-powered offense has generated 12 extra points. New England's defense remains stingy, allowing just 15 total points to opposing kickers, likely keeping Bass out of Week 4 consideration.",
+        "5": "Tyler Bass remains a stable floor, low ceiling kicking option for the Bills as they enter a Week 5 matchup with the Rams. Bass has collected 14 extra points through four weeks as Buffalo routinely converts drives into touchdowns, but only six field goal attempts, where he's perfect, keeping his scoring capacity limited. The Rams' defense has been stingy to opposing kickers, so don't expect Week 5 to be Bass' breakout party.",
+        "6": "Tyler Bass is trending up as the Bills get set to face the Raiders in Week 6. Extra points will remain consistent in Buffalo's efficient offense, as Bass has at least three attempts in four of five games, but his field goals increased each of the last three weeks. Las Vegas, however, has been stingy to opposing kicker scoring, surrendering 16 PATs but just six field-goal tries as teams routinely convert drives into touchdowns. Bass' floor Sunday looks stable, but the ceiling may be low.",
+        "8": "Tyler Bass has increased his workload over the last three weeks as Buffalo gets set to face Baltimore in Week 8. Always a steady source for PATs in Buffalo's high-scoring offense (Bass has made at least two in every game), he went from four field goals across his first three games to nine over his last three. None have come from 50-plus yards, potentially keeping bonus scoring off the table. Baltimore is a mid-tier defense for points allowed to kickers, but they've allowed as many field goal attempts as extra points through seven games, setting Bass up for a strong Week 8.",
+        "9": "Tyler Bass has been busy for the Bills ahead of a difficult Week 9 matchup with the Vikings. He has multiple field goals in four straight weeks, 12 in total. Bass has added upside to his stable floor in Buffalo's high-scoring offense, which has yielded 21 extra points in seven games. Minnesota has allowed only six field goals and 11 made PATs all season, putting Bass' hot streak in jeopardy."
       }
     },
     {
@@ -3364,7 +3383,7 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 99.00000000000001,
+        "appliedStatTotal": 104.00000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -3474,7 +3493,7 @@
         "injured": false,
         "injuryStatus": "ACTIVE",
         "lastName": "Smith",
-        "lastNewsDate": 1798175494000,
+        "lastNewsDate": 1798662346000,
         "lastVideoDate": 1797724525000,
         "proTeamId": 21,
         "seasonOutlook": "It's generally tough for a former Heisman Trophy winner and first-round draft pick to fly under the radar, but that has been the case for Smith in recent years. With all eyes on A.J. Brown, Smith has finished no lower than 30th among receivers in fantasy PPG in each of his five seasons (top 30 in PPG each of the last four). The \"slim reaper\" saw a big dip in touchdowns last season (four, after at least seven the prior three seasons), but remained very efficient (career 9.1 yards per target and 2.1 yards per route run). Smith has handled roughly one-quarter of the Eagles' targets throughout his career, and that may rise slightly after Brown was traded to New England. Smith, 27, is the Eagles' No. 1 receiver for the first time as a non-rookie and is well positioned for a strong WR2 campaign.",
@@ -3762,20 +3781,6 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 8.5,
-        "id": 4360569,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 11,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 13.200000000000001,
         "id": 4568490,
         "keeperValue": 7,
@@ -3788,7 +3793,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[6].roster.entries[12].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "13": "RJ Harvey will be eligible to come off injured reserve in Week 13, having missed the Broncos' last four games due to a knee injury. In his absence, however, rookie Jonah Coleman has seized a three-down role in the backfield and may not cede much usage on passing downs once Harvey is healthy. If Harvey does get activated this week, he'll face a Dolphins defense that ranks 25th in fantasy points per game allowed to RBs and has allowed an NFL-worst five receiving TDs to the position.",
         "14": "RJ Harvey returned to the Broncos' backfield after a four-game absence in Week 13's rout of the Dolphins, gaining just 17 yards on the ground on four carries but posting a 5-49-1 line on five targets. Rookie Jonah Coleman is the clear No. 1 option for Denver, but Harvey appears to be the preferred pass-catching back of the two, giving him a path to consistent usage. Harvey will look to make an impact again in Week 14 against a Jets defense that ranks 24th in fantasy points per game allowed to RBs but tied for sixth in receptions allowed to the position.",
@@ -3804,10 +3809,24 @@
       }
     },
     {
+      "path": "$.mRoster.teams[6].roster.entries[13].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 9.0,
+        "id": -16024,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 11,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
       "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 5.7,
-        "id": 4912274,
+        "appliedStatTotal": 23.700000000000003,
+        "id": 4569682,
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
@@ -3820,32 +3839,13 @@
     {
       "path": "$.mRoster.teams[6].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
-        "10": "Sione Vaki will remain Detroit's secondary option at running back in Week 10 against New England. After a high-volume Week 8 performance against the Vikings, Vaki was quieter in Week 9 with three rushes for 14 yards and two catches for seven yards in Miami. The third-year ball carrier hasn't had the most elegant RB2 campaign behind Jahmyr Gibbs, but he has made the most of his opportunities. The Patriots have ranked a tough fifth in fantasy points allowed to running backs this season.",
-        "11": "Sione Vaki will aim to make the most of his touches as the Lions play the Buccaneers in Week 11. Vaki recorded six carries for 28 yards and tacked on a 17-yard catch in a Week 10 win over the Patriots. The RB2 is still far below Jahmyr Gibbs in the backfield totem pole, but he's been efficient when the ball's in his hands, especially in the last four weeks. Unfortunately, he'll face a Tampa Bay defense that's allowed the fewest fantasy points per game to RBs.",
-        "12": "Sione Vaki will look to get more touches as the Lions play the Bears in Week 12. Vaki recorded some of his lowest usage of the season in a Week 11 win over Tampa Bay, rushing the ball once for negative-one yard and bringing in one target for seven yards. The third-year ball carrier has still logged five or more touches in three of his last four games, so hopefully he'll stay involved in the weeks to come. He'll face a Chicago defense that's ranked relatively middle-of-the-pack versus fantasy RBs this season.",
-        "13": "Sione Vaki will seek to make the most of his touches again in Week 13 as the Lions travel to Atlanta. Vaki logged six rushes for 19 yards and caught two passes for minus-4 yards in a Week 12 loss to the Bears. The third-year ball carrier has done the most with his limited usage so far this season, which is especially impressive given how dominant Jahmyr Gibbs has been. He'll face a Falcons defense that's been terrible against the run as of late, ranking 31st in fantasy points per game allowed to RBs in the last four weeks.",
-        "14": "Sione Vaki could be in line for an elevated role as the Lions play the Titans in Week 14. Vaki rushed nine times for 50 yards and caught one pass for four yards in a Week 13 win over the Falcons. The backup's boost in usage was due to Jahmyr Gibbs suffering a low-ankle sprain, and he's currently day-to-day. If Gibbs ends up missing one week, Vaki could see a much bigger role alongside the possible return of Isiah Pacheco (back). Tennessee's defense has ranked 25th in fantasy points per game allowed to RBs in the last four weeks.",
-        "16": "Sione Vaki will aim to make a return as the Lions play the Giants in Week 16. Vaki missed a Week 15 win over the Vikings with a concussion, which was his first absence of the season. The third-year ball carrier will need to get back on the practice field this week if he has any hope of being back come MNF. If he does play, Vaki will look to improve on 73 touches for 363 yards against a New York defense that's ranked 25th in fantasy points per game allowed to RBs in the last four weeks.",
-        "2": "Sione Vaki is poised to serve as Detroit's supplementary running back once again in Week 2 at Buffalo. While the Lions were planning to use a committee approach at RB2 this season, Vaki was the only other player at the position who saw the field behind star Jahmyr Gibbs. The third-year ball carrier recorded two rushes for seven yards and brought in his sole target for 11 yards. This makes it likely he'll be the main option behind Gibbs at least in the short term. Vaki will face a Bills defense that allowed 33.9 PPR fantasy points to RBs in Week 1.",
-        "3": "Sione Vaki should remain Detroit's low-usage RB2 in Week 3 against the Jets. Vaki logged one carry for seven yards and caught one pass for 13 yards against the Bills in Week 2, showcasing that the secondary running back for the Lions is a graveyard role this year. The third-year ball carrier is still on pace to log career-high numbers given his small role so far in his career, but he's nothing more than a depth option with Jahmyr Gibbs healthy.",
-        "4": "Sione Vaki will remain Detroit's secondary running back option in Week 4 at Carolina. Vaki hasn't been able to carve out much of a role behind phenom Jahmyr Gibbs so far this season, but he did register a season-high six carries for 26 yards, along with another catch for 11 yards in Week 3. The third-year running back remains a depth option given the usage of Gibbs so far this season, so it won't matter much that the Panthers defense has allowed the third-most fantasy points per game (30.5) to RBs this season.",
-        "5": "Sione Vaki will remain Detroit's second running back option in Week 5 at Arizona. Vaki hasn't been able to produce much behind phenom Jahmyr Gibbs so far this season, but he did record his fourth straight game with a catch against the Panthers in Week 4. The third-year running back remains a depth option given the usage of Gibbs so far this season, and he'll face a Cardinals defense that's ranked top five against fantasy RBs.",
-        "7": "Sione Vaki will look to do the most with his opportunities as the Lions play the Packers in Week 7. Vaki's ceiling is relatively low with Jahmyr Gibbs ahead of him, but blowout wins have allowed the third-year rusher to stay involved this season. Vaki has now totaled 15 carries for 51 yards and four catches for 52 yards across five games this season. He'll face a Green Bay defense that's ranked 29th in fantasy points allowed to RBs.",
-        "8": "Sione Vaki should remain a low-usage second option as the Lions play the Vikings in Week 8. Vaki was on the field for a season-low 12 percent of offensive snaps against the Packers in Week 7, and he logged just one carry for five yards. While the third-year running back is still the main option behind Jahmyr Gibbs at this point in the season, that role has proven to be minuscule. Vaki will also have to face a Minnesota defense that's ranked third in fantasy points allowed to RBs for the snaps that he is on the field."
-      }
-    },
-    {
-      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
-      "values": {
-        "appliedStatTotal": 9.0,
-        "id": -16024,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 11,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
+        "10": "Audric Estime is expected to operate as the Saints' top rusher in the Week 10 matchup against the Panthers. Following the release of Kendre Miller prior to the Week 9 win over the Browns, Estime was New Orleans' leading rusher, taking 15 carries for 72 yards and a touchdown. He logged the most rushing yards of any player on the Saints in a single game this season, making his case to remain the team's top rusher, despite both CJ Donaldson (shoulder/concussion) and Travis Etienne (hamstring) returning from injuries in the near future. If Etienne remains sidelined, Estime projects to have another large role against a Panthers' defense that's allowed the second-most fantasy points per game to opposing RBs (27.6) this season.",
+        "11": "Audric Estime is expected to remain New Orleans' top short-yardage back in the Week 11 matchup against the Bears. Estime was inefficient in the Week 10 loss to the Panthers, rushing seven times for six yards. It's a positive sign for Estime's fantasy outlook going forward that he still had a valuable role in New Orleans' offense, despite the return of lead-back Travis Etienne. However, Estime will likely have minimal fantasy value without finding the end zone. He's set to face a solid Bears defense that's given up just five rushing touchdowns to RBs this year.",
+        "13": "Audric Estime is expected to remain one of the Saints' top rushers during the Week 13 matchup against the Packers. After being a healthy scratch in Week 11, Estime tied Travis Etienne for the most offensive snaps played (27) amongst Saints running backs in Week 12. Despite the large snap count, Estime logged just six carries for 21 yards, while Etienne rushed for 47 yards on 15 carries. Even so, Estime could find fantasy value against a struggling Packers defense in Week 13 that's given up 27.1 fantasy points per game to opposing RBs this season, the third-most in the NFL.",
+        "14": "Audric Estime is expected to remain one of the Saints' top running backs during the Week 14 matchup against the Panthers. Estime led New Orleans in carries during the Week 13 loss to the Packers, rushing 19 times for 106 yards in the best game of his young NFL career. With quarterback Tyler Shough (shoulder) out for the foreseeable future, it appears head coach Kellen Moore will rely more on the ground game, rushing a season-high 41 times against the Packers. This bodes well for Estime's rest-of-season outlook, as he'll likely receiving more scoring opportunities, despite splitting work with Travis Etienne. Additionally, Estime is in for a very favorable Week 14 matchup against a Panthers defense that's given up a whopping 20 touchdowns to RBs this season, the most in the NFL.",
+        "15": "Audric Estime is expected to operate as the Saints' No. 2 running back during the Week 15 matchup against the Buccaneers. Estime logged just four carries for eight yards and played behind Travis Etienne (13 touches for 59 yards and a touchdown) during the Week 14 loss to the Panthers. It appears Estime will remain involved in the Saints' rushing attack, he just likely won't carry much fantasy value without finding the end zone. That will likely be a tough task in Week 15, as New Orleans is facing a Buccaneers defense that's given up just nine touchdowns to running backs all year.",
+        "16": "Audric Estime is expected to remain one of the Saints' top rushers during the Week 16 matchup against the Cardinals. Estime was extremely efficient during the Week 15 win over the Buccaneers, totaling 73 scrimmage yards and two touchdowns on just seven touches. Despite this, he was out-touched by Travis Etienne (54 scrimmage yards and one touchdown on 16 touches), which will likely continue to happen as the season progresses. Regardless, Estime is in for a good matchup against a Cardinals defense that's given up 14 total touchdowns to running backs this year.",
+        "7": "Audric Estime and the Browns travel to face the Titans in Week 7. He rushed nine times for 19 yards, including a two-yard touchdown, during Cleveland's 13-10 victory in Week 6. With Quinshon Judkins (ankle) inactive for the contest, Estime and Jaleel McLaughlin each tallied nine carries to lead the backfield, but it was Estime who found the end zone in his debut for the Browns. However, he was out-snapped 39-19 by McLaughlin, so if Judkins does return versus Tennessee, Estime's role would be heavily reduced."
       }
     },
     {
@@ -4093,7 +4093,7 @@
         "injured": true,
         "injuryStatus": "INJURY_RESERVE",
         "lastName": "Stribling",
-        "lastNewsDate": 1798502149000,
+        "lastNewsDate": 1798659199000,
         "lastVideoDate": 1786718314000,
         "proTeamId": 25,
         "seasonOutlook": "Stribling was selected by the 49ers with the 33rd overall pick in April's draft. Stribling had a productive collegiate run, catching 44-plus passes in four of his five seasons, three of which came with different schools. That production included 52-882-6 and 55-811-6 receiving lines at Oklahoma State and Ole Miss over the past two seasons. Stribling primarily worked as a perimeter receiver and peaked with a 22% target share with OSU in 2024. His overall efficiency is pedestrian, but he has good size and speed (4.36 40-yard dash at the combine) and is a plus blocker. Stribling has plenty competition for Year 1 targets (Mike Evans, Deebo Samuel, George Kittle, Christian McCaffrey), so a slow start is possible, but it's likely he'll eventually find his way to a bigger role and fantasy relevance. He's a fine mid-round upside pick.",
@@ -6373,9 +6373,9 @@
         "keeperValue": 0,
         "keeperValueFuture": 0,
         "lineupLocked": false,
-        "onTeamId": 0,
+        "onTeamId": 7,
         "rosterLocked": false,
-        "status": "FREEAGENT",
+        "status": "ONTEAM",
         "tradeLocked": false
       }
     },
