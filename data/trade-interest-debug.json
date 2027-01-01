@@ -323,10 +323,10 @@
       "path": "$.mTeam.teams[2].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 1,
-        "acquisitions": 17,
-        "drops": 17,
+        "acquisitions": 18,
+        "drops": 18,
         "misc": 0,
-        "moveToActive": 46,
+        "moveToActive": 48,
         "moveToIR": 5,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -479,10 +479,10 @@
       "path": "$.mTeam.teams[6].transactionCounter",
       "values": {
         "acquisitionBudgetSpent": 137,
-        "acquisitions": 37,
+        "acquisitions": 38,
         "drops": 37,
         "misc": 0,
-        "moveToActive": 80,
+        "moveToActive": 81,
         "moveToIR": 8,
         "paid": 0.0,
         "teamCharges": 0.0,
@@ -609,7 +609,7 @@
     {
       "path": "$.mRoster.teams[0].roster",
       "values": {
-        "appliedStatTotal": 106.52000000000001,
+        "appliedStatTotal": 100.02000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -1003,7 +1003,7 @@
     {
       "path": "$.mRoster.teams[0].roster.entries[11].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 14.0,
+        "appliedStatTotal": 7.5,
         "id": -16033,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -1564,7 +1564,7 @@
     {
       "path": "$.mRoster.teams[2].roster",
       "values": {
-        "appliedStatTotal": 153.11999999999998,
+        "appliedStatTotal": 161.61999999999998,
         "tradeReservedEntries": 0
       }
     },
@@ -1605,7 +1605,7 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 20.5,
+        "appliedStatTotal": 25.1,
         "id": 3043078,
         "keeperValue": 2,
         "keeperValueFuture": 2,
@@ -2010,20 +2010,6 @@
     {
       "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 10.5,
-        "id": -16034,
-        "keeperValue": 0,
-        "keeperValueFuture": 0,
-        "lineupLocked": false,
-        "onTeamId": 4,
-        "rosterLocked": false,
-        "status": "ONTEAM",
-        "tradeLocked": false
-      }
-    },
-    {
-      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry",
-      "values": {
         "appliedStatTotal": 8.100000000000001,
         "id": 4869461,
         "keeperValue": 0,
@@ -2036,7 +2022,7 @@
       }
     },
     {
-      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "path": "$.mRoster.teams[2].roster.entries[13].playerPoolEntry.player.outlooks.outlooksByWeek",
       "values": {
         "10": "Trey Smack will aim to stay on track as the Packers play the Vikings in Week 10. After a less-than-optimal start to the season, Smack reeled it in against the Patriots in Week 9, nailing all three field-goal attempts and four PATs. The rookie kicker has still made just five of his last nine field-goal tries, so he'll need to stay accurate against a Minnesota defense that he made three field goals against in Week 1.",
         "12": "Trey Smack will aim to lock in out of the bye as the Packers play the Rams in Week 12. Smack missed another kick in a Week 10 loss to the Vikings, which has been his norm for a lot of this season. Smack has gone 15-for-21 on field-goal attempts and missed three of his 24 XPAs across 10 games. He'll face a Los Angeles squad that's ranked 25th in fantasy points allowed to kickers.",
@@ -2055,9 +2041,37 @@
       }
     },
     {
+      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 8.600000000000001,
+        "id": 5081397,
+        "keeperValue": 0,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 4,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
+      }
+    },
+    {
+      "path": "$.mRoster.teams[2].roster.entries[14].playerPoolEntry.player.outlooks.outlooksByWeek",
+      "values": {
+        "10": "Dylan Sampson and the Browns return home to face off against Houston in Week 10. He had eight carries for 21 yards and caught three of six targets for 27 yards during Cleveland's Week 9 overtime loss. Sampson finished tied for second on the team in targets, and with the Browns' offense likely to play from behind most weeks, he could provide a boost as the preferred back on passing downs. Sampson will aim to contribute more facing a Houston defense allowing 22.4 fantasy points per game (20th) to opposing RBs.",
+        "12": "Dylan Sampson and the Browns host the Raiders on Sunday Night Football in Week 12. He rushed four times for six yards and caught four of six targets for 31 yards during Cleveland's Week 10 victory. Sampson was out-touched 13-8 by starter Quinshon Judkins, but Sampson continues to push closer to an even timeshare. Sampson will look to contribute more versus a Las Vegas defense allowing 26.9 fantasy points per game to RBs, the fifth most in the league.",
+        "13": "In Week 13, Dylan Sampson and the Browns are home for an AFC North tilt against the Bengals. He rushed three times for 11 yards and caught three of five targets for 20 yards during Cleveland's loss in Week 12. Sampson out-snapped starter Quinshon Judkins, 35-27. However, Sampson wasn't able to get much going with the additional playing time, as Judkins managed to garner more touches (14-6) by a considerable margin. Sampson figures to remain in a timeshare with Shedeur Sanders taking over at quarterback for the injured Deshaun Watson (knee).",
+        "14": "Dylan Sampson and the Browns remain home for a Week 14 matchup against the Falcons. He rushed four times for 25 yards and a 17-yard touchdown and caught one of two targets for six yards during Week 13's victory. The rushing TD was the first of Sampson's career, and although he was the only back to find the end zone, Quinshon Judkins handled 12 of the 20 carries out of the backfield for 57 yards. Sampson will remain a change-of-pace option versus an Atlanta defense allowing 27.7 fantasy points per game to RBs, which ranks 31st.",
+        "16": "In Week 16, Dylan Sampson and the Browns visit the Ravens for an AFC North showdown. He had nine carries for 48 yards and caught two of three targets for 14 yards during the Week 15 loss. Sampson was out-touched by Raheim Sanders, who generated 42 scrimmage yards and a touchdown on 13 touches, though the potential return of Quinshon Judkins (concussion) from a two-game absence could shake up the backfield touches in Week 16. The Ravens allow 19.9 fantasy points per game to RBs, which ranks seventh.",
+        "17": "In Week 17, Dylan Sampson and the Browns will try to snap a two-game losing streak when the Colts come to town. He rushed eight times for 28 yards and caught four of five targets for 18 yards during Cleveland's Week 16 overtime loss. Sampson out-touched Quinshon Judkins, who returned from a two-game absence due to a concussion, 12-10. However, with Judkins and Raheim Sanders both in the mix for backfield touches, it's difficult to count on Sampson, even in a favorable matchup against a Colts defense that's allowed the fourth-most rushing yards (1,665) to RBs.",
+        "2": "Dylan Sampson and the Browns are in Tampa Bay to face the Buccaneers in Week 2. Unfortunately for the second-year pro, he's expected to miss \"significant time\" with a left knee injury sustained in Cleveland's 34-10 season-opening loss, according to ESPN's Jeremy Fowler. The severity of his injury is still being evaluated, but there's a high chance of him being placed on IR once more information comes out.",
+        "6": "Dylan Sampson and the Browns host the division-rival Ravens in Week 6. The second-year running back, who has been on injured reserve with a knee injury since September 15, could potentially return to practice ahead of their matchup with Baltimore. Head coach Todd Monken said Monday that there's a \"possibility\" Cleveland opens the 21-day practice window for Sampson this week. If he's able to get back on the field, it couldn't come at a better time for the Browns, as they're currently dealing with injuries to Quinshon Judkins (ankle) and Raheim Sanders (hip) sustained in Week 5's loss. It would be wise to monitor the practice reps for the entire backfield as they prepare for Week 6.",
+        "8": "Dylan Sampson and the Browns travel to face the division-rival Steelers in Week 8. He rushed six times for 45 yards and caught all three targets for another 32 yards during Cleveland's Week 7 win. Sampson made his first appearance since Week 1 due to a knee injury that forced him to be placed on IR. Quinshon Judkins (ankle) also returned from a one-game absence and out-touched Sampson 18-9, but it was still encouraging for Sampson to take advantage of his opportunities. He'll look to build upon this showing versus a Steelers defense allowing 20.5 fantasy points per game (T-11th) to RBs."
+      }
+    },
+    {
       "path": "$.mRoster.teams[3].roster",
       "values": {
-        "appliedStatTotal": 141.04,
+        "appliedStatTotal": 147.94,
         "tradeReservedEntries": 0
       }
     },
@@ -2166,7 +2180,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 23.0,
+        "appliedStatTotal": 24.900000000000002,
         "id": 4239993,
         "keeperValue": 3,
         "keeperValueFuture": 5,
@@ -2325,7 +2339,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[7].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 28.799999999999997,
+        "appliedStatTotal": 33.8,
         "id": 4429615,
         "keeperValue": 6,
         "keeperValueFuture": 5,
@@ -2438,7 +2452,7 @@
     {
       "path": "$.mRoster.teams[3].roster.entries[12].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 36.300000000000004,
+        "appliedStatTotal": 38.1,
         "id": 3116389,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -2992,7 +3006,7 @@
     {
       "path": "$.mRoster.teams[5].roster",
       "values": {
-        "appliedStatTotal": 103.4,
+        "appliedStatTotal": 109.80000000000001,
         "tradeReservedEntries": 0
       }
     },
@@ -3311,7 +3325,7 @@
     {
       "path": "$.mRoster.teams[5].roster.entries[9].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 25.9,
+        "appliedStatTotal": 32.300000000000004,
         "id": 4360234,
         "keeperValue": 0,
         "keeperValueFuture": 0,
@@ -3442,14 +3456,14 @@
     {
       "path": "$.mRoster.teams[6].roster",
       "values": {
-        "appliedStatTotal": 127.9,
+        "appliedStatTotal": 151.99999999999997,
         "tradeReservedEntries": 0
       }
     },
     {
       "path": "$.mRoster.teams[6].roster.entries[0].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 37.9,
+        "appliedStatTotal": 62.5,
         "id": 4362628,
         "keeperValue": 1,
         "keeperValueFuture": 1,
@@ -3916,6 +3930,20 @@
         "16": "Audric Estime is expected to remain one of the Saints' top rushers during the Week 16 matchup against the Cardinals. Estime was extremely efficient during the Week 15 win over the Buccaneers, totaling 73 scrimmage yards and two touchdowns on just seven touches. Despite this, he was out-touched by Travis Etienne (54 scrimmage yards and one touchdown on 16 touches), which will likely continue to happen as the season progresses. Regardless, Estime is in for a good matchup against a Cardinals defense that's given up 14 total touchdowns to running backs this year.",
         "17": "Audric Estime is expected to remain one of the Saints' top rushers during the Week 17 matchup against the Falcons. Estime was New Orleans' most productive running back during the Week 16 win over the Cardinals, accounting for 87 total yards and two touchdowns on 18 touches. Estime appears to be the Saints' top goal-line running back, which could bode well for his fantasy outlook over the last two weeks. Additionally, he's in for a great Week 17 matchup against a Falcons defense that's allowed 19 total touchdowns to RBs this year.",
         "7": "Audric Estime and the Browns travel to face the Titans in Week 7. He rushed nine times for 19 yards, including a two-yard touchdown, during Cleveland's 13-10 victory in Week 6. With Quinshon Judkins (ankle) inactive for the contest, Estime and Jaleel McLaughlin each tallied nine carries to lead the backfield, but it was Estime who found the end zone in his debut for the Browns. However, he was out-snapped 39-19 by McLaughlin, so if Judkins does return versus Tennessee, Estime's role would be heavily reduced."
+      }
+    },
+    {
+      "path": "$.mRoster.teams[6].roster.entries[15].playerPoolEntry",
+      "values": {
+        "appliedStatTotal": 8.5,
+        "id": -16007,
+        "keeperValue": 12,
+        "keeperValueFuture": 0,
+        "lineupLocked": false,
+        "onTeamId": 11,
+        "rosterLocked": false,
+        "status": "ONTEAM",
+        "tradeLocked": false
       }
     },
     {
@@ -4501,7 +4529,7 @@
     {
       "path": "$.mRoster.teams[8].roster",
       "values": {
-        "appliedStatTotal": 91.14,
+        "appliedStatTotal": 93.14,
         "tradeReservedEntries": 0
       }
     },
@@ -4522,7 +4550,7 @@
     {
       "path": "$.mRoster.teams[8].roster.entries[1].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 7.2,
+        "appliedStatTotal": 9.2,
         "id": 4362238,
         "keeperValue": 3,
         "keeperValueFuture": 2,
@@ -5001,7 +5029,7 @@
     {
       "path": "$.mRoster.teams[9].roster",
       "values": {
-        "appliedStatTotal": 134.74,
+        "appliedStatTotal": 149.78,
         "tradeReservedEntries": 0
       }
     },
@@ -5110,7 +5138,7 @@
     {
       "path": "$.mRoster.teams[9].roster.entries[3].playerPoolEntry",
       "values": {
-        "appliedStatTotal": 39.04,
+        "appliedStatTotal": 54.08,
         "id": 3915511,
         "keeperValue": 0,
         "keeperValueFuture": 7,

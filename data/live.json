@@ -10,7 +10,7 @@
       },
       "home": {
         "projection": 133.84,
-        "score": 11.8,
+        "score": 18.2,
         "teamId": 8,
         "teamName": "King Johnson"
       }
@@ -24,7 +24,7 @@
       },
       "home": {
         "projection": 131.43,
-        "score": 17.56,
+        "score": 32.6,
         "teamId": 14,
         "teamName": "Chance make champions"
       }
@@ -32,13 +32,13 @@
     {
       "away": {
         "projection": 118.51,
-        "score": 3.0,
+        "score": -3.5,
         "teamId": 1,
         "teamName": "Big Blue"
       },
       "home": {
-        "projection": 99.86,
-        "score": 20.1,
+        "projection": 113.11,
+        "score": 24.7,
         "teamId": 4,
         "teamName": "Champagne Step-Papi"
       }
@@ -46,7 +46,7 @@
     {
       "away": {
         "projection": 134.05,
-        "score": 33.6,
+        "score": 40.5,
         "teamId": 5,
         "teamName": "The Bowers Rangers"
       },
@@ -59,14 +59,14 @@
     },
     {
       "away": {
-        "projection": 117.88,
-        "score": 23.9,
+        "projection": 121.35,
+        "score": 48.5,
         "teamId": 11,
         "teamName": "More Wins Than PSI"
       },
       "home": {
         "projection": 125.45,
-        "score": 7.2,
+        "score": 9.2,
         "teamId": 13,
         "teamName": "Pollard Express"
       }
@@ -77,7 +77,7 @@
   "teams": [
     {
       "acquisitions": 20,
-      "actual": 3.0,
+      "actual": -3.5,
       "htmlId": "big-blue",
       "id": 1,
       "name": "Big Blue",
@@ -169,7 +169,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 3.0,
+          "actual": -3.5,
           "id": "-16033",
           "name": "Ravens D/ST",
           "position": "D/ST",
@@ -270,7 +270,7 @@
       ]
     },
     {
-      "acquisitions": 55,
+      "acquisitions": 54,
       "actual": 0.0,
       "htmlId": "numbers",
       "id": 3,
@@ -453,13 +453,13 @@
       ]
     },
     {
-      "acquisitions": 17,
-      "actual": 20.1,
+      "acquisitions": 18,
+      "actual": 24.7,
       "htmlId": "champagne-step-papi",
       "id": 4,
       "name": "Champagne Step-Papi",
       "playoffSeed": 5,
-      "projection": 99.86,
+      "projection": 113.11,
       "record": {
         "losses": 13,
         "pointsAgainst": 1709.1599999999999,
@@ -481,11 +481,11 @@
         },
         {
           "actual": 0.0,
-          "id": "3117251",
-          "name": "Christian McCaffrey",
+          "id": "5081397",
+          "name": "Dylan Sampson",
           "position": "RB",
-          "proTeam": "SF",
-          "projection": 0.0,
+          "proTeam": "CLE",
+          "projection": 11.11,
           "slot": "RB",
           "slotId": 2,
           "tradeInterest": null
@@ -535,7 +535,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 20.1,
+          "actual": 24.7,
           "id": "3043078",
           "name": "Derrick Henry",
           "position": "RB",
@@ -547,11 +547,11 @@
         },
         {
           "actual": 0.0,
-          "id": "-16034",
-          "name": "Texans D/ST",
+          "id": "-16020",
+          "name": "Jets D/ST",
           "position": "D/ST",
-          "proTeam": "HOU",
-          "projection": 5.17,
+          "proTeam": "NYJ",
+          "projection": 7.31,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -591,6 +591,17 @@
         },
         {
           "actual": 0.0,
+          "id": "3117251",
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "proTeam": "SF",
+          "projection": 0.0,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
           "id": "3915416",
           "name": "DJ Moore",
           "position": "WR",
@@ -613,17 +624,6 @@
         },
         {
           "actual": 0.0,
-          "id": "-16020",
-          "name": "Jets D/ST",
-          "position": "D/ST",
-          "proTeam": "NYJ",
-          "projection": 7.31,
-          "slot": "Bench",
-          "slotId": 20,
-          "tradeInterest": null
-        },
-        {
-          "actual": 0.0,
           "id": "2976212",
           "name": "Stefon Diggs",
           "position": "WR",
@@ -637,7 +637,7 @@
     },
     {
       "acquisitions": 33,
-      "actual": 33.6,
+      "actual": 40.5,
       "htmlId": "nabers-think-im-sellin-dope",
       "id": 5,
       "name": "The Bowers Rangers",
@@ -685,7 +685,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 15.7,
+          "actual": 17.6,
           "id": "4239993",
           "name": "Tee Higgins",
           "position": "WR",
@@ -696,7 +696,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 17.9,
+          "actual": 22.9,
           "id": "4429615",
           "name": "Zay Flowers",
           "position": "WR",
@@ -806,7 +806,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 4.7,
+          "actual": 6.5,
           "id": "3116389",
           "name": "Samaje Perine",
           "position": "RB",
@@ -1014,7 +1014,7 @@
     },
     {
       "acquisitions": 50,
-      "actual": 11.8,
+      "actual": 18.2,
       "htmlId": "king-johnson",
       "id": 8,
       "name": "King Johnson",
@@ -1117,7 +1117,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 11.8,
+          "actual": 18.2,
           "id": "4360234",
           "name": "Evan McPherson",
           "position": "K",
@@ -1196,13 +1196,13 @@
       ]
     },
     {
-      "acquisitions": 37,
-      "actual": 23.9,
+      "acquisitions": 38,
+      "actual": 48.5,
       "htmlId": "more-wins-than-psi",
       "id": 11,
       "name": "More Wins Than PSI",
       "playoffSeed": 9,
-      "projection": 117.88,
+      "projection": 121.35,
       "record": {
         "losses": 19,
         "pointsAgainst": 1700.6,
@@ -1245,7 +1245,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 23.9,
+          "actual": 48.5,
           "id": "4362628",
           "name": "Ja'Marr Chase",
           "position": "WR",
@@ -1290,11 +1290,11 @@
         },
         {
           "actual": 0.0,
-          "id": "-16024",
-          "name": "Chargers D/ST",
+          "id": "-16007",
+          "name": "Broncos D/ST",
           "position": "D/ST",
-          "proTeam": "LAC",
-          "projection": 4.09,
+          "proTeam": "DEN",
+          "projection": 7.56,
           "slot": "D/ST",
           "slotId": 16,
           "tradeInterest": null
@@ -1328,6 +1328,17 @@
           "position": "WR",
           "proTeam": "MIA",
           "projection": 12.24,
+          "slot": "Bench",
+          "slotId": 20,
+          "tradeInterest": null
+        },
+        {
+          "actual": 0.0,
+          "id": "-16024",
+          "name": "Chargers D/ST",
+          "position": "D/ST",
+          "proTeam": "LAC",
+          "projection": 4.09,
           "slot": "Bench",
           "slotId": 20,
           "tradeInterest": null
@@ -1574,7 +1585,7 @@
     },
     {
       "acquisitions": 32,
-      "actual": 7.2,
+      "actual": 9.2,
       "htmlId": "pollard-express",
       "id": 13,
       "name": "Pollard Express",
@@ -1655,7 +1666,7 @@
           "tradeInterest": null
         },
         {
-          "actual": 7.2,
+          "actual": 9.2,
           "id": "4362238",
           "name": "Chase Brown",
           "position": "RB",
@@ -1768,7 +1779,7 @@
     },
     {
       "acquisitions": 19,
-      "actual": 17.56,
+      "actual": 32.6,
       "htmlId": "chance-make-champions",
       "id": 14,
       "name": "Chance make champions",
@@ -1783,7 +1794,7 @@
       },
       "roster": [
         {
-          "actual": 17.56,
+          "actual": 32.6,
           "id": "3915511",
           "name": "Joe Burrow",
           "position": "QB",
